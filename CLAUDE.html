@@ -19,7 +19,7 @@
 <li class="nav-item"><a class="nav-link" href="news/index.html">Changelog</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="search.json"></form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/PPBDS/ims.tutorials/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/learnr2-tutorials/ims.tutorials/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul></div>
 
 
@@ -29,20 +29,16 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>CLAUDE.md — ims.tutorials</h1>
-      <small class="dont-index">Source: <a href="https://github.com/PPBDS/ims.tutorials/blob/main/CLAUDE.md" class="external-link"><code>CLAUDE.md</code></a></small>
+      <small class="dont-index">Source: <a href="https://github.com/learnr2-tutorials/ims.tutorials/blob/main/CLAUDE.md" class="external-link"><code>CLAUDE.md</code></a></small>
     </div>
 
 <div id="claudemd--imstutorials" class="section level1">
 
 <p><code>ims.tutorials</code> is a tutorial package, one tutorial per chapter of <em>Introduction to Modern Statistics</em>, covering the concepts of an <strong>introductory statistics course</strong> — distributions, sampling, estimation, uncertainty, regression, and the rest — worked through in R. It is organized and maintained like <a href="https://github.com/PPBDS/vscode.tutorials" class="external-link"><code>vscode.tutorials</code></a> — tutorials in <code>inst/tutorials/</code>, launched from the R Tutorials extension, checked by tests and a CI render in the student image — but it is built on <strong><a href="https://github.com/PPBDS/learnr2" class="external-link">learnr2</a></strong> (development version, via <code>Remotes:</code>), not learnr or tutorial.helpers.</p>
 <div class="section level2">
-<h2 id="read-first-ai-rules">Read first: ai-rules<a class="anchor" aria-label="anchor" href="#read-first-ai-rules"></a></h2>
-<p>The rules for writing tutorials live in <strong><a href="https://github.com/PPBDS/ai-rules" class="external-link">PPBDS/ai-rules</a></strong> (locally: <a href="../ai-rules/"><code>../ai-rules/</code></a>), not here. Read, in order:</p>
-<ol style="list-style-type: decimal"><li>
-<a href="https://github.com/PPBDS/ai-rules/blob/main/claude-md/CLAUDE.md" class="external-link"><code>claude-md/CLAUDE.md</code></a> — the map of which guide governs which package.</li>
-<li>
-<a href="https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md" class="external-link"><code>claude-md/tutorials/CLAUDE.md</code></a> (<a href="../ai-rules/claude-md/tutorials/CLAUDE.html">local</a>) — the <strong>base tutorial guide</strong>: the AI-era philosophy, exercise rhythm, knowledge drops (at most two sentences), submission evidence, and formatting. It governs every tutorial here.</li>
-</ol><p>This file adds only what is specific to <code>ims.tutorials</code>. On anything both cover, the base guide wins unless an override is recorded below. When a lesson learned here applies to every tutorial package, fix it in ai-rules rather than here. The local checkout may be ahead of GitHub; prefer it when both exist.</p>
+<h2 id="read-first-making-tutorials">Read first: making-tutorials<a class="anchor" aria-label="anchor" href="#read-first-making-tutorials"></a></h2>
+<p>The rules for writing tutorials live in <strong><a href="https://github.com/learnr2-tutorials/making-tutorials" class="external-link">learnr2-tutorials/making-tutorials</a></strong> (locally: <a href="../making-tutorials/"><code>../making-tutorials/</code></a>), not here. Start at that repo’s README, which routes you to the <strong>base tutorial guide</strong>: the AI-era philosophy, exercise rhythm, knowledge drops (at most two sentences), submission evidence, and formatting. It governs every tutorial here.</p>
+<p>This file adds only what is specific to <code>ims.tutorials</code>. On anything both cover, the base guide wins unless an override is recorded below. When a lesson learned here applies to every tutorial package, fix it in making-tutorials rather than here. The local checkout may be ahead of GitHub; prefer it when both exist.</p>
 </div>
 <div class="section level2">
 <h2 id="companion-book-introduction-to-modern-statistics">Companion book: <em>Introduction to Modern Statistics</em>
@@ -135,7 +131,7 @@
 </div>
 <div class="section level2">
 <h2 id="relationship-to-the-base-tutorial-guide">Relationship to the base tutorial guide<a class="anchor" aria-label="anchor" href="#relationship-to-the-base-tutorial-guide"></a></h2>
-<p>The base guide (<a href="https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md" class="external-link"><code>claude-md/tutorials/CLAUDE.md</code></a>) is the default contract for this package, and <strong><code>ims.tutorials</code> follows it in full</strong>; where it conflicts with learnr2’s own guide, the base guide wins (see the mapping below). These are normal tutorials: a statistics topic explored through data, with the full analysis path (get data, explore it, build a plot or table, interpret, publish), the <code>analysis.qmd</code> working chunk, render + Live Server, CP/CR, and the standard Introduction/Summary structure. Read the base guide first.</p>
+<p>The base guide (in the <a href="https://github.com/learnr2-tutorials/making-tutorials" class="external-link">learnr2-tutorials/making-tutorials</a> repo) is the default contract for this package, and <strong><code>ims.tutorials</code> follows it in full</strong>; where it conflicts with learnr2’s own guide, the base guide wins (see the mapping below). These are normal tutorials: a statistics topic explored through data, with the full analysis path (get data, explore it, build a plot or table, interpret, publish), the <code>analysis.qmd</code> working chunk, render + Live Server, CP/CR, and the standard Introduction/Summary structure. Read the base guide first.</p>
 <div class="section level3">
 <h3 id="how-the-base-guide-maps-onto-learnr2">How the base guide maps onto learnr2<a class="anchor" aria-label="anchor" href="#how-the-base-guide-maps-onto-learnr2"></a></h3>
 <p><code>inst/tutorials/hello-data/</code> is the reference implementation of this mapping and of everything in this file; copy its patterns.</p>
@@ -206,7 +202,7 @@
 <ol style="list-style-type: decimal"><li>Create <code>inst/tutorials/&lt;slug&gt;/&lt;slug&gt;.qmd</code>, with <code>learnr2:</code> / <code>ordering: &lt;chapter&gt;</code> in the YAML header and <code>download_answers_button(filename_prefix = "&lt;slug&gt;")</code>.</li>
 <li>List every non-base package its <a href="https://github.com/cardiomoon/webr" class="external-link">webr</a> cells use under <code>webr: packages:</code> in the frontmatter, and add any package its <code>{r}</code> chunks use to <code>Suggests</code> in DESCRIPTION. Students’ devcontainer image has only what the course packages declare, and the <code>student-env-render</code> CI job fails if a tutorial needs something undeclared.</li>
 <li>List it in README.Rmd (re-render README.md) and in <code>R/ims.tutorials-package.R</code> (re-run <code>devtools::document()</code>).</li>
-<li>If the chapter gives its data only as a table or counts, write it as a CSV with the chapter’s exact numbers to both <code>inst/extdata/&lt;file&gt;</code> and <code>inst/tutorials/&lt;slug&gt;/data/&lt;file&gt;</code>, with a <code>data/README.txt</code> recording where the numbers come from (build-ignored, so it stays in the repo but not the package). The tutorial downloads it from <code>https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/&lt;file&gt;</code> and reads <code>data/&lt;file&gt;</code>; add both checks to <code>tests/testthat/test-downloads.R</code>.</li>
+<li>If the chapter gives its data only as a table or counts, write it as a CSV with the chapter’s exact numbers to both <code>inst/extdata/&lt;file&gt;</code> and <code>inst/tutorials/&lt;slug&gt;/data/&lt;file&gt;</code>, with a <code>data/README.txt</code> recording where the numbers come from (build-ignored, so it stays in the repo but not the package). The tutorial downloads it from <code>https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/&lt;file&gt;</code> and reads <code>data/&lt;file&gt;</code>; add both checks to <code>tests/testthat/test-downloads.R</code>.</li>
 </ol></div>
 <div class="section level3">
 <h3 id="the-devcontainer-image-pin-ghcrioppbdsdevcontainerxyz">The devcontainer image pin (<code>ghcr.io/ppbds/devcontainer:X.Y.Z</code>)<a class="anchor" aria-label="anchor" href="#the-devcontainer-image-pin-ghcrioppbdsdevcontainerxyz"></a></h3>

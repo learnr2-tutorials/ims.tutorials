@@ -133,11 +133,12 @@ To run a tutorial, use:
 
 Useful links:
 
-- <https://ppbds.github.io/ims.tutorials/>
+- <https://learnr2-tutorials.github.io/ims.tutorials/>
 
-- <https://github.com/PPBDS/ims.tutorials>
+- <https://github.com/learnr2-tutorials/ims.tutorials>
 
-- Report bugs at <https://github.com/PPBDS/ims.tutorials/issues>
+- Report bugs at
+  <https://github.com/learnr2-tutorials/ims.tutorials/issues>
 
 ## Author
 

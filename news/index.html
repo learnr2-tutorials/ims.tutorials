@@ -19,7 +19,7 @@
 <li class="active nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json"></form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/PPBDS/ims.tutorials/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/learnr2-tutorials/ims.tutorials/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul></div>
 
 
@@ -29,7 +29,7 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/PPBDS/ims.tutorials/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/learnr2-tutorials/ims.tutorials/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
     <div class="section level2">
@@ -62,7 +62,7 @@
 <li><p>Applications: Explore has students download the chapter’s Brexit poll from <code>inst/extdata/brexit.csv</code>. A new test checks that the URL works and that the tutorial’s own copy matches it.</p></li>
 <li><p>Added <strong>broom</strong> and <strong>scales</strong> to <code>Suggests</code>, used by the new tutorials’ answer chunks, and <strong>httr2</strong>, used by the download test.</p></li>
 <li><p>Every question now locks once submitted (<code>type = "reflection"</code>), and its text carries the whole instruction, such as running <code>show_file("analysis.qmd")</code> and pasting the result. This follows learnr2’s “submit once, then locked” rule. Students must also submit each question before the next Continue button works. Only the minutes question stays editable.</p></li>
-<li><p>Removed the Histograms tutorial (<code>06-histograms</code>) merged in pull request <a href="https://github.com/PPBDS/ims.tutorials/issues/2" class="external-link">#2</a>. It duplicated Chapter 6’s slot, which belongs to Applications: Explore, covered ground Exploring Numerical Data already covers, and used in-browser exercises and editable answers that this package does not. Its CLAUDE.md section, which said learnr2 has no <code>show_file()</code>, was dropped too. The tutorial remains in the git history.</p></li>
+<li><p>Removed the Histograms tutorial (<code>06-histograms</code>) merged in pull request <a href="https://github.com/learnr2-tutorials/ims.tutorials/issues/2" class="external-link">#2</a>. It duplicated Chapter 6’s slot, which belongs to Applications: Explore, covered ground Exploring Numerical Data already covers, and used in-browser exercises and editable answers that this package does not. Its CLAUDE.md section, which said learnr2 has no <code>show_file()</code>, was dropped too. The tutorial remains in the git history.</p></li>
 <li><p>Renamed the package from <code>stat101.tutorials</code> to <code>ims.tutorials</code>, matching the GitHub repository.</p></li>
 <li><p>Added four tutorials, the companions to Chapters 2 through 5 of <em>Introduction to Modern Statistics</em>: Study Design (<code>02-study-design</code>), Applications: Data (<code>03-applications-data</code>), Exploring Categorical Data (<code>04-exploring-categorical-data</code>), and Exploring Numerical Data (<code>05-exploring-numerical-data</code>).</p></li>
 <li><p>Added <strong>ggridges</strong> and <strong>maps</strong> to <code>Suggests</code>, for the ridge plot in Exploring Categorical Data and the county intensity map in Exploring Numerical Data. The student devcontainer image already carries both, via <code>misc.tutorials</code>.</p></li>

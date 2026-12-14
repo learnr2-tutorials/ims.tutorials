@@ -126,7 +126,8 @@
   question stays editable.
 
 - Removed the Histograms tutorial (`06-histograms`) merged in pull
-  request [\#2](https://github.com/PPBDS/ims.tutorials/issues/2). It
+  request
+  [\#2](https://github.com/learnr2-tutorials/ims.tutorials/issues/2). It
   duplicated Chapter 6’s slot, which belongs to Applications: Explore,
   covered ground Exploring Numerical Data already covers, and used
   in-browser exercises and editable answers that this package does not.

@@ -29,5 +29,5 @@ Modern Statistics*](https://openintrostat.github.io/ims/) by Mine
 MIT license above. It stays under the book’s [Creative Commons
 Attribution-ShareAlike 3.0
 license](https://creativecommons.org/licenses/by-sa/3.0/). See
-[`inst/COPYRIGHTS`](https://ppbds.github.io/ims.tutorials/inst/COPYRIGHTS)
+[`inst/COPYRIGHTS`](https://learnr2-tutorials.github.io/ims.tutorials/inst/COPYRIGHTS)
 for which files it covers.
