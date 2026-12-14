@@ -22,8 +22,8 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
 Config/testthat/edition: 3
-BugReports: https://github.com/PPBDS/ims.tutorials/issues
-URL: https://ppbds.github.io/ims.tutorials/, https://github.com/PPBDS/ims.tutorials
+BugReports: https://github.com/learnr2-tutorials/ims.tutorials/issues
+URL: https://learnr2-tutorials.github.io/ims.tutorials/, https://github.com/learnr2-tutorials/ims.tutorials
 Imports:
     learnr2
 Suggests:

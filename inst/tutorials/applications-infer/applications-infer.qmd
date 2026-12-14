@@ -131,7 +131,7 @@ The chapter examines data from the redundant adjective study, which the authors 
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/redundant_adjectives.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/redundant_adjectives.csv
 ```
 
 into your `data` directory, keeping the name `redundant_adjectives.csv`.

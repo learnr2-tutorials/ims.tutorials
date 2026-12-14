@@ -63,7 +63,7 @@ test_that("every download in inst/extdata is reachable on GitHub", {
   skip_if(length(files) == 0, "No downloadable files")
   for (file in files) {
     check_url_is_plain_text(
-      paste0("https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/",
+      paste0("https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/",
              basename(file)),
       local_path = file
     )

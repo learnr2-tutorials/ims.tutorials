@@ -10,21 +10,17 @@ render in the student image — but it is built on
 **[learnr2](https://github.com/PPBDS/learnr2)** (development version, via `Remotes:`),
 not learnr or tutorial.helpers.
 
-## Read first: ai-rules
+## Read first: making-tutorials
 
-The rules for writing tutorials live in **[PPBDS/ai-rules](https://github.com/PPBDS/ai-rules)**
-(locally: [`../ai-rules/`](../ai-rules/)), not here. Read, in order:
-
-1. [`claude-md/CLAUDE.md`](https://github.com/PPBDS/ai-rules/blob/main/claude-md/CLAUDE.md)
-   — the map of which guide governs which package.
-2. [`claude-md/tutorials/CLAUDE.md`](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md)
-   ([local](../ai-rules/claude-md/tutorials/CLAUDE.md)) — the **base tutorial guide**:
-   the AI-era philosophy, exercise rhythm, knowledge drops (at most two sentences),
-   submission evidence, and formatting. It governs every tutorial here.
+The rules for writing tutorials live in **[learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials)**
+(locally: [`../making-tutorials/`](../making-tutorials/)), not here. Start at that
+repo's README, which routes you to the **base tutorial guide**: the AI-era philosophy,
+exercise rhythm, knowledge drops (at most two sentences), submission evidence, and
+formatting. It governs every tutorial here.
 
 This file adds only what is specific to `ims.tutorials`. On anything both cover,
 the base guide wins unless an override is recorded below. When a lesson learned here
-applies to every tutorial package, fix it in ai-rules rather than here. The local
+applies to every tutorial package, fix it in making-tutorials rather than here. The local
 checkout may be ahead of GitHub; prefer it when both exist.
 
 ## Companion book: *Introduction to Modern Statistics*
@@ -228,7 +224,7 @@ is git-ignored and build-ignored, never committed.
 ## Relationship to the base tutorial guide
 
 The base guide
-([`claude-md/tutorials/CLAUDE.md`](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md))
+(in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo)
 is the default contract for this package, and **`ims.tutorials` follows it in full**;
 where it conflicts with learnr2's own guide, the base guide wins (see the mapping below). These are normal tutorials: a statistics topic explored through data, with
 the full analysis path (get data, explore it, build a plot or table, interpret,
@@ -391,7 +387,7 @@ NEWS.md entries are historical records — never retro-renumber them.
    `inst/tutorials/<slug>/data/<file>`, with a `data/README.txt` recording where the
    numbers come from (build-ignored, so it stays in the repo but not the package). The
    tutorial downloads it from
-   `https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/<file>`
+   `https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/<file>`
    and reads `data/<file>`; add both checks to `tests/testthat/test-downloads.R`.
 
 ### The devcontainer image pin (`ghcr.io/ppbds/devcontainer:X.Y.Z`)

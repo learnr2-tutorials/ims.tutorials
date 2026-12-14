@@ -26,4 +26,4 @@ payday_credit_check.csv
   kept separate and not linked by borrower.
 
 Identical copies live in inst/extdata/, the stable URLs students download from:
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/<file>
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/<file>

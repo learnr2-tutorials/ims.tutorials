@@ -108,7 +108,7 @@ The book types its small datasets in by hand, inside its own code. We saved the 
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/expenses.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/expenses.csv
 ```
 
 into your `data` directory, keeping the name `expenses.csv`.
@@ -134,7 +134,7 @@ The file holds the costs of a manufacturing company, split into five categories.
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/duke_hires_2010.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires_2010.csv
 ```
 
 into your `data` directory, keeping the name `duke_hires_2010.csv`.
@@ -160,7 +160,7 @@ The file holds the number of people Duke University hired in each month of 2010.
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/brexit.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/brexit.csv
 ```
 
 into your `data` directory, keeping the name `brexit.csv`.

@@ -131,7 +131,7 @@ The book reports each of the chapter's studies only as a count, such as 3 compli
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/medical_consultant.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/medical_consultant.csv
 ```
 
 into your `data` directory, keeping the name `medical_consultant.csv`.
@@ -157,8 +157,8 @@ One consultant tried to attract patients by noting the average complication rate
 Download the two files at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/payday_regulation.csv
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/payday_credit_check.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/payday_regulation.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/payday_credit_check.csv
 ```
 
 into your `data` directory, keeping their names.

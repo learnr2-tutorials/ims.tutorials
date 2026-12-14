@@ -58,9 +58,9 @@ To run a tutorial, use:
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://ppbds.github.io/ims.tutorials/}
-  \item \url{https://github.com/PPBDS/ims.tutorials}
-  \item Report bugs at \url{https://github.com/PPBDS/ims.tutorials/issues}
+  \item \url{https://learnr2-tutorials.github.io/ims.tutorials/}
+  \item \url{https://github.com/learnr2-tutorials/ims.tutorials}
+  \item Report bugs at \url{https://github.com/learnr2-tutorials/ims.tutorials/issues}
 }
 
 }

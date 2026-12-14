@@ -131,7 +131,7 @@ We turned each case study's counts into a CSV file with one row per person, the 
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/medical_consultant.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/medical_consultant.csv
 ```
 
 into your `data` directory, keeping the name `medical_consultant.csv`.
@@ -157,7 +157,7 @@ People providing an organ for donation sometimes seek the help of a special medi
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/PPBDS/ims.tutorials/main/inst/extdata/tappers.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/tappers.csv
 ```
 
 into your `data` directory, keeping the name `tappers.csv`.

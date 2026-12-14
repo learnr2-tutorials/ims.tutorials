@@ -6,10 +6,10 @@
 <!-- badges: start -->
 
 [![R build
-status](https://github.com/PPBDS/ims.tutorials/workflows/R-CMD-check/badge.svg)](https://github.com/PPBDS/ims.tutorials/actions)
+status](https://github.com/learnr2-tutorials/ims.tutorials/workflows/R-CMD-check/badge.svg)](https://github.com/learnr2-tutorials/ims.tutorials/actions)
 <!-- badges: end -->
 
-Package website: <https://ppbds.github.io/ims.tutorials/>
+Package website: <https://learnr2-tutorials.github.io/ims.tutorials/>
 
 ## About this package
 
@@ -26,7 +26,7 @@ each tutorial is a Quarto document rendered to a static web page.
 Install the development version from [GitHub](https://github.com/) with:
 
 ``` r
-remotes::install_github("PPBDS/ims.tutorials", dependencies = TRUE)
+remotes::install_github("learnr2-tutorials/ims.tutorials", dependencies = TRUE)
 ```
 
 This also installs the development version of **learnr2** and every
