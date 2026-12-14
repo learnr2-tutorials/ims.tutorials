@@ -1,6 +1,6 @@
 # Files students download from GitHub live in inst/extdata/, never under a
 # tutorial directory, so renaming a tutorial cannot break the URL (see
-# CLAUDE.md, "Renaming tutorials"). Each tutorial that uses one keeps an
+# PROJECT-GUIDE.md, "Renaming tutorials"). Each tutorial that uses one keeps an
 # identical copy in its own data/ directory for its answer chunks to read.
 # These tests cover every file in inst/extdata/ automatically: the URL a
 # tutorial gives students serves the raw file, every tutorial copy matches the

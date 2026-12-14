@@ -1,4 +1,4 @@
-# CLAUDE.md — ims.tutorials
+# Project guide: ims.tutorials
 
 `ims.tutorials` is a tutorial package, one tutorial per chapter of *Introduction to
 Modern Statistics*, covering the concepts of an **introductory statistics course** —
@@ -18,10 +18,74 @@ repo's README, which routes you to the **base tutorial guide**: the AI-era philo
 exercise rhythm, knowledge drops (at most two sentences), submission evidence, and
 formatting. It governs every tutorial here.
 
-This file adds only what is specific to `ims.tutorials`. On anything both cover,
-the base guide wins unless an override is recorded below. When a lesson learned here
+This file is the package's `PROJECT-GUIDE.md`, which the base guide requires of every
+tutorial collection (§1, *The project guide*). `CLAUDE.md` only imports it. It is
+build-ignored. It adds only what is specific to `ims.tutorials`. On anything both
+cover, the base guide wins unless *Departures from the base guide*, below, records
+otherwise. When a lesson learned here
 applies to every tutorial package, fix it in making-tutorials rather than here. The local
 checkout may be ahead of GitHub; prefer it when both exist.
+
+## Departures from the base guide
+
+Each entry names the rule, says what this package does instead, and why. An entry
+marked *not yet resolved* has no recorded reason: either fix the tutorials or record
+a reason here.
+
+- **Help-page exercises are rare.** *Tutorials for Books* has students run
+  `?dataset` and paste part of the help page for every dataset. Most of these exercises
+  waste the student's time. Each of the first three tutorials (Chapters 1 to 3) has
+  exactly one, and later tutorials have none. Pick the dataset whose help page teaches
+  something, such as `?stent365`, which misstates when the outcomes were measured. Our
+  answer is the relevant excerpt. A fact from a help page can still appear in a
+  knowledge drop without an exercise ("The help page says the smoking ban data 'were
+  from a variety of sources.'").
+- **One exercise per library.** The base guide (§4, Introduction step 2) loads
+  every library in one exercise. Here each library gets its own exercise, per
+  *Tutorials for Books*, adding to the setup chunk in turn. Each is a knowledge-drop
+  opportunity about that package's place in the book.
+- **No interpretation exercises.** The base guide (§4, *Analysis path*) asks
+  for a written interpretation after each major plot. Here students only code, so the
+  takeaway goes in the plot's subtitle instead, written as part of the plot-improvement
+  exercise, per *Tutorials in the Age of AI*. Each topic ends with a plot built in one
+  exercise and improved in the next.
+- **No caching.** The base guide (§2, *Caching*) walks every tutorial through
+  a three-exercise cache arc. Students learned caching before these tutorials, and the
+  focus here is statistics, so no tutorial caches a chunk, adds `analysis_cache` to
+  `.gitignore`, or has a clean-up exercise that exists only to prepare for caching.
+- **The question text carries the whole evidence instruction.** The base guide (§3,
+  *The canonical question shape*) puts the evidence line ("In the R Terminal, run
+  `show_file("analysis.qmd")`. CP/CR.") in the prose and repeats it in `question()`
+  with `show_text = FALSE`. Here the prose states only the goal, and the question
+  prints its own text (see *How the base guide maps onto learnr2*). *Not yet
+  resolved.*
+- **Answer chunks are labeled `-test`, not `-answer`.** The base guide (§6, *Code
+  chunk conventions*) uses `section-name-N-answer`. The suffix is cosmetic, and only
+  a question's label keys a student's saved answer, so the existing tutorials keep
+  `-test` rather than churn.
+- **Non-live answers to `show_file()` are four-backtick `{verbatim}` blocks.** The
+  base guide (§6, *Displaying code verbatim*) shows a chunk's inner lines in a
+  ```` ```{.output} ```` block and saves `{verbatim}` for content with fences. *Not
+  yet resolved.*
+- **Student downloads come from `inst/extdata/`.** The base guide (§6, *Data
+  handling*) points download URLs at `inst/tutorials/<name>/data/`. Here each file
+  lives in `inst/extdata/`, with an identical copy in the tutorial's `data/`, so
+  renaming a tutorial never breaks a URL (see *Renaming tutorials*).
+- **The work repo is named after the title, not the directory.** The base guide (§4,
+  *Introduction exercises*) names it after the tutorial's id. Here Chapter 7's
+  directory is `linear-regression-single` but its repo is
+  `linear-regression-with-a-single-predictor` (see *Repo names derive from tutorial
+  titles*). *Not yet resolved.*
+- **Commit messages are inline.** The base guide (§5, *Submission evidence*) gives
+  the message in a ```` ```default ```` block. Here it is inline: Commit
+  `analysis.qmd` with the message `"Analyze the stent experiment"` and push. *Not
+  yet resolved.*
+- **Plots use ggplot2's default theme.** The style rules (§6, *Style*) ask for
+  `theme_minimal()` or `theme_classic()`. No answer chunk sets either, and no prompt
+  asks for one. *Not yet resolved.*
+- **Not yet done: alt text on our plots.** The style rules (§6, *Alt text*) ask for
+  `#| fig-alt:` on every plot chunk. Our answer chunks have none. Book figures do
+  carry a `fig-alt`.
 
 ## Companion book: *Introduction to Modern Statistics*
 
@@ -183,27 +247,6 @@ exercise chunks), so do not copy their structure.
   displays it: averaging `interest_rate` shows what makes a variable numerical, and
   counting the levels of `grade` shows a categorical one. The knowledge drop then names
   the concept in the book's words.
-- **Override: help-page exercises are rare.** *Tutorials for Books* has students run
-  `?dataset` and paste part of the help page for every dataset. Most of these exercises
-  waste the student's time. Each of the first three tutorials (Chapters 1 to 3) has
-  exactly one, and later tutorials have none. Pick the dataset whose help page teaches
-  something, such as `?stent365`, which misstates when the outcomes were measured. Our
-  answer is the relevant excerpt. A fact from a help page can still appear in a
-  knowledge drop without an exercise ("The help page says the smoking ban data 'were
-  from a variety of sources.'").
-- **Override: one exercise per library.** The base guide (§4, Introduction step 2) loads
-  every library in one exercise. Here each library gets its own exercise, per
-  *Tutorials for Books*, adding to the setup chunk in turn. Each is a knowledge-drop
-  opportunity about that package's place in the book.
-- **Override: no interpretation exercises.** The base guide (§4, *Analysis path*) asks
-  for a written interpretation after each major plot. Here students only code, so the
-  takeaway goes in the plot's subtitle instead, written as part of the plot-improvement
-  exercise, per *Tutorials in the Age of AI*. Each topic ends with a plot built in one
-  exercise and improved in the next.
-- **Override: no caching.** The base guide (§2, *Caching*) walks every tutorial through
-  a three-exercise cache arc. Students learned caching before these tutorials, and the
-  focus here is statistics, so no tutorial caches a chunk, adds `analysis_cache` to
-  `.gitignore`, or has a clean-up exercise that exists only to prepare for caching.
 
 ## learnr2, not learnr
 
@@ -225,10 +268,10 @@ is git-ignored and build-ignored, never committed.
 
 The base guide
 (in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo)
-is the default contract for this package, and **`ims.tutorials` follows it in full**;
+is the default contract for this package, and **`ims.tutorials` follows it**, except for
+the departures recorded above;
 where it conflicts with learnr2's own guide, the base guide wins (see the mapping below). These are normal tutorials: a statistics topic explored through data, with
-the full analysis path (get data, explore it, build a plot or table, interpret,
-publish), the `analysis.qmd` working chunk, render + Live Server, CP/CR, and the
+the analysis path (get data, explore it, build a plot or table, publish), the `analysis.qmd` working chunk, render + Live Server, CP/CR, and the
 standard Introduction/Summary structure. Read the base guide first.
 
 ### How the base guide maps onto learnr2
@@ -236,9 +279,8 @@ standard Introduction/Summary structure. Read the base guide first.
 `inst/tutorials/hello-data/` is the reference implementation of this mapping and of
 everything in this file; copy its patterns.
 
-- **The student workflow is unchanged.** Students work in a Codespace on their own
-  `analysis.qmd`, render with Live Server, commit, and submit `show_file()` output with
-  CP/CR. learnr2's "no local R dependency" rule is about the tutorial *page*, not the
+- **The student workflow is unchanged.** Students work on their own `analysis.qmd`,
+  render with Live Server, commit, and submit `show_file()` output with CP/CR. learnr2's "no local R dependency" rule is about the tutorial *page*, not the
   student; its AGENTS.md says so explicitly.
 - **`show_file()` comes from learnr2, not tutorial.helpers.** It is installed with this
   package (learnr2 is in `Imports`), and the standing note on the first `show_file()`
@@ -259,8 +301,8 @@ everything in this file; copy its patterns.
   states the goal ("Render."), and the question says what to run and paste. Help-page
   questions put the whole instruction in the text ("In the R Terminal, run ?mlb. Copy
   and paste the Description."), and URL questions are just "Paste the URL of your
-  published page." Only the minutes question at the end uses
-  `type = "reflection_editable"`. learnr2 disables each Continue button until every
+  published page." URL questions and the minutes question at the end use
+  `type = "reflection_editable"`, per the base guide (§3, *Question types*). learnr2 disables each Continue button until every
   question above it is submitted.
 - **Pacing.** learnr2 gates every `##`/`###` section behind a Continue button, and a
   bare `###` line renders as an empty section, so the base guide's two `###` dividers
@@ -271,8 +313,8 @@ everything in this file; copy its patterns.
   tidyverse. learnr2 allows these "our answer" chunks; every package they use must be
   in `Suggests`. No `{webr}` cells; the base
   guide's ban on exercise code chunks stands.
-- **Chunk labels** follow the base guide's `section-name-N` (question) and
-  `section-name-N-test` (answer) format. The question's label is its learnr2 `id`.
+- **Chunk labels** are `section-name-N` (question) and `section-name-N-test` (answer;
+  a departure, see above). The question's label is its learnr2 `id`.
   learnr2's vignette suggests `-answer` for the answer chunk; we keep `-test`, which
   is only cosmetic, so existing tutorials need no renaming.
 - **Code blocks follow learnr2's convention**, which `check_tutorial()` enforces. A
@@ -340,7 +382,7 @@ never a bare `$`. The home directory is `/home/rstudio` (prompt `~ $`).
 Every tutorial uses its own work repo, named after its **title**: lowercase, with
 each run of spaces and other non-alphanumeric characters collapsed to a single dash
 ("Hello Data" → `hello-data`, "Applications: Data" → `applications-data`). When a
-title changes, update the repo-name instruction, every prompt line, every `/workspaces/<name>` path, and every URL
+title changes, update the repo-name instruction, every prompt line, and every URL
 (`github.com/<user>/<name>`, `<user>.github.io/<name>/`). Do not change the
 directory name, `.qmd` file name, or chunk labels (a `question()` chunk's label is the
 key for the student's saved answer). A title must never map to `codespace-starter`.
