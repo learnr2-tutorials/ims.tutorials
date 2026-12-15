@@ -79,7 +79,7 @@ We wrap up the book by considering inferential methods applied to a logistic reg
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, and **[broom](https://broom.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -87,62 +87,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-As with multiple linear regression, the inference aspect for logistic regression will focus on interpretation of coefficients and relationships between explanatory variables. The **tidyverse** does the work around each model: **dplyr** groups and summarizes the predictions, and **ggplot2** plots them.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-**openintro** holds `email`, data which describes email characteristics which can be used to predict whether a particular incoming email is spam (unsolicited bulk email). The book first used these data in Chapter 4 to compare spam rates by email format.
-
-### Exercise 4
-
-Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, and broom, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -159,7 +104,7 @@ library(broom)
 
 ###
 
-**broom** turns a fitted model into a tibble with one row per coefficient: the estimate, its standard error, the z statistic, and the p-value. The chapter fits its models with **[tidymodels](https://www.tidymodels.org/)**, a family of packages that includes **broom**, but base R's `glm()` gives the same estimates.
+**openintro** holds `email`, data which describes email characteristics which can be used to predict whether a particular incoming email is spam (unsolicited bulk email). The book first used these data in Chapter 4 to compare spam rates by email format.
 
 ## Model output and diagnostics
 
@@ -1273,7 +1218,7 @@ Throughout the text, we have presented a modern view to introduction to statisti
 
 As you might guess, this text has only scratched the surface of the world of statistical analyses that can be applied to different datasets. In particular, to do justice to the topic, the linear models and generalized linear models we have introduced can each be covered with their own course or book. Hierarchical models, alternative methods for fitting parameters (e.g., Ridge Regression or LASSO), and advanced computational methods applied to multivariable models (e.g., permuting the response variable? one explanatory variable? all the explanatory variables?) are all beyond the scope of this book. However, your successful understanding of the ideas we have covered has set you up perfectly to move on to a higher level of statistical modeling and inference. Enjoy!
 
-For the next step, read [*Tidy Modeling with R*](https://www.tmwr.org/) by Max Kuhn and Julia Silge, the guide to **tidymodels**, the packages the chapter uses for its folds and models. For cross-validation, ridge regression, and the LASSO, which the chapter leaves for later, read [*An Introduction to Statistical Learning*](https://www.statlearning.com/) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani.
+For the next step, read [*Tidy Modeling with R*](https://www.tmwr.org/) by Max Kuhn and Julia Silge, the guide to **[tidymodels](https://www.tidymodels.org/)**, the packages the chapter uses for its folds and models. For cross-validation, ridge regression, and the LASSO, which the chapter leaves for later, read [*An Introduction to Statistical Learning*](https://www.statlearning.com/) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani.
 
 Many sentences in this tutorial, and its figures, come from the chapter, used under the book's [CC BY-SA 3.0 license](https://creativecommons.org/licenses/by-sa/3.0/).
 

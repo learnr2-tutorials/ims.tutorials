@@ -72,7 +72,7 @@ We look at the inferential analysis in three different ways: using a randomizati
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, and **[infer](https://infer.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -80,62 +80,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-The **tidyverse** does the counting, the proportions, and the plots in this tutorial. The chapter's tables, like its two-by-two summary of the CPR study, were built with **[dplyr](https://dplyr.tidyverse.org/)** and **[tidyr](https://tidyr.tidyverse.org/)**, two of its packages.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-**openintro** holds all three of the chapter's datasets: `cpr`, `fish_oil_18`, and `mammogram`. Each comes from a randomized experiment, so a difference between the groups can be read as an effect of the treatment.
-
-### Exercise 4
-
-Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, and infer, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -152,7 +97,7 @@ library(infer)
 
 ###
 
-**infer** shuffles for randomization tests and resamples for bootstrap intervals with the same steps, changing only the kind of simulation it generates. The chapter's figures of shuffled and bootstrapped differences were drawn with it.
+**openintro** holds all three of the chapter's datasets: `cpr`, `fish_oil_18`, and `mammogram`. Each comes from a randomized experiment, so a difference between the groups can be read as an effect of the treatment.
 
 ## Randomization and bootstrapping
 

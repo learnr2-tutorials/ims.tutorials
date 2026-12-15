@@ -80,7 +80,7 @@ analysis_files
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, and **[broom](https://broom.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -88,62 +88,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-Logistic regression is a type of *generalized linear model (GLM)* for response variables where regular multiple regression does not work very well. The **tidyverse** handles everything around the model: **dplyr** computes the callback rates and **ggplot2** draws the curves.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-**openintro** holds `resume`, the data from a study that sought to understand the effect of race and sex on job application callback rates. The researchers, not job seekers, decided what each resume said.
-
-### Exercise 4
-
-Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, and broom, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -160,7 +105,7 @@ library(broom)
 
 ###
 
-**broom** turns a fitted model into a tibble of estimates, which you can filter and plot like any data. The chapter fits its models with **[tidymodels](https://www.tidymodels.org/)**, which includes **broom**, but base R gives the same estimates.
+**openintro** holds `resume`, the data from a study that sought to understand the effect of race and sex on job application callback rates. The researchers, not job seekers, decided what each resume said.
 
 ## Modelling the probability of an event
 

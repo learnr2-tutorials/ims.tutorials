@@ -86,7 +86,7 @@ Here, we discuss whether each of the variables individually is a statistically d
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, **[broom](https://broom.tidymodels.org/)**, and **[palmerpenguins](https://allisonhorst.github.io/palmerpenguins/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -94,91 +94,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-Both the derivations from the mathematical model and the randomization model are beyond the scope of this book, but we are able to calculate p-values using statistical software. Base R fits the models and computes those p-values, and the **tidyverse** prepares the data, splits it for cross-validation, and draws the plots.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-The `loans_full_schema` data can be found in the **openintro** R package. You fit models to it in the Linear Regression with Multiple Predictors tutorial, and this time we ask what those models say beyond these 10,000 loans.
-
-### Exercise 4
-
-Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-library(broom)
-```
-
-###
-
-**broom** turns a fitted model into a tibble with one row per coefficient: its estimate, standard error, T score, p-value, and, on request, a confidence interval. The chapter does its cross-validation with **[tidymodels](https://www.tidymodels.org/)**, but four folds are easy to do by hand.
-
-### Exercise 5
-
-Add **[palmerpenguins](https://allisonhorst.github.io/palmerpenguins/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-5
-#| echo: false
-learnr2::question(
-  "Add palmerpenguins to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, broom, and palmerpenguins, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1262,7 +1178,7 @@ Your answer should look like `https://your-github-username.github.io/regression-
 
 ###
 
-We continue to encourage you to take up further study on the topic of cross-validation, as it is among the most important ideas in modern data analysis, and we are only able to scratch the surface here. The **tidymodels** family has a whole package, **rsample**, for making folds and other resamples.
+We continue to encourage you to take up further study on the topic of cross-validation, as it is among the most important ideas in modern data analysis, and we are only able to scratch the surface here. The **[tidymodels](https://www.tidymodels.org/)** family has a whole package, **[rsample](https://rsample.tidymodels.org/)**, for making folds and other resamples.
 
 ###
 

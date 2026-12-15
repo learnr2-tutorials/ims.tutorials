@@ -72,7 +72,7 @@ Before digging into the details of working with data, we stop to think about how
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, and **[usdata](https://openintrostat.github.io/usdata/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -80,62 +80,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-The **tidyverse** includes **dplyr**, which draws random samples from a data frame as easily as it counts or summarizes one.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-**openintro** holds `mlb`, the 2010 salaries of every Major League Baseball player, which the chapter uses to explain sampling. It also holds `stent30` and `stent365`, from the stent experiment in Hello Data.
-
-### Exercise 4
-
-Add **[usdata](https://openintrostat.github.io/usdata/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add usdata to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, and usdata, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -152,7 +97,7 @@ library(usdata)
 
 ###
 
-**usdata** holds `county`, which the chapter uses as an example of an observational study. Making causal conclusions based on observational data can be treacherous and is not recommended.
+**openintro** holds `mlb`, the 2010 salaries of every Major League Baseball player, which the chapter uses to explain sampling. It also holds `stent30` and `stent365`, from the stent experiment in Hello Data.
 
 ## Sampling principles and strategies
 

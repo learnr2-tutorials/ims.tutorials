@@ -73,7 +73,7 @@ This chapter focuses on exploring categorical data using summary statistics and 
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, **[usdata](https://openintrostat.github.io/usdata/)**, and **[ggridges](https://wilkelab.org/ggridges/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -81,91 +81,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-The **tidyverse** includes **forcats**, for working with *factors*, R's type for categorical variables. Factors carry their levels in a fixed order, which sets the order of the bars in a bar plot.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-**openintro** holds `loans_full_schema`, 10,000 loans with 55 variables, and `email`, 3,921 messages from one inbox in 2012. Both appear in this chapter.
-
-### Exercise 4
-
-Add **[usdata](https://openintrostat.github.io/usdata/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add usdata to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-library(usdata)
-```
-
-###
-
-**usdata** holds `county`, which the chapter uses to compare household income between counties that grew and counties that did not.
-
-### Exercise 5
-
-Add **[ggridges](https://wilkelab.org/ggridges/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-5
-#| echo: false
-learnr2::question(
-  "Add ggridges to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, usdata, and ggridges, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -183,7 +99,7 @@ library(ggridges)
 
 ###
 
-**ggridges** adds *ridge plots* to **ggplot2**: several density curves stacked on one scale. The chapter uses one to compare income across groups of counties.
+**openintro** holds `loans_full_schema`, 10,000 loans with 55 variables, and `email`, 3,921 messages from one inbox in 2012. Both appear in this chapter.
 
 ## Contingency tables and bar plots
 

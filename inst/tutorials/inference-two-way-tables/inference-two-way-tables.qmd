@@ -72,7 +72,7 @@ With two-way tables, there is not an obvious single parameter of interest. Inste
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, **[openintro](https://openintrostat.github.io/openintro/)**, and **[infer](https://infer.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -80,62 +80,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-The **tidyverse** counts, reshapes, and plots everything in this tutorial. The chapter adds the row and column totals to its tables with **[janitor](https://sfirke.github.io/janitor/)**, a small package for cleaning and tabulating data.
-
-### Exercise 3
-
-Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-library(openintro)
-```
-
-###
-
-**openintro** holds both of the chapter's datasets, `ask` and `diabetes2`, and both come from experiments. For `ask`, researchers recruited 219 participants in a study where they would sell a used iPod that was known to have frozen twice in the past.
-
-### Exercise 4
-
-Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-4
-#| echo: false
-learnr2::question(
-  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse, openintro, and infer, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -152,7 +97,7 @@ library(infer)
 
 ###
 
-Because there is not a population parameter to estimate, bootstrapping to find the standard error of the estimate is not meaningful. So **infer** only shuffles the data under the null hypothesis here, and its article "[Tidy Chi-Squared Tests with infer](https://infer.tidymodels.org/articles/chi_squared.html)" works through the same steps.
+**openintro** holds both of the chapter's datasets, `ask` and `diabetes2`, and both come from experiments. For `ask`, researchers recruited 219 participants in a study where they would sell a used iPod that was known to have frozen twice in the past.
 
 ## Randomization test of independence
 

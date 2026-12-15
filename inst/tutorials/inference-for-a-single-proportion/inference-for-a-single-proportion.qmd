@@ -71,7 +71,7 @@ There is only one variable being measured in a study which focuses on one propor
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)** and **[infer](https://infer.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -79,34 +79,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-The **tidyverse** includes **[readr](https://readr.tidyverse.org/)**, which reads the CSV files you are about to download, and **[ggplot2](https://ggplot2.tidyverse.org/)**, which drew the chapter's null distribution.
-
-### Exercise 3
-
-Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse and infer, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -124,14 +97,14 @@ library(infer)
 
 Simulations are typically programmed into a computer, which is much more efficient than simulating by hand. **infer** is the package OpenIntro's labs use for them, with the same four steps for every test: specify the variable, state the null hypothesis, generate simulated data, and calculate a statistic.
 
-### Exercise 4
+### Exercise 3
 
 The chapter gives its data only as counts, so you will download files we built from those counts. Create a `data` directory at the top level of the `inference-for-a-single-proportion` repo.
 
 In the bash Terminal, run `ls`. CP/CR.
 
 ```{r}
-#| label: introduction-4
+#| label: introduction-3
 #| echo: false
 learnr2::question(
   "The chapter gives its data only as counts, so you will download files we built from those counts. Create a data directory at the top level of the inference-for-a-single-proportion repo. In the bash Terminal, run ls. CP/CR.",
@@ -150,7 +123,7 @@ analysis.html  analysis.qmd  analysis_files  data
 
 The book reports each of the chapter's studies only as a count, such as 3 complications in 62 surgeries. A count is enough for a single proportion, but most data arrives as one row per case.
 
-### Exercise 5
+### Exercise 4
 
 Download the file at
 
@@ -163,7 +136,7 @@ into your `data` directory, keeping the name `medical_consultant.csv`.
 In the bash Terminal, run `ls data`. CP/CR.
 
 ```{r}
-#| label: introduction-5
+#| label: introduction-4
 #| echo: false
 learnr2::question(
   "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
@@ -182,7 +155,7 @@ medical_consultant.csv
 
 One consultant tried to attract patients by noting the average complication rate for liver donor surgeries in the US is about 10%, but her clients have only had 3 complications in the 62 liver donor surgeries she has facilitated. The file rebuilds those counts as 62 rows, one for each surgery.
 
-### Exercise 6
+### Exercise 5
 
 Download the two files at
 
@@ -196,7 +169,7 @@ into your `data` directory, keeping their names.
 In the bash Terminal, run `ls data`. CP/CR.
 
 ```{r}
-#| label: introduction-6
+#| label: introduction-5
 #| echo: false
 learnr2::question(
   "Download the two files at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/payday_regulation.csv https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/payday_credit_check.csv into your data directory, keeping their names. In the bash Terminal, run ls data. CP/CR.",

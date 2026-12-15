@@ -71,7 +71,7 @@ The computational methods we have presented are used in two settings. First, in 
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)** and **[infer](https://infer.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -79,34 +79,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-The chapter's data arrive as a CSV file, so **[readr](https://readr.tidyverse.org/)** reads them, **dplyr** and **tidyr** reshape them, and **ggplot2** draws every figure. All four come with the **tidyverse**.
-
-### Exercise 3
-
-Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse and infer, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -124,14 +97,14 @@ library(infer)
 
 The chapter's code builds every bootstrap and randomization distribution with **infer** in four steps: specify the variables, state the null hypothesis, generate simulated data, and calculate a statistic. When there are no differences in conclusions, the advantage of the computational method is that it gives the analyst a good sense for the logic of the statistical inference process.
 
-### Exercise 4
+### Exercise 3
 
 The chapter's data are in no R package, so you will download them. Create a `data` directory at the top level of the `applications-infer` repo.
 
 In the bash Terminal, run `ls`. CP/CR.
 
 ```{r}
-#| label: introduction-4
+#| label: introduction-3
 #| echo: false
 learnr2::question(
   "The chapter's data are in no R package, so you will download them. Create a data directory at the top level of the applications-infer repo. In the bash Terminal, run ls. CP/CR.",
@@ -150,7 +123,7 @@ analysis.html  analysis.qmd  analysis_files  data
 
 The chapter examines data from the redundant adjective study, which the authors have made available on Open Science Framework at [osf.io/9hw68](https://osf.io/9hw68/). The book keeps a copy in its own repository, and we keep an identical copy in ours.
 
-### Exercise 5
+### Exercise 4
 
 Download the file at
 
@@ -163,7 +136,7 @@ into your `data` directory, keeping the name `redundant_adjectives.csv`.
 In the bash Terminal, run `ls data`. CP/CR.
 
 ```{r}
-#| label: introduction-5
+#| label: introduction-4
 #| echo: false
 learnr2::question(
   "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv into your data directory, keeping the name redundant_adjectives.csv. In the bash Terminal, run ls data. CP/CR.",

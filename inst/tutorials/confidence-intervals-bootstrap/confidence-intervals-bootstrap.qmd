@@ -71,7 +71,7 @@ The ideal world where sampling data is free or extremely cheap is almost never t
 
 ### Exercise 2
 
-Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
+Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)** and **[infer](https://infer.tidymodels.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -79,34 +79,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: introduction-2
 #| echo: false
 learnr2::question(
-  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-#| message: false
-library(tidyverse)
-```
-
-###
-
-Our goal with bootstrapping will be to produce an *interval estimate* (a range of plausible values) for the population parameter. The **tidyverse** reads the data, counts it, and draws the histograms.
-
-### Exercise 3
-
-Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: introduction-3
-#| echo: false
-learnr2::question(
-  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk to analysis.qmd that loads the tidyverse and infer, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -122,16 +95,16 @@ library(infer)
 
 ###
 
-**infer** writes a simulation as a pipeline of steps: name the variable, generate resamples, and calculate a statistic for each one. Bootstrapping provides a computational approach for providing interval estimates for almost any population parameter.
+Our goal with bootstrapping will be to produce an *interval estimate* (a range of plausible values) for the population parameter. Bootstrapping provides a computational approach for providing interval estimates for almost any population parameter.
 
-### Exercise 4
+### Exercise 3
 
 The chapter's two case studies come as counts, not as datasets in an R package, so you will download them. Create a `data` directory at the top level of the `confidence-intervals-bootstrap` repo.
 
 In the bash Terminal, run `ls`. CP/CR.
 
 ```{r}
-#| label: introduction-4
+#| label: introduction-3
 #| echo: false
 learnr2::question(
   "The chapter's two case studies come as counts, not as datasets in an R package, so you will download them. Create a data directory at the top level of the confidence-intervals-bootstrap repo. In the bash Terminal, run ls. CP/CR.",
@@ -150,7 +123,7 @@ analysis.html  analysis.qmd  analysis_files  data
 
 We turned each case study's counts into a CSV file with one row per person, the shape the bootstrap needs, since it resamples people.
 
-### Exercise 5
+### Exercise 4
 
 Download the file at
 
@@ -163,7 +136,7 @@ into your `data` directory, keeping the name `medical_consultant.csv`.
 In the bash Terminal, run `ls data`. CP/CR.
 
 ```{r}
-#| label: introduction-5
+#| label: introduction-4
 #| echo: false
 learnr2::question(
   "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
@@ -182,7 +155,7 @@ medical_consultant.csv
 
 People providing an organ for donation sometimes seek the help of a special medical consultant. This file holds the record of one such consultant: every liver donor surgery she has facilitated.
 
-### Exercise 6
+### Exercise 5
 
 Download the file at
 
@@ -195,7 +168,7 @@ into your `data` directory, keeping the name `tappers.csv`.
 In the bash Terminal, run `ls data`. CP/CR.
 
 ```{r}
-#| label: introduction-6
+#| label: introduction-5
 #| echo: false
 learnr2::question(
   "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/tappers.csv into your data directory, keeping the name tappers.csv. In the bash Terminal, run ls data. CP/CR.",
