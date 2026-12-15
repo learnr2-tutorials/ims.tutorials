@@ -2,6 +2,11 @@
 
 ## ims.tutorials (development version)
 
+- Every exercise that makes a plot now asks for a screenshot of the plot
+  in the rendered page, pasted into the answer box, in place of
+  `show_file("analysis.qmd")`: 169 exercises across all 27 tutorials.
+  Everything else done in the QMD is still submitted with `show_file()`.
+
 - The tests now call
   [`learnr2::check_tutorials()`](https://ppbds.github.io/learnr2/reference/check_tutorials.html),
   which runs learnr2’s static checks on every tutorial, renders each,

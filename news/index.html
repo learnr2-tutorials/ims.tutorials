@@ -34,7 +34,8 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="development version" id="imstutorials-development-version">ims.tutorials (development version)<a class="anchor" aria-label="anchor" href="#imstutorials-development-version"></a></h2>
-<ul><li><p>The tests now call <code><a href="https://ppbds.github.io/learnr2/reference/check_tutorials.html" class="external-link">learnr2::check_tutorials()</a></code>, which runs learnr2’s static checks on every tutorial, renders each, and confirms each page’s download names this package and tutorial. It replaces a loop that only rendered. <strong>quarto</strong> joins <code>Suggests</code> for the test, and <strong>withr</strong>, no longer used, leaves it.</p></li>
+<ul><li><p>Every exercise that makes a plot now asks for a screenshot of the plot in the rendered page, pasted into the answer box, in place of <code>show_file("analysis.qmd")</code>: 169 exercises across all 27 tutorials. Everything else done in the QMD is still submitted with <code>show_file()</code>.</p></li>
+<li><p>The tests now call <code><a href="https://ppbds.github.io/learnr2/reference/check_tutorials.html" class="external-link">learnr2::check_tutorials()</a></code>, which runs learnr2’s static checks on every tutorial, renders each, and confirms each page’s download names this package and tutorial. It replaces a loop that only rendered. <strong>quarto</strong> joins <code>Suggests</code> for the test, and <strong>withr</strong>, no longer used, leaves it.</p></li>
 <li><p>Every Summary’s first exercise is now a final render, commit and push, answered with the URL of <code>analysis.qmd</code> on GitHub, in place of the whole-file <code>show_file("analysis.qmd", start = 0)</code> paste. The separate repo-URL exercise is gone; the file URL contains it. Each tutorial is one exercise shorter.</p></li>
 </ul></div>
     <div class="section level2">
