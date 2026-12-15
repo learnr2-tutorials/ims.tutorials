@@ -47,7 +47,6 @@ chunks there, so do not copy their structure.
 ## What this package sets
 
 - **Reference tutorial:** `inst/tutorials/hello-data/`. Copy its patterns.
-- **Length:** 60 minutes or less, which generally means around 40 exercises.
 - **Students arrive** having done `vscode.tutorials` through its Quarto tutorial.
 - **Data** comes from the book's R packages: **openintro**, **usdata**,
   **cherryblossom**, and **palmerpenguins**. Four chapters give some data only as
