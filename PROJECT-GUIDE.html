@@ -81,6 +81,8 @@
 <li>
 <strong>Simulation before formulas.</strong> The book teaches inference by randomization and the bootstrap (Part 4) before the normal model, and the tutorials do the same: students simulate first, then check the result against the formula. Our answer chunks simulate with <strong><a href="https://infer.netlify.app/" class="external-link">infer</a></strong>, whose verbs (specify, hypothesize, generate, calculate) match the book’s vocabulary. Students’ AI may simulate any way it likes, since what they compare is the result.</li>
 <li>
+<strong>No caching.</strong> The book’s data come from R packages and its simulations run in seconds, so no tutorial has a slow chunk and none caches (guide §2, <em>Caching</em>).</li>
+<li>
 <strong>Help-page exercises:</strong> each of the first three tutorials (Chapters 1 to 3) has exactly one, on the dataset whose help page teaches something, such as <code>?stent365</code>, which misstates when the outcomes were measured. Later tutorials have none.</li>
 </ul></div>
 <div class="section level2">
@@ -88,8 +90,6 @@
 <p>Each entry names the rule, says what this package does instead, and why. An entry marked <em>not yet resolved</em> has no recorded reason: either fix the tutorials or record a reason here.</p>
 <ul><li>
 <strong>One exercise per library.</strong> The guide (§4, <em>Introduction exercises</em>, step 2) loads every library in one exercise. Here each library gets its own exercise, per <em>Tutorials for Books</em>, adding to the setup chunk in turn. Each is a chance for a knowledge drop about that package’s place in the book.</li>
-<li>
-<strong>No caching.</strong> The guide (§2, <em>Caching</em>) walks every tutorial through a three-exercise cache arc. Students learned caching before these tutorials, and the focus here is statistics, so no tutorial caches a chunk, adds <code>analysis_cache</code> to <code>.gitignore</code>, or has a clean-up exercise that exists only to prepare for caching.</li>
 <li>
 <strong><code>inst/extdata/</code> is not yet deleted</strong> (<em>not yet done</em>). Student downloads now come from each tutorial’s <code>data/</code>, as the guide (§6, <em>Data handling</em>) says. The old copies in <code>inst/extdata/</code> stay only because the package installed in the student image still downloads from them. Delete the directory once the image ships this version.</li>
 </ul></div>
