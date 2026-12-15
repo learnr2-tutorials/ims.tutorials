@@ -66,6 +66,8 @@ chunks there, so do not copy their structure.
   simulate with **[infer](https://infer.netlify.app/)**, whose verbs (specify,
   hypothesize, generate, calculate) match the book's vocabulary. Students' AI may
   simulate any way it likes, since what they compare is the result.
+- **No caching.** The book's data come from R packages and its simulations run in
+  seconds, so no tutorial has a slow chunk and none caches (guide §2, *Caching*).
 - **Help-page exercises:** each of the first three tutorials (Chapters 1 to 3) has
   exactly one, on the dataset whose help page teaches something, such as `?stent365`,
   which misstates when the outcomes were measured. Later tutorials have none.
@@ -80,10 +82,6 @@ a reason here.
   every library in one exercise. Here each library gets its own exercise, per
   *Tutorials for Books*, adding to the setup chunk in turn. Each is a chance for a
   knowledge drop about that package's place in the book.
-- **No caching.** The guide (§2, *Caching*) walks every tutorial through a
-  three-exercise cache arc. Students learned caching before these tutorials, and the
-  focus here is statistics, so no tutorial caches a chunk, adds `analysis_cache` to
-  `.gitignore`, or has a clean-up exercise that exists only to prepare for caching.
 - **`inst/extdata/` is not yet deleted** (*not yet done*). Student downloads now come
   from each tutorial's `data/`, as the guide (§6, *Data handling*) says. The old
   copies in `inst/extdata/` stay only because the package installed in the student
