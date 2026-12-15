@@ -313,14 +313,16 @@ A *sampling distribution* is the distribution of all possible values of a *sampl
 
 Start a new chunk with a histogram of the simulated differences in `null_dist`. Make each bar 2/75 wide. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-6
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a histogram of the simulated differences in null_dist. Make each bar 2/75 wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a histogram of the simulated differences in null_dist. Make each bar 2/75 wide. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -499,14 +501,16 @@ The normal model gives 68.3%, 95.4%, and 99.7%, close to the simulation's 70.1%,
 
 Replace the code in that chunk with the histogram of `null_dist` from before, with bars 2/75 wide, but with density instead of counts on the y-axis. Lay over it a normal curve with mean 0 and standard deviation 0.078. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the histogram of null_dist from before, with bars 2/75 wide, but with density instead of counts on the y-axis. Lay over it a normal curve with mean 0 and standard deviation 0.078. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the histogram of null_dist from before, with bars 2/75 wide, but with density instead of counts on the y-axis. Lay over it a normal curve with mean 0 and standard deviation 0.078. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -533,14 +537,16 @@ The curve and the bars agree almost everywhere. While the mean (center) and stan
 
 Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -978,14 +984,16 @@ The percentile interval, 0.034 to 0.147, nearly matches the normal one, because 
 
 Replace the code in that chunk with a histogram of `boot_dist`, with bars 0.01 wide and density on the y-axis. Lay over it a normal curve with the chapter's point estimate, 0.090, as its mean and the chapter's SE, 0.028, as its standard deviation, and add dashed vertical lines at the chapter's interval, 0.035 and 0.145. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-13
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of boot_dist, with bars 0.01 wide and density on the y-axis. Lay over it a normal curve with the chapter's point estimate, 0.090, as its mean and the chapter's SE, 0.028, as its standard deviation, and add dashed vertical lines at the chapter's interval, 0.035 and 0.145. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of boot_dist, with bars 0.01 wide and density on the y-axis. Lay over it a normal curve with the chapter's point estimate, 0.090, as its mean and the chapter's SE, 0.028, as its standard deviation, and add dashed vertical lines at the chapter's interval, 0.035 and 0.145. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1011,14 +1019,16 @@ Zero lies well to the left of the dashed lines. Since the interval does not cont
 
 Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

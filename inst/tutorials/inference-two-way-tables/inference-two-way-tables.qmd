@@ -571,14 +571,16 @@ The largest of our 1,000 shuffles reached only 12.6. The observed value is so fa
 
 Replace the code in that chunk with a histogram of `null_dist`, with bars one unit wide and a vertical line at the observed 40.13. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-test-of-independence-14
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of null_dist, with bars one unit wide and a vertical line at the observed 40.13. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of null_dist, with bars one unit wide and a vertical line at the observed 40.13. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -603,14 +605,16 @@ A chi-squared statistic adds up squares, so it can never be negative, and the sh
 
 Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-test-of-independence-15
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -678,14 +682,16 @@ The chi-squared test statistic has a different mathematical distribution called 
 
 Start a new chunk with a plot of three chi-squared distributions, with 2, 4, and 9 degrees of freedom, for values from 0 to 25, one curve for each. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-test-of-independence-1
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a plot of three chi-squared distributions, with 2, 4, and 9 degrees of freedom, for values from 0 to 25, one curve for each. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a plot of three chi-squared distributions, with 2, 4, and 9 degrees of freedom, for values from 0 to 25, one curve for each. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -992,14 +998,16 @@ The chi-squared distribution with 2 degrees of freedom gives a p-value of 0.0169
 
 Replace the code in that chunk with a histogram of the 1,000 chi-squared statistics from the `diabetes2` shuffles, on a density scale, with the chi-squared distribution with 2 degrees of freedom drawn over it and a vertical line at the observed 8.16. Keep the seed. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-test-of-independence-11
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the 1,000 chi-squared statistics from the diabetes2 shuffles, on a density scale, with the chi-squared distribution with 2 degrees of freedom drawn over it and a vertical line at the observed 8.16. Keep the seed. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the 1,000 chi-squared statistics from the diabetes2 shuffles, on a density scale, with the chi-squared distribution with 2 degrees of freedom drawn over it and a vertical line at the observed 8.16. Keep the seed. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1030,14 +1038,16 @@ The curve follows the histogram closely: tallest at zero, then a long tail to th
 
 Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-test-of-independence-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

@@ -370,14 +370,16 @@ The observed difference is 0.643, or 64.3 percentage points. Under the *independ
 
 Replace the code in that chunk with a bar plot of the data: one bar for each `treatment` group, filled by `outcome`, with each bar showing proportions rather than counts. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: variability-within-data-8
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a bar plot of the data: one bar for each treatment group, filled by outcome, with each bar showing proportions rather than counts. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a bar plot of the data: one bar for each treatment group, filled by outcome, with each bar showing proportions rather than counts. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -401,14 +403,16 @@ This plot shows the *data distribution*, which describes the shape, center, and 
 
 Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: variability-within-data-9
 #| echo: false
 learnr2::question(
-  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -770,14 +774,16 @@ Our bootstrap mean is 0.652, near the observed 0.643, while the randomization di
 
 Replace the code in that chunk with a bar plot of `null_dist`: the number of shuffles for each value of the difference, with the bars at least as large as the observed difference in a different color. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simulating-the-study-10
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a bar plot of null_dist: the number of shuffles for each value of the difference, with the bars at least as large as the observed difference in a different color. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a bar plot of null_dist: the number of shuffles for each value of the difference, with the bars at least as large as the observed difference in a different color. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -801,14 +807,16 @@ The bars sit at six of the seven possible differences. The seventh, -0.786, whic
 
 Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simulating-the-study-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

@@ -550,14 +550,16 @@ bind_rows(
 
 Replace the table with a plot of the same results: for each predictor, its estimate as a point and its confidence interval as a line, with one row for the alone model and one for the together model. Give each predictor its own panel with its own x-axis. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: regression-output-and-multicollinearity-12
 #| echo: false
 learnr2::question(
-  "Replace the table with a plot of the same results: for each predictor, its estimate as a point and its confidence interval as a line, with one row for the alone model and one for the together model. Give each predictor its own panel with its own x-axis. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the table with a plot of the same results: for each predictor, its estimate as a point and its confidence interval as a line, with one row for the alone model and one for the together model. Give each predictor its own panel with its own x-axis. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -592,14 +594,16 @@ In each panel the two intervals overlap, and the together estimate sits a little
 
 Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: regression-output-and-multicollinearity-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1062,14 +1066,16 @@ The larger model's CV SSE, 28,112,842, is about a fifth of the smaller model's, 
 
 Replace the code in that chunk with a scatterplot of the prediction errors against the predicted body mass, with one panel for each model and a horizontal line at zero. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-13
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of the prediction errors against the predicted body mass, with one panel for each model and a horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of the prediction errors against the predicted body mass, with one panel for each model and a horizontal line at zero. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1108,14 +1114,16 @@ bind_rows(
 
 Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by `species`, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by species, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by species, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

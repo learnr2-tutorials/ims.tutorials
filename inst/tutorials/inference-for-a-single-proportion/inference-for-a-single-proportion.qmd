@@ -498,14 +498,16 @@ Our p-value is 0.125 and the chapter's is 0.117. Neither is exact because the si
 
 Replace the code in that chunk with a histogram of `null_dist`, with one bar for each possible proportion and a dashed line at the observed 3/62. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: bootstrap-test-for-a-proportion-10
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of null_dist, with one bar for each possible proportion and a dashed line at the observed 3/62. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of null_dist, with one bar for each possible proportion and a dashed line at the observed 3/62. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -530,14 +532,16 @@ The distribution is lopsided: it stops at zero on the left but stretches to 0.27
 
 Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: bootstrap-test-for-a-proportion-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1064,14 +1068,16 @@ When the null hypothesis is true and the conditions are met, Z has a standard no
 
 Replace the code in that chunk with a histogram of the 10,000 simulated proportions from Exercise 13, on a density scale, with the normal curve that the null hypothesis implies drawn over it and a dashed line at the observed proportion. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-proportion-15
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the 10,000 simulated proportions from Exercise 13, on a density scale, with the normal curve that the null hypothesis implies drawn over it and a dashed line at the observed proportion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the 10,000 simulated proportions from Exercise 13, on a density scale, with the normal curve that the null hypothesis implies drawn over it and a dashed line at the observed proportion. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1102,14 +1108,16 @@ The normal curve traces the simulated histogram almost exactly, unlike the consu
 
 Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-proportion-16
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

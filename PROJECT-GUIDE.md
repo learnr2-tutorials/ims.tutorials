@@ -55,8 +55,9 @@ chunks there, so do not copy their structure.
 - **Reference tutorial:** `inst/tutorials/hello-data/`. Copy its patterns.
 - **Length:** 60 minutes or less, which generally means around 40 exercises.
 - **Students arrive** having done `vscode.tutorials` through its Quarto tutorial.
-- **Evidence for plots** is `show_file("analysis.qmd")`, like everything else done in
-  the QMD. No screenshots.
+- **Evidence for plots** is a screenshot: "Take a screenshot of the plot in your
+  rendered page and paste it below." with `allow_image = TRUE, allow_text = FALSE`.
+  Everything else done in the QMD is submitted with `show_file()`.
 - **Data** comes from the book's R packages: **openintro**, **usdata**,
   **cherryblossom**, and **palmerpenguins**.
 - **Simulation before formulas.** The book teaches inference by randomization and the

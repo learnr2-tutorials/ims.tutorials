@@ -324,14 +324,16 @@ With a seed of 47, these are the chapter's own 100 births. The scientific resear
 
 Start a new chunk with a scatterplot of `weight` against `weeks` from `births14_100`, with the least squares line and no shaded band. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-5
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a scatterplot of weight against weeks from births14_100, with the least squares line and no shaded band. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a scatterplot of weight against weeks from births14_100, with the least squares line and no shaded band. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -591,14 +593,16 @@ Our interval, (-0.004, 0.073), is close to the chapter's (-0.01, 0.081). The CI 
 
 Replace the confidence interval with a histogram of the 1,000 slopes in `mage_boot`, with dashed vertical lines at the two ends of the 95% percentile interval. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-13
 #| echo: false
 learnr2::question(
-  "Replace the confidence interval with a histogram of the 1,000 slopes in mage_boot, with dashed vertical lines at the two ends of the 95% percentile interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the confidence interval with a histogram of the 1,000 slopes in mage_boot, with dashed vertical lines at the two ends of the 95% percentile interval. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -633,14 +637,16 @@ The bootstrapped slopes form a hill centered near the observed 0.036, and the le
 
 Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -904,14 +910,16 @@ Our randomization p-value is 0.322, close to the t-distribution's 0.296. If ther
 
 Replace the code in that chunk with a plot of the residuals from the model in Exercise 3 against `year`, with a dashed horizontal line at zero. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-7
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a plot of the residuals from the model in Exercise 3 against year, with a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a plot of the residuals from the model in Exercise 3 against year, with a dashed horizontal line at zero. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1034,14 +1042,16 @@ Our bootstrap interval, (-0.0692, -0.0210), nearly matches the t interval, and b
 
 Replace the code in that chunk with a histogram of the residuals from the model predicting `gift_aid` from `family_income`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-11
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the residuals from the model predicting gift_aid from family_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the residuals from the model predicting gift_aid from family_income. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1066,14 +1076,16 @@ The residuals run from about -10 to 12 thousand dollars, centered on zero and ro
 
 Replace the histogram with a residual plot: the residuals against `family_income`, with a dashed horizontal line at zero. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-12
 #| echo: false
 learnr2::question(
-  "Replace the histogram with a residual plot: the residuals against family_income, with a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the histogram with a residual plot: the residuals against family_income, with a dashed horizontal line at zero. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1101,14 +1113,16 @@ The technical conditions are often remembered using the **LINE** mnemonic: **lin
 
 Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

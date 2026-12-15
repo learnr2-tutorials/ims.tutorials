@@ -190,14 +190,16 @@ Each of the 104 rows is one possum, with eight measurements. This section models
 
 Replace the code in that chunk with a scatterplot of `head_l` against `total_l`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-2
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of head_l against total_l. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of head_l against total_l. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -223,14 +225,16 @@ The head and total length variables are associated: possums with an above averag
 
 Add the least squares line to the scatterplot, without a shaded band around it. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-3
 #| echo: false
 learnr2::question(
-  "Add the least squares line to the scatterplot, without a shaded band around it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add the least squares line to the scatterplot, without a shaded band around it. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -257,14 +261,16 @@ possum |>
 
 Color the points by `sex`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-4
 #| echo: false
 learnr2::question(
-  "Color the points by sex. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Color the points by sex. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -476,14 +482,16 @@ possum_fit |>
 
 Start a new chunk with a residual plot for `possum_fit`: each possum's residual against its fitted value, with a dashed horizontal line at zero. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-11
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a residual plot for possum_fit: each possum's residual against its fitted value, with a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a residual plot for possum_fit: each possum's residual against its fitted value, with a dashed horizontal line at zero. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -511,14 +519,16 @@ Creating a residual plot is sort of like tipping the scatterplot over so the reg
 
 Replace the residual plot with a scatterplot of `head_l` against `total_l`, with the fitted values from `possum_fit` drawn as a line. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-12
 #| echo: false
 learnr2::question(
-  "Replace the residual plot with a scatterplot of head_l against total_l, with the fitted values from possum_fit drawn as a line. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the residual plot with a scatterplot of head_l against total_l, with the fitted values from possum_fit drawn as a line. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -544,14 +554,16 @@ Every fitted value lies on one straight line, and each point's vertical distance
 
 Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-13
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -622,14 +634,16 @@ Fitting linear models by eye is open to criticism since it is based on an indivi
 
 Start a new chunk with a scatterplot of `gift_aid` against `family_income`, using `elmhurst`, with the least squares line and no shaded band. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: least-squares-regression-and-outliers-1
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a scatterplot of gift_aid against family_income, using elmhurst, with the least squares line and no shaded band. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a scatterplot of gift_aid against family_income, using elmhurst, with the least squares line and no shaded band. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -807,14 +821,16 @@ $R^2$ corresponds exactly to the squared value of the correlation: $(-0.499)^2 =
 
 Replace the code in that chunk with a histogram of `total_pr` from `mariokart`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: least-squares-regression-and-outliers-7
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of total_pr from mariokart. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of total_pr from mariokart. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1002,14 +1018,16 @@ With the two bundles, condition explains 1.6% of the variation in price, and wit
 
 Replace the table with a scatterplot of `total_pr` against an indicator equal to 1 for new games and 0 for used ones, for the auctions under \$100. Jitter the points a little horizontally, and add the least squares line. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: least-squares-regression-and-outliers-13
 #| echo: false
 learnr2::question(
-  "Replace the table with a scatterplot of total_pr against an indicator equal to 1 for new games and 0 for used ones, for the auctions under \\$100. Jitter the points a little horizontally, and add the least squares line. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the table with a scatterplot of total_pr against an indicator equal to 1 for new games and 0 for used ones, for the auctions under \\$100. Jitter the points a little horizontally, and add the least squares line. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1036,14 +1054,16 @@ To incorporate the game condition variable into a regression equation, we must c
 
 Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: least-squares-regression-and-outliers-14
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

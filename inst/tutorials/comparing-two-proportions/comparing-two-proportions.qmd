@@ -477,14 +477,16 @@ The resulting interval, -0.067 to 0.327 with a standard error of 0.098, is calle
 
 Replace the standard error code with two histograms, one above the other: the shuffled differences in `cpr_null` and the bootstrap differences in `cpr_boot`, each with a vertical line at the observed difference. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-11
 #| echo: false
 learnr2::question(
-  "Replace the standard error code with two histograms, one above the other: the shuffled differences in cpr_null and the bootstrap differences in cpr_boot, each with a vertical line at the observed difference. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the standard error code with two histograms, one above the other: the shuffled differences in cpr_null and the bootstrap differences in cpr_boot, each with a vertical line at the observed difference. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -512,14 +514,16 @@ Shuffling assumes the null hypothesis, so the shuffled differences center on 0, 
 
 Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -958,14 +962,16 @@ The *Z score* is a ratio of how the two sample proportions differ as compared to
 
 Replace the code in that chunk with a histogram of the shuffled differences in `mammo_null`, on a density scale, with the normal curve that the null hypothesis implies drawn over it, centered at zero with the pooled standard error, and a dashed line at `mammo_obs`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the shuffled differences in mammo_null, on a density scale, with the normal curve that the null hypothesis implies drawn over it, centered at zero with the pooled standard error, and a dashed line at mammo_obs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the shuffled differences in mammo_null, on a density scale, with the normal curve that the null hypothesis implies drawn over it, centered at zero with the pooled standard error, and a dashed line at mammo_obs. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -995,14 +1001,16 @@ The normal curve traces the shuffled differences closely, and the observed diffe
 
 Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

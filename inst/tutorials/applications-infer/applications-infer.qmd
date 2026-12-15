@@ -601,14 +601,16 @@ The $t$-interval, 15.7% to 58.8% on 21 degrees of freedom, is wider still, and i
 
 Replace the code in that chunk with a histogram of the 1,000 bootstrap means in `boot_eng_4`, with vertical lines at the two ends of the 95% percentile interval. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: a-confidence-interval-for-one-mean-14
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the 1,000 bootstrap means in boot_eng_4, with vertical lines at the two ends of the 95% percentile interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the 1,000 bootstrap means in boot_eng_4, with vertical lines at the two ends of the 95% percentile interval. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -636,14 +638,16 @@ The bootstrap means pile up around 37, though no English speaker scored near 37.
 
 Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: a-confidence-interval-for-one-mean-15
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1081,14 +1085,16 @@ The $t$-tests give p-values of 0.003 and 0.094, against our 0.002 and 0.114 by s
 
 Replace the code in that chunk with a bar plot of the mean `redundant_perc` for each display size and language: one bar for each language, side by side, within each display size. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: testing-paired-and-independent-means-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a bar plot of the mean redundant_perc for each display size and language: one bar for each language, side by side, within each display size. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a bar plot of the mean redundant_perc for each display size and language: one bar for each language, side by side, within each display size. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1114,14 +1120,16 @@ Usage rises from 4 to 16 items in both languages, and the gap between languages 
 
 Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: testing-paired-and-independent-means-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

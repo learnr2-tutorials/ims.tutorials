@@ -502,14 +502,16 @@ The *discernibility level* provides the cutoff for the p-value which will lead t
 
 Replace the code in that chunk with a histogram of the 1,000 differences in `cpr_null`, one bar for each value, with the bars at least as far from zero as 0.13, in either direction, in a different color. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: two-sided-hypotheses-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the 1,000 differences in cpr_null, one bar for each value, with the bars at least as far from zero as 0.13, in either direction, in a different color. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the 1,000 differences in cpr_null, one bar for each value, with the bars at least as far from zero as 0.13, in either direction, in a different color. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -534,14 +536,16 @@ A *Type II error* is failing to reject the null hypothesis when the alternative 
 
 Improve the plot. Color the extreme bars red and the others gray, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: two-sided-hypotheses-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Color the extreme bars red and the others gray, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Color the extreme bars red and the others gray, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -960,14 +964,16 @@ Power climbs from 0.335 with 90 patients (a fresh simulation, so not 0.308) to 0
 
 Replace the table with a plot of power against the number of patients, with a line and a point for each sample size. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: type-i-error-rate-and-power-10
 #| echo: false
 learnr2::question(
-  "Replace the table with a plot of power against the number of patients, with a line and a point for each sample size. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the table with a plot of power against the number of patients, with a line and a point for each sample size. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -994,14 +1000,16 @@ The curve rises steeply at first and then flattens as it nears 1, so each extra 
 
 Improve the plot. Show the y-axis as percentages from 0 to 100%, add a dashed line at the 5% discernibility level, label each point with its power, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: type-i-error-rate-and-power-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Show the y-axis as percentages from 0 to 100%, add a dashed line at the 5% discernibility level, label each point with its power, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Show the y-axis as percentages from 0 to 100%, add a dashed line at the 5% discernibility level, label each point with its power, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

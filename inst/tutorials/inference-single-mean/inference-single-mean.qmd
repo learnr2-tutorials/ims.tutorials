@@ -253,14 +253,16 @@ Three 5K runners have no time at all, while every 10-mile runner has one. The 5K
 
 Replace the code in that chunk with a histogram of the finishing times, in minutes, of the 10 Mile runners only, with bars 5 minutes wide. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-4
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the finishing times, in minutes, of the 10 Mile runners only, with bars 5 minutes wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the finishing times, in minutes, of the 10 Mile runners only, with bars 5 minutes wide. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -583,14 +585,16 @@ Although there is a mathematical model which describes how $s$ varies from sampl
 
 Replace the code in that chunk with a histogram of the bootstrapped means in `boot_means`, with bars half a minute wide. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-14
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the bootstrapped means in boot_means, with bars half a minute wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the bootstrapped means in boot_means, with bars half a minute wide. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -614,14 +618,16 @@ The bootstrapped means pile up around 98.8 in a symmetric bell, from 91.7 to 105
 
 Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in `run17` with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-15
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in run17 with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in run17 with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -729,14 +735,16 @@ The formula's 1.66 minutes, the chapter's number, is close to the 1.64 from the 
 
 The model has two conditions, independence and normality, and a random sample satisfies the first. To check the second, replace the code in that chunk with a histogram of `time` in `run17_sample`, with bars 5 minutes wide, as in the chapter. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-2
 #| echo: false
 learnr2::question(
-  "The model has two conditions, independence and normality, and a random sample satisfies the first. To check the second, replace the code in that chunk with a histogram of time in run17_sample, with bars 5 minutes wide, as in the chapter. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "The model has two conditions, independence and normality, and a random sample satisfies the first. To check the second, replace the code in that chunk with a histogram of time in run17_sample, with bars 5 minutes wide, as in the chapter. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -760,14 +768,16 @@ If the sample size $n$ is large and there are no **particularly extreme** outlie
 
 Replace the histogram with a box plot of `time` in `run17_sample`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-3
 #| echo: false
 learnr2::question(
-  "Replace the histogram with a box plot of time in run17_sample. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the histogram with a box plot of time in run17_sample. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -793,14 +803,16 @@ It's often helpful to also visualize the data using a box plot to assess skewnes
 
 Replace the code in that chunk with a plot of four curves from −5 to 5, in different colors: the standard normal distribution and the $t$-distributions with 2, 8, and 99 degrees of freedom. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-4
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a plot of four curves from −5 to 5, in different colors: the standard normal distribution and the $t$-distributions with 2, 8, and 99 degrees of freedom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a plot of four curves from −5 to 5, in different colors: the standard normal distribution and the $t$-distributions with 2, 8, and 99 degrees of freedom. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1061,14 +1073,16 @@ One line returns the T score, the 99 degrees of freedom, the p-value, and the 95
 
 Replace the code in that chunk with a histogram of `null_means`, on a density scale, with bars half a minute wide. Draw over it the curve the mathematical model implies for the sample mean under the null: a $t$-distribution with 99 degrees of freedom, centered at 93.29 and scaled by the standard error. Add a dashed line at the observed mean. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of null_means, on a density scale, with bars half a minute wide. Draw over it the curve the mathematical model implies for the sample mean under the null: a $t$-distribution with 99 degrees of freedom, centered at 93.29 and scaled by the standard error. Add a dashed line at the observed mean. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of null_means, on a density scale, with bars half a minute wide. Draw over it the curve the mathematical model implies for the sample mean under the null: a $t$-distribution with 99 degrees of freedom, centered at 93.29 and scaled by the standard error. Add a dashed line at the observed mean. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1096,14 +1110,16 @@ The $t$ curve's slightly thicker tails are why its p-value, 0.0013, is larger th
 
 Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

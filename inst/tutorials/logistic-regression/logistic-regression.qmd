@@ -511,14 +511,16 @@ To convert from values on the logistic regression scale to the probability scale
 
 Replace the code in that chunk with a plot of the logit curve: probability on the y-axis against its logit on the x-axis, for logits from -5 to 6. Add the two callback rates, with and without honors, as points on the curve. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modelling-the-probability-of-an-event-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a plot of the logit curve: probability on the y-axis against its logit on the x-axis, for logits from -5 to 6. Add the two callback rates, with and without honors, as points on the curve. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a plot of the logit curve: probability on the y-axis against its logit on the x-axis, for logits from -5 to 6. Add the two callback rates, with and without honors, as points on the curve. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -546,14 +548,16 @@ The curve is flat near 0 and 1 and steep in the middle, so one step on the logit
 
 Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modelling-the-probability-of-an-event-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -952,14 +956,16 @@ At 10% women, a woman meets a biased reviewer nine times as often as a man does,
 
 Back to the resumes. Replace the code in that chunk with a line plot of the predicted probability of a callback against years of experience, from 1 to 25 years, with one line for each `race`. Use the model without `college_degree`, and otherwise the chapter's example applicant: a man applying in Chicago, with no honors, no military experience, and an email address. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: logistic-model-with-many-variables-11
 #| echo: false
 learnr2::question(
-  "Back to the resumes. Replace the code in that chunk with a line plot of the predicted probability of a callback against years of experience, from 1 to 25 years, with one line for each race. Use the model without college_degree, and otherwise the chapter's example applicant: a man applying in Chicago, with no honors, no military experience, and an email address. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Back to the resumes. Replace the code in that chunk with a line plot of the predicted probability of a callback against years of experience, from 1 to 25 years, with one line for each race. Use the model without college_degree, and otherwise the chapter's example applicant: a man applying in Chicago, with no honors, no military experience, and an email address. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -990,14 +996,16 @@ The gap between the lines widens in percentage points as experience grows, but t
 
 Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: logistic-model-with-many-variables-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

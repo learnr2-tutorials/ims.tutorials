@@ -372,14 +372,16 @@ Prices vary from book to book with a standard deviation of about \$55, but the d
 
 Replace the code in that chunk with a scatterplot of the Amazon price against the bookstore price, one point per book, with a line where the two prices are equal. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-8
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of the Amazon price against the bookstore price, one point per book, with a line where the two prices are equal. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of the Amazon price against the bookstore price, one point per book, with a line where the two prices are equal. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -624,14 +626,16 @@ Our SE interval runs from -\$0.62 to \$7.78, close to the chapter's (-\$0.65, \$
 
 Start a new chunk with a histogram of the 10,000 shuffled means in `null_dist`, with bars 0.25 wide. Add vertical lines at the observed mean difference and at its negative. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-15
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a histogram of the 10,000 shuffled means in null_dist, with bars 0.25 wide. Add vertical lines at the observed mean difference and at its negative. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a histogram of the 10,000 shuffled means in null_dist, with bars 0.25 wide. Add vertical lines at the observed mean difference and at its negative. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -656,14 +660,16 @@ As expected (because the differences were generated under the null hypothesis), 
 
 Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-16
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -826,14 +832,16 @@ Nine books appear twice, each used by two cross-listed courses or by two courses
 
 The second condition is large samples and no extreme outliers. Replace the code in that chunk with a histogram of `price_diff`, with bars \$10 wide. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-4
 #| echo: false
 learnr2::question(
-  "The second condition is large samples and no extreme outliers. Replace the code in that chunk with a histogram of price_diff, with bars \\$10 wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "The second condition is large samples and no extreme outliers. Replace the code in that chunk with a histogram of price_diff, with bars \\$10 wide. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1040,14 +1048,16 @@ We are 95% confident that the UCLA Bookstore is, on average, between \$0.32 and 
 
 Replace the code in that chunk with a histogram of the bootstrapped means in `boot_dist`, with bars 0.25 wide and density on the y-axis. Lay over it the t-model for the mean difference: a t-distribution with 67 degrees of freedom, centered at 3.58 and scaled by the standard error, 1.63. Add dashed vertical lines at the 95% interval, 0.33 and 6.83. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-11
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the bootstrapped means in boot_dist, with bars 0.25 wide and density on the y-axis. Lay over it the t-model for the mean difference: a t-distribution with 67 degrees of freedom, centered at 3.58 and scaled by the standard error, 1.63. Add dashed vertical lines at the 95% interval, 0.33 and 6.83. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the bootstrapped means in boot_dist, with bars 0.25 wide and density on the y-axis. Lay over it the t-model for the mean difference: a t-distribution with 67 degrees of freedom, centered at 3.58 and scaled by the standard error, 1.63. Add dashed vertical lines at the 95% interval, 0.33 and 6.83. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1073,14 +1083,16 @@ The t curve follows the bootstrap histogram closely, though the histogram leans 
 
 Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

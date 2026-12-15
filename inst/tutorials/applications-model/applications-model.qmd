@@ -337,14 +337,16 @@ All of the variables seem to be positively associated with price (higher values 
 
 Replace the code in that chunk with a scatterplot of `price` against `area`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modeling-price-with-area-7
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of price against area. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of price against area. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -496,14 +498,16 @@ The residuals from the linear model can be used to assess whether a linear model
 
 Start a new chunk with a residual plot for `price_area`: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modeling-price-with-area-12
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a residual plot for price_area: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a residual plot for price_area: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -529,14 +533,16 @@ The residual plot shows that the relationship between `area` and `price` of a ho
 
 Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modeling-price-with-area-13
 #| echo: false
 learnr2::question(
-  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -869,14 +875,16 @@ The model predicts \$298,152 (the book's \$297,570 uses rounded coefficients). I
 
 Replace the prediction in that chunk with a residual plot for `price_final`: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modeling-price-with-multiple-variables-9
 #| echo: false
 learnr2::question(
-  "Replace the prediction in that chunk with a residual plot for price_final: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the prediction in that chunk with a residual plot for price_final: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -905,14 +913,16 @@ There is one extreme outlier, a house whose actual sale price is a lot lower tha
 
 Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: modeling-price-with-multiple-variables-10
 #| echo: false
 learnr2::question(
-  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

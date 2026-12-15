@@ -341,14 +341,16 @@ A table that summarizes data for two categorical variables in this way is called
 
 Replace the code in that chunk with a bar plot of the number of loans at each level of `homeownership`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-6
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a bar plot of the number of loans at each level of homeownership. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a bar plot of the number of loans at each level of homeownership. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -372,14 +374,16 @@ A *bar plot* is a common way to display a single categorical variable. The bars 
 
 Change the bar plot so that it shows the proportion of loans at each level of `homeownership` rather than the count. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-7
 #| echo: false
 learnr2::question(
-  "Change the bar plot so that it shows the proportion of loans at each level of homeownership rather than the count. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the bar plot so that it shows the proportion of loans at each level of homeownership rather than the count. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -405,14 +409,16 @@ Nearly half of borrowers, 47.9%, have a mortgage, while 38.6% rent and 13.5% own
 
 Replace the code in that chunk with a stacked bar plot: the count of loans at each level of `homeownership`, with each bar filled by `application_type`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-8
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a stacked bar plot: the count of loans at each level of homeownership, with each bar filled by application_type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a stacked bar plot: the count of loans at each level of homeownership, with each bar filled by application_type. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -436,14 +442,16 @@ This plot most clearly displays that loan applicants most commonly live in mortg
 
 Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each `application_type` within each level of `homeownership`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-9
 #| echo: false
 learnr2::question(
-  "Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each application_type within each level of homeownership. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each application_type within each level of homeownership. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -467,14 +475,16 @@ This is a *standardized bar plot*, also known as a *filled bar plot*. Since the 
 
 Change the plot so that the two application types sit side by side within each level of `homeownership` instead of on top of each other. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-10
 #| echo: false
 learnr2::question(
-  "Change the plot so that the two application types sit side by side within each level of homeownership instead of on top of each other. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the plot so that the two application types sit side by side within each level of homeownership instead of on top of each other. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -592,14 +602,16 @@ A higher fraction of plain text emails are spam (209/1195 = 17.5%) than compared
 
 Replace the code in that chunk with the standardized bar plot of `application_type` within `homeownership` again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-14
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the standardized bar plot of application_type within homeownership again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the standardized bar plot of application_type within homeownership again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -733,14 +745,16 @@ Growing counties have a median household income of $52,080, against $44,842 for 
 
 Replace the summary with a histogram of `median_hh_income` from `county_change`, filled by `change`, with the two groups overlapping and semi-transparent. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-3
 #| echo: false
 learnr2::question(
-  "Replace the summary with a histogram of median_hh_income from county_change, filled by change, with the two groups overlapping and semi-transparent. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the summary with a histogram of median_hh_income from county_change, filled by change, with the two groups overlapping and semi-transparent. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -768,14 +782,16 @@ Color can be used to split histograms for numerical variables by levels of a cat
 
 Replace the histogram with side-by-side box plots of `median_hh_income`, one for each `change` group. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-4
 #| echo: false
 learnr2::question(
-  "Replace the histogram with side-by-side box plots of median_hh_income, one for each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the histogram with side-by-side box plots of median_hh_income, one for each change group. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -803,14 +819,16 @@ The side-by-side box plots are especially useful for comparing centers and sprea
 
 Replace the box plots with a ridge plot: a density curve of `median_hh_income` for each `change` group, stacked on the same scale. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-5
 #| echo: false
 learnr2::question(
-  "Replace the box plots with a ridge plot: a density curve of median_hh_income for each change group, stacked on the same scale. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the box plots with a ridge plot: a density curve of median_hh_income for each change group, stacked on the same scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -872,14 +890,16 @@ Most metro counties grew, 829 of 1,165, while most non-metro counties did not, 1
 
 Replace the count with histograms of `median_hh_income`, one panel for each combination of `change` and `metro`, laid out with `change` in rows and `metro` in columns. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-7
 #| echo: false
 learnr2::question(
-  "Replace the count with histograms of median_hh_income, one panel for each combination of change and metro, laid out with change in rows and metro in columns. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the count with histograms of median_hh_income, one panel for each combination of change and metro, laid out with change in rows and metro in columns. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -909,14 +929,16 @@ In *faceting*, we split (facet) the graphical display of the data across plottin
 
 Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-8
 #| echo: false
 learnr2::question(
-  "Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

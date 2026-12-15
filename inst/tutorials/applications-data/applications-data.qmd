@@ -402,14 +402,16 @@ The `time` variable is trickier to classify -- we can think of it as numerical, 
 
 Replace the code in that chunk with a scatterplot of `time_min` against `year` for Men's races after 1950, with points colored by `type`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: case-study-olympic-1500m-10
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of time_min against year for Men's races after 1950, with points colored by type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of time_min against year for Men's races after 1950, with points colored by type. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -464,14 +466,16 @@ In the Rio de Janeiro 2016 Games, the T13 gold medal athlete ran faster (3:48.29
 
 Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: case-study-olympic-1500m-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -570,14 +574,16 @@ The book compares Olympic and T11 runners, the two extremes of visual impairment
 
 Start a new chunk with a scatterplot of `time_min` against `year` for `men_1500`, with a single straight trend line fit to all the points. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simpsons-paradox-2
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a scatterplot of time_min against year for men_1500, with a single straight trend line fit to all the points. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a scatterplot of time_min against year for men_1500, with a single straight trend line fit to all the points. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -602,14 +608,16 @@ The line of best fit shows a *positive* relationship between race time and year.
 
 Color the points by `type` and fit a separate trend line to each type. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simpsons-paradox-3
 #| echo: false
 learnr2::question(
-  "Color the points by type and fit a separate trend line to each type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Color the points by type and fit a separate trend line to each type. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -666,14 +674,16 @@ Often the paradox happens because the third variable (here, race type) is imbala
 
 Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simpsons-paradox-5
 #| echo: false
 learnr2::question(
-  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -705,14 +715,16 @@ men_1500 |>
 
 The book asks whether the paradox also holds in the Women's division. Start a new chunk with a scatterplot of `time_min` against `year` for Women's Olympic and T11 races, colored by `type`, with a separate trend line for each type. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simpsons-paradox-6
 #| echo: false
 learnr2::question(
-  "The book asks whether the paradox also holds in the Women's division. Start a new chunk with a scatterplot of time_min against year for Women's Olympic and T11 races, colored by type, with a separate trend line for each type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "The book asks whether the paradox also holds in the Women's division. Start a new chunk with a scatterplot of time_min against year for Women's Olympic and T11 races, colored by type, with a separate trend line for each type. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

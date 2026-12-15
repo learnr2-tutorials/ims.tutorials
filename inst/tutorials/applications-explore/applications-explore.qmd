@@ -282,14 +282,16 @@ Labor, at 31%, is the biggest cost, and cutting tools, at 3%, the smallest. Buil
 
 Replace the printing so that the chunk draws a pie chart of `percent`, with one slice for each `category`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-3
 #| echo: false
 learnr2::question(
-  "Replace the printing so that the chunk draws a pie chart of percent, with one slice for each category. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the printing so that the chunk draws a pie chart of percent, with one slice for each category. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -314,14 +316,16 @@ Can your eye tell how different Buildings and Administration is from Workplace m
 
 Replace the pie chart with a bar plot of the same numbers, with horizontal bars sorted from the largest cost to the smallest. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-4
 #| echo: false
 learnr2::question(
-  "Replace the pie chart with a bar plot of the same numbers, with horizontal bars sorted from the largest cost to the smallest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the pie chart with a bar plot of the same numbers, with horizontal bars sorted from the largest cost to the smallest. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -345,14 +349,16 @@ The 5-point gap between Buildings and Administration and Workplace materials is 
 
 Give each bar its own color. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-5
 #| echo: false
 learnr2::question(
-  "Give each bar its own color. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Give each bar its own color. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -376,14 +382,16 @@ Colors can be distracting when they are only used to brighten up the plot. These
 
 Color the Buildings and Administration bar to draw attention to it, make the other four bars gray, and remove the legend. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-6
 #| echo: false
 learnr2::question(
-  "Color the Buildings and Administration bar to draw attention to it, make the other four bars gray, and remove the legend. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Color the Buildings and Administration bar to draw attention to it, make the other four bars gray, and remove the legend. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -476,14 +484,16 @@ Twelve months for each of six years gives 72 rows. The new `year` column holds t
 
 Replace the printing with a line plot of `hires` by `month`, with one line for each `year`, each in its own color. Keep the lines that read and pivot the file. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-9
 #| echo: false
 learnr2::question(
-  "Replace the printing with a line plot of hires by month, with one line for each year, each in its own color. Keep the lines that read and pivot the file. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the printing with a line plot of hires by month, with one line for each year, each in its own color. Keep the lines that read and pivot the file. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -510,14 +520,16 @@ Every year rises in June, peaks in July, and falls back by November. The six col
 
 Draw all six lines in a single color, with no legend. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-10
 #| echo: false
 learnr2::question(
-  "Draw all six lines in a single color, with no legend. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Draw all six lines in a single color, with no legend. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -544,14 +556,16 @@ Color is best used to draw attention, and here no year needs it. In one color, t
 
 Add a vertical line at July and a text annotation beside it that explains the spike: hires always peak in July, which is the start of Duke's fiscal year. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-11
 #| echo: false
 learnr2::question(
-  "Add a vertical line at July and a text annotation beside it that explains the spike: hires always peak in July, which is the start of Duke's fiscal year. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a vertical line at July and a text annotation beside it that explains the spike: hires always peak in July, which is the start of Duke's fiscal year. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -581,14 +595,16 @@ For many graphs, an important aspect is the inclusion of information which is no
 
 Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the years and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: simplicity-color-and-story-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the years and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the years and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -779,14 +795,16 @@ The chapter says YouGov asked 1,639 Great Britain adults, but its own counts add
 
 Replace the code in that chunk with a bar chart of the total number of respondents giving each `opinion`, with the answers on the y-axis. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-5
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a bar chart of the total number of respondents giving each opinion, with the answers on the y-axis. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a bar chart of the total number of respondents giving each opinion, with the answers on the y-axis. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -811,14 +829,16 @@ The plot sorts the answers alphabetically, with Don't know at the bottom and Ver
 
 Order the bars by the number of respondents, with the longest bar at the top. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-6
 #| echo: false
 learnr2::question(
-  "Order the bars by the number of respondents, with the longest bar at the top. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Order the bars by the number of respondents, with the longest bar at the top. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -843,14 +863,16 @@ Sometimes it makes sense to order the bars from tallest to shortest (or vice ver
 
 Put the bars in the order the survey offered the answers, with Very well at the top and Don't know at the bottom. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-7
 #| echo: false
 learnr2::question(
-  "Put the bars in the order the survey offered the answers, with Very well at the top and Don't know at the bottom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Put the bars in the order the survey offered the answers, with Very well at the top and Don't know at the bottom. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -909,14 +931,16 @@ A categorical variable stored with its levels in a fixed order carries that orde
 
 Start a new chunk with a stacked bar chart of `brexit`, with one vertical bar for each `region`, divided into segments by `opinion`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-9
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a stacked bar chart of brexit, with one vertical bar for each region, divided into segments by opinion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a stacked bar chart of brexit, with one vertical bar for each region, divided into segments by opinion. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -940,14 +964,16 @@ The bars' heights mostly show how many people were polled in each region: 552 in
 
 Make the bars horizontal, with the regions on the y-axis. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-10
 #| echo: false
 learnr2::question(
-  "Make the bars horizontal, with the regions on the y-axis. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Make the bars horizontal, with the regions on the y-axis. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -971,14 +997,16 @@ The easier the categories are to read, the more the reader will learn from the v
 
 Make each bar show the proportion of the region's respondents giving each answer, so that every bar has the same length. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-11
 #| echo: false
 learnr2::question(
-  "Make each bar show the proportion of the region's respondents giving each answer, so that every bar has the same length. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Make each bar show the proportion of the region's respondents giving each answer, so that every bar has the same length. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1002,14 +1030,16 @@ Stacked bar plots tell one part of a story. These proportions show that Scotland
 
 Replace the code in that chunk with a separate bar chart of the number of respondents giving each `opinion` for each `region`, side by side, with the answers on the y-axis in the survey's order. Use few enough tick marks that the numbers on the x-axes do not run together. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a separate bar chart of the number of respondents giving each opinion for each region, side by side, with the answers on the y-axis in the survey's order. Use few enough tick marks that the numbers on the x-axes do not run together. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a separate bar chart of the number of respondents giving each opinion for each region, side by side, with the answers on the y-axis in the survey's order. Use few enough tick marks that the numbers on the x-axes do not run together. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1035,14 +1065,16 @@ Splitting one plot into a panel for each group is called faceting, and it shows 
 
 Return to the stacked bar chart of proportions, and color its segments with the cividis color scale. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-13
 #| echo: false
 learnr2::question(
-  "Return to the stacked bar chart of proportions, and color its segments with the cividis color scale. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Return to the stacked bar chart of proportions, and color its segments with the cividis color scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1067,14 +1099,16 @@ Default or rainbow colors are not always the choice which will best distinguish 
 
 Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: order-labels-purpose-and-color-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

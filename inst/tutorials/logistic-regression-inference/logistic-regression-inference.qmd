@@ -474,14 +474,16 @@ The 3,921 emails get only 107 distinct predictions, and 2,260 of them, 58%, shar
 
 Start a new chunk that plots, for every email, its predicted probability of being spam on the x-axis against whether it actually was spam on the y-axis. Jitter the points so that emails with the same values do not sit on top of each other. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: model-output-and-diagnostics-11
 #| echo: false
 learnr2::question(
-  "Start a new chunk that plots, for every email, its predicted probability of being spam on the x-axis against whether it actually was spam on the y-axis. Jitter the points so that emails with the same values do not sit on top of each other. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk that plots, for every email, its predicted probability of being spam on the x-axis against whether it actually was spam on the y-axis. Jitter the points so that emails with the same values do not sit on top of each other. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -579,14 +581,16 @@ We can use the confidence intervals to roughly gauge whether anything might be a
 
 Change the code so that, instead of the table, it plots each bucket's observed proportion against its average predicted probability, with the confidence interval as an error bar, and a dashed line where observed equals predicted. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: model-output-and-diagnostics-14
 #| echo: false
 learnr2::question(
-  "Change the code so that, instead of the table, it plots each bucket's observed proportion against its average predicted probability, with the confidence interval as an error bar, and a dashed line where observed equals predicted. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the code so that, instead of the table, it plots each bucket's observed proportion against its average predicted probability, with the confidence interval as an error bar, and a dashed line where observed equals predicted. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -621,14 +625,16 @@ If the model does a good job describing the data, the plotted points should fall
 
 Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: model-output-and-diagnostics-15
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1116,14 +1122,16 @@ The larger model's accuracy runs from 0.76 to 0.82, against 0.23 to 0.26 for the
 
 Change the code so that, instead of the table, it plots `spamTP` and `notspamTP` for each fold, with the model on the x-axis and a different color for each of the two measures. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-13
 #| echo: false
 learnr2::question(
-  "Change the code so that, instead of the table, it plots spamTP and notspamTP for each fold, with the model on the x-axis and a different color for each of the two measures. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the code so that, instead of the table, it plots spamTP and notspamTP for each fold, with the model on the x-axis and a different color for each of the two measures. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1163,14 +1171,16 @@ The two colors cross: the smaller model sits high on `spamTP` and low on `notspa
 
 Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

@@ -511,14 +511,16 @@ Now 24 of 1,000 shuffles reach 0.292, a proportion of 0.024, close to the chapte
 
 Start a new chunk with a histogram of the 1,000 shuffled differences in `sex_null`, with a vertical line at the observed difference in `sex_obs`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: sex-discrimination-case-study-11
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a histogram of the 1,000 shuffled differences in sex_null, with a vertical line at the observed difference in sex_obs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a histogram of the 1,000 shuffled differences in sex_null, with a vertical line at the observed difference in sex_obs. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -543,14 +545,16 @@ The histogram is centered near zero, and the observed 0.292 sits in its right ta
 
 Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: sex-discrimination-case-study-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -681,14 +685,16 @@ opportunity_cost |>
 
 Replace the code in that chunk with a horizontal bar chart that shows, for each `group`, the proportion of students who made each `decision`, with every bar filled to 100%. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: opportunity-cost-case-study-3
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a horizontal bar chart that shows, for each group, the proportion of students who made each decision, with every bar filled to 100%. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a horizontal bar chart that shows, for each group, the proportion of students who made each decision, with every bar filled to 100%. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -945,14 +951,16 @@ We say that the data provide *statistically discernible* evidence against the nu
 
 Replace the table with a histogram of the 1,000 shuffled differences in `opp_null`, with a vertical line at the observed difference in `opp_obs`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: opportunity-cost-case-study-11
 #| echo: false
 learnr2::question(
-  "Replace the table with a histogram of the 1,000 shuffled differences in opp_null, with a vertical line at the observed difference in opp_obs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the table with a histogram of the 1,000 shuffled differences in opp_null, with a vertical line at the observed difference in opp_obs. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -977,14 +985,16 @@ Under the null hypothesis (no treatment effect), we would observe a difference o
 
 Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: opportunity-cost-case-study-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

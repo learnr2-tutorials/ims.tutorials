@@ -534,14 +534,16 @@ The bootstrap estimate of the standard error is 1.98. The next section checks it
 
 Replace the code in that chunk with a histogram of the 1,000 bootstrap differences, with bars 0.5 wide. Add a solid vertical line at the observed difference, 7.83, and dashed vertical lines at the ends of our 90% interval, 4.56 and 11.2. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of the 1,000 bootstrap differences, with bars 0.5 wide. Add a solid vertical line at the observed difference, 7.83, and dashed vertical lines at the ends of our 90% interval, 4.56 and 11.2. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of the 1,000 bootstrap differences, with bars 0.5 wide. Add a solid vertical line at the observed difference, 7.83, and dashed vertical lines at the ends of our 90% interval, 4.56 and 11.2. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -572,14 +574,16 @@ The smallest of the 1,000 bootstrap differences is 2.04, so none reaches zero. B
 
 Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: randomization-and-bootstrapping-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -743,14 +747,16 @@ Babies of nonsmokers averaged 7.27 pounds, and babies of smokers 6.68. The avera
 
 Replace the code in that chunk with histograms of `weight`, one for each `habit`, side by side, with bars 1 pound wide and each panel's y-axis on its own scale. Keep dropping the births with a missing `habit`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-t-distribution-for-two-means-4
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with histograms of weight, one for each habit, side by side, with bars 1 pound wide and each panel's y-axis on its own scale. Keep dropping the births with a missing habit. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with histograms of weight, one for each habit, side by side, with bars 1 pound wide and each panel's y-axis on its own scale. Keep dropping the births with a missing habit. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1008,14 +1014,16 @@ The formula's SE, 1.95, is close to the bootstrap's 1.98, and the interval, 3.33
 
 Back to the exams. Replace the code in that chunk with a histogram of the shuffled differences in `null_dist`, with bars 1 point wide and density on the y-axis. Lay over it a t-distribution with 54 degrees of freedom, stretched to the scale of the data by the standard error, 2.60: its height at a difference x is the t density at x / 2.60, divided by 2.60. Add dashed vertical lines at the observed difference and its mirror image, 3.14 and -3.14. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-t-distribution-for-two-means-12
 #| echo: false
 learnr2::question(
-  "Back to the exams. Replace the code in that chunk with a histogram of the shuffled differences in null_dist, with bars 1 point wide and density on the y-axis. Lay over it a t-distribution with 54 degrees of freedom, stretched to the scale of the data by the standard error, 2.60: its height at a difference x is the t density at x / 2.60, divided by 2.60. Add dashed vertical lines at the observed difference and its mirror image, 3.14 and -3.14. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Back to the exams. Replace the code in that chunk with a histogram of the shuffled differences in null_dist, with bars 1 point wide and density on the y-axis. Lay over it a t-distribution with 54 degrees of freedom, stretched to the scale of the data by the standard error, 2.60: its height at a difference x is the t density at x / 2.60, divided by 2.60. Add dashed vertical lines at the observed difference and its mirror image, 3.14 and -3.14. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1041,14 +1049,16 @@ The t-curve, built only from the means, standard deviations, and sample sizes, t
 
 Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: the-t-distribution-for-two-means-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

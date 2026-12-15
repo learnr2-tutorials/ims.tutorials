@@ -193,14 +193,16 @@ Consider the `loan_amount` variable from the `loan50` dataset, which represents 
 
 Add a chunk with a scatterplot of `loan_amount` against `total_income`, using `loan50`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-1
 #| echo: false
 learnr2::question(
-  "Add a chunk with a scatterplot of loan_amount against total_income, using loan50. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a chunk with a scatterplot of loan_amount against total_income, using loan50. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -224,14 +226,16 @@ In any scatterplot, each point represents a single case, so there are 50 points.
 
 Replace the code in that chunk with a dot plot of `interest_rate`: one dot per loan, stacked where rates coincide. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-2
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a dot plot of interest_rate: one dot per loan, stacked where rates coincide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a dot plot of interest_rate: one dot per loan, stacked where rates coincide. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -284,14 +288,16 @@ The sample mean can be calculated as the sum of the observed values divided by t
 
 Replace the code in that chunk with a histogram of `interest_rate`, with bins 2.5 percentage points wide starting at 5. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-4
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a histogram of interest_rate, with bins 2.5 percentage points wide starting at 5. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a histogram of interest_rate, with bins 2.5 percentage points wide starting at 5. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -315,14 +321,16 @@ loan50 |>
 
 Replace the histogram with a density plot of `interest_rate`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-5
 #| echo: false
 learnr2::question(
-  "Replace the histogram with a density plot of interest_rate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the histogram with a density plot of interest_rate. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -411,14 +419,16 @@ loan50 |>
 
 Replace the code in that chunk with a box plot of `interest_rate`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-8
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a box plot of interest_rate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a box plot of interest_rate. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -507,14 +517,16 @@ The median and IQR did not move, while the mean rose from 11.57 to 11.74 and the
 
 Replace the code in that chunk with the histogram of `interest_rate` from before, with a vertical line at the mean and another at the median. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-11
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the histogram of interest_rate from before, with a vertical line at the mean and another at the median. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the histogram of interest_rate from before, with a vertical line at the mean and another at the median. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -540,14 +552,16 @@ The mean sits to the right of the median, pulled by the long right tail. If we a
 
 Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: center-spread-and-shape-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -617,14 +631,16 @@ When data are very strongly skewed, we sometimes transform them, so they are eas
 
 Start a new chunk with a histogram of `pop2017`, using the counties in `county` where it is known. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-1
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a histogram of pop2017, using the counties in county where it is known. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk with a histogram of pop2017, using the counties in county where it is known. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -649,14 +665,16 @@ Nearly all of the data fall into the left-most bin, and the extreme skew obscure
 
 Change the histogram so that the x-axis shows `pop2017` on a base-10 logarithmic scale. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-2
 #| echo: false
 learnr2::question(
-  "Change the histogram so that the x-axis shows pop2017 on a base-10 logarithmic scale. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the histogram so that the x-axis shows pop2017 on a base-10 logarithmic scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -682,14 +700,16 @@ A *transformation* is a rescaling of the data using a function. On the log scale
 
 Replace the code in that chunk with a scatterplot of `pop_change` against `pop2010`, for the counties where `pop_change` is known. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-3
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of pop_change against pop2010, for the counties where pop_change is known. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of pop_change against pop2010, for the counties where pop_change is known. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -714,14 +734,16 @@ It's difficult to decipher any interesting patterns because the population varia
 
 Put the x-axis of that scatterplot on a base-10 logarithmic scale. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-4
 #| echo: false
 learnr2::question(
-  "Put the x-axis of that scatterplot on a base-10 logarithmic scale. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Put the x-axis of that scatterplot on a base-10 logarithmic scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -747,14 +769,16 @@ If we apply a log10 transformation to the population variable, a positive associ
 
 Replace the code in that chunk with a scatterplot of `median_hh_income` against `poverty`, with a smooth curve through the points. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-5
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with a scatterplot of median_hh_income against poverty, with a smooth curve through the points. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with a scatterplot of median_hh_income against poverty, with a smooth curve through the points. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -815,14 +839,16 @@ Each of the 87,949 rows is one corner of one county's outline, with that county'
 
 Start a new chunk that draws `county_map` as a map of county outlines, each filled by its `poverty` rate. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-7
 #| echo: false
 learnr2::question(
-  "Start a new chunk that draws county_map as a map of county outlines, each filled by its poverty rate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk that draws county_map as a map of county outlines, each filled by its poverty rate. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -847,14 +873,16 @@ Notably, the deep south shows higher poverty rates, as does much of Arizona and 
 
 Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: transforming-and-mapping-data-8
 #| echo: false
 learnr2::question(
-  "Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```

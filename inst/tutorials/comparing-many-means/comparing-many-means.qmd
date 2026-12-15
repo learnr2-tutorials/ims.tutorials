@@ -378,14 +378,16 @@ Outfielders average 0.320, the chapter's point estimate of their mean, and the t
 
 Replace the code in that chunk with side-by-side box plots of `OBP` for each `position`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: batting-and-randomization-7
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with side-by-side box plots of OBP for each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with side-by-side box plots of OBP for each position. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -673,14 +675,16 @@ The p-value of the test is 0.036. At a discernibility level of 0.05, the p-value
 
 Replace the p-value with a histogram of the 1,000 shuffled F statistics in `class_null`, with a vertical line at the observed F in `class_F`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: batting-and-randomization-15
 #| echo: false
 learnr2::question(
-  "Replace the p-value with a histogram of the 1,000 shuffled F statistics in class_null, with a vertical line at the observed F in class_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the p-value with a histogram of the 1,000 shuffled F statistics in class_null, with a vertical line at the observed F in class_F. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -718,14 +722,16 @@ Unlike a difference in means, the shuffled F statistics can never be negative: t
 
 Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: batting-and-randomization-16
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -959,14 +965,16 @@ There are three conditions we must check for an ANOVA analysis: all observations
 
 Replace the ANOVA table with a histogram of `OBP` for each `position`, one panel per position, stacked vertically. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-many-means-5
 #| echo: false
 learnr2::question(
-  "There are three conditions we must check for an ANOVA analysis: all observations must be independent, the data in each group must be nearly normal (or each group must have reasonably large sample sizes), and the variance within each group must be approximately equal. Replace the ANOVA table with a histogram of OBP for each position, one panel per position, stacked vertically. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "There are three conditions we must check for an ANOVA analysis: all observations must be independent, the data in each group must be nearly normal (or each group must have reasonably large sample sizes), and the variance within each group must be approximately equal. Replace the ANOVA table with a histogram of OBP for each position, one panel per position, stacked vertically. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1110,14 +1118,16 @@ The F distribution puts 5% of its area above 3.02, and 5.2% of our shuffles land
 
 Replace the proportion with a histogram of the 1,000 shuffled F statistics in `mlb_null`, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in `mlb_F`. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-many-means-9
 #| echo: false
 learnr2::question(
-  "Replace the proportion with a histogram of the 1,000 shuffled F statistics in mlb_null, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in mlb_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the proportion with a histogram of the 1,000 shuffled F statistics in mlb_null, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in mlb_F. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
@@ -1154,14 +1164,16 @@ The curve traces the bars from the tall first bin down the long right tail, so t
 
 Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render.
 
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
 #| label: mathematical-model-for-many-means-10
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
   show_text = FALSE
 )
 ```
