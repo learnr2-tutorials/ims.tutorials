@@ -299,6 +299,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-3-test
 #| echo: true
+#| fig-alt: "Pie chart of percent, with one slice for each category, each in its own color: Buildings and Administration, Cutting tools, Labor, Machinery, and Workplace materials. Labor is the largest slice and Cutting tools the smallest, while the middle slices are hard to compare by eye."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
   ggplot(aes(x = "", y = percent, fill = category)) +
   geom_col() +
@@ -330,6 +331,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-4-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of percent by category, sorted from Labor, the longest bar at about 31, through Machinery, Buildings and Administration, and Workplace materials, down to Cutting tools at about 3."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
   ggplot(aes(x = percent, y = fct_reorder(category, percent))) +
   geom_col()
@@ -360,6 +362,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-5-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of percent by category, sorted from Labor, the longest bar, down to Cutting tools, the shortest, with each bar filled a different color and a legend that repeats the category names."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
   ggplot(aes(x = percent, y = fct_reorder(category, percent), fill = category)) +
   geom_col()
@@ -390,6 +393,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-6-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of percent by category, sorted from Labor, the longest bar, down to Cutting tools, the shortest, with the Buildings and Administration bar in red, the other four in gray, and no legend."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
   ggplot(aes(x = percent, y = fct_reorder(category, percent),
              fill = category == "Buildings and Administration")) +
@@ -489,6 +493,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-9-test
 #| echo: true
+#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12. Hires stay between about 200 and 300 through month 5, jump in month 6, peak near 800 in month 7, and fall back to about 200 by month 12."
 duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
 
 duke_hires |>
@@ -521,6 +526,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-10-test
 #| echo: true
+#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and a large red point marking the peak near 800 in month 7. Hires stay between about 200 and 300 through month 5 and fall back to about 200 by month 12."
 duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
 
 duke_hires |>
@@ -555,6 +561,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-11-test
 #| echo: true
+#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12, a large red point at the peak near 800 in month 7, and a dashed vertical line there labeled: Hires peak in July, which is the start of Duke's fiscal year. Hires stay between about 200 and 300 through month 5 and fall back to about 200 by month 12."
 duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
 
 duke_hires |>
@@ -573,7 +580,7 @@ For many graphs, an important aspect is the inclusion of information which is no
 
 ### Exercise 12
 
-Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render.
+Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -581,7 +588,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -592,6 +599,7 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-12-test
 #| echo: true
+#| fig-alt: "Line plot of Duke hires by month from Jan to Dec 2010, with the y-axis starting at zero and a red point and dashed line marking the July peak near 800, labeled as the start of Duke's fiscal year. July and August alone brought nearly a third of the year's 4,380 hires."
 duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
 
 duke_hires |>
@@ -790,6 +798,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-5-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of the number of respondents, n, giving each opinion, in alphabetical order from Very well at the top to Don't know at the bottom. Very badly is by far the longest bar, at about 800."
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
   summarize(n = sum(n), .by = opinion) |>
   ggplot(aes(x = n, y = opinion)) +
@@ -821,6 +830,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-6-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of the number of respondents, n, giving each opinion, sorted from Very badly, the longest bar at about 800, through Fairly badly, Fairly well, and Don't know, down to Very well, the shortest."
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
   summarize(n = sum(n), .by = opinion) |>
   ggplot(aes(x = n, y = fct_reorder(opinion, n))) +
@@ -852,6 +862,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-7-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of the number of respondents, n, giving each opinion, in the survey's order from Very well at the top to Don't know at the bottom. The bars grow from Very well to Very badly, the longest at about 800, then drop for Don't know."
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
   summarize(n = sum(n), .by = opinion) |>
   mutate(opinion = fct_relevel(opinion, "Very well", "Fairly well",
@@ -917,6 +928,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-9-test
 #| echo: true
+#| fig-alt: "Stacked bar chart of the number of respondents, n, in each region from London to Scotland, with each bar divided into segments filled by opinion, from Very well to Don't know. Bar heights mostly reflect how many people were polled, from about 550 in Rest of South to under 150 in Scotland, and Very badly is the biggest segment in every bar."
 brexit |>
   ggplot(aes(x = region, y = n, fill = opinion)) +
   geom_col()
@@ -947,6 +959,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-10-test
 #| echo: true
+#| fig-alt: "Horizontal stacked bar chart of the number of respondents, n, in each region, with London at the bottom and Scotland at the top, and each bar divided into segments filled by opinion. Rest of South has the longest bar and Scotland the shortest, and Very badly is the biggest segment in every region."
 brexit |>
   ggplot(aes(x = n, y = region, fill = opinion)) +
   geom_col()
@@ -977,6 +990,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-11-test
 #| echo: true
+#| fig-alt: "Horizontal stacked bar chart of the proportion of each region's respondents giving each opinion, with every bar running from 0 to 1, London at the bottom and Scotland at the top, and Very well at the right end of each bar. Very badly is the biggest segment everywhere and is longest in Scotland and London."
 brexit |>
   ggplot(aes(x = n, y = region, fill = opinion)) +
   geom_col(position = "fill")
@@ -1007,6 +1021,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-12-test
 #| echo: true
+#| fig-alt: "Bar charts of the number of respondents, n, giving each opinion, one panel per region from London to Scotland, with the opinions on the y-axis in the survey's order from Very well at the top to Don't know at the bottom. In every region Very badly is the longest bar."
 brexit |>
   ggplot(aes(x = n, y = fct_rev(opinion))) +
   geom_col() +
@@ -1039,6 +1054,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-13-test
 #| echo: true
+#| fig-alt: "Horizontal stacked bar chart of the proportion of each region's respondents giving each opinion, with London at the bottom and Scotland at the top, and segments colored on the cividis scale from dark blue for Very well to yellow for Don't know. Very badly, in olive, is the biggest segment in every region."
 brexit |>
   ggplot(aes(x = n, y = region, fill = opinion)) +
   geom_col(position = "fill") +
@@ -1051,7 +1067,7 @@ Default or rainbow colors are not always the choice which will best distinguish 
 
 ### Exercise 14
 
-Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render.
+Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1059,7 +1075,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: order-labels-purpose-and-color-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1070,6 +1086,7 @@ learnr2::question(
 ```{r}
 #| label: order-labels-purpose-and-color-14-test
 #| echo: true
+#| fig-alt: "Horizontal stacked bar chart of the percent of respondents in each region, from London at the bottom to Scotland at the top, giving each answer to how well the government is handling Britain's exit from the European Union, colored from dark blue for Very well at the left to yellow for Don't know at the right. Very badly was the top answer in every region, from 43% in Midlands / Wales to 63% in Scotland."
 brexit |>
   ggplot(aes(x = n, y = region, fill = opinion)) +
   geom_col(position = position_fill(reverse = TRUE)) +

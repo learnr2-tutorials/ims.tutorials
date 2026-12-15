@@ -354,6 +354,7 @@ learnr2::question(
 ```{r}
 #| label: modeling-price-with-area-7-test
 #| echo: true
+#| fig-alt: "Scatterplot of price against area, with area from about 1,000 to 6,000 and price up to about 1,500,000. Price rises with area, but one house near 5,000 sits at the very bottom, priced like the smallest homes."
 duke_forest |>
   ggplot(aes(x = area, y = price)) +
   geom_point()
@@ -512,6 +513,7 @@ learnr2::question(
 ```{r}
 #| label: modeling-price-with-area-12-test
 #| echo: true
+#| fig-alt: "Scatterplot of residuals, .resid, against fitted values, .fitted, with a dashed horizontal line at zero. The residuals scatter around zero and spread much wider for fitted values above about 750,000, where one point falls far below the rest."
 price_area |>
   augment() |>
   ggplot(aes(x = .fitted, y = .resid)) +
@@ -525,7 +527,7 @@ The residual plot shows that the relationship between `area` and `price` of a ho
 
 ### Exercise 13
 
-Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
+Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -533,7 +535,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: modeling-price-with-area-13
 #| echo: false
 learnr2::question(
-  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -544,6 +546,7 @@ learnr2::question(
 ```{r}
 #| label: modeling-price-with-area-13-test
 #| echo: true
+#| fig-alt: "Scatterplot of residuals against predicted sale price from modeling price with area, both in thousands of dollars, with a dashed line at $0K. Errors grow for pricier homes, and one house sold for $802K less than predicted."
 price_area |>
   augment() |>
   ggplot(aes(x = .fitted, y = .resid)) +
@@ -883,6 +886,7 @@ learnr2::question(
 ```{r}
 #| label: modeling-price-with-multiple-variables-9-test
 #| echo: true
+#| fig-alt: "Scatterplot of residuals, .resid, against fitted values, .fitted, for the five-predictor model, with a dashed horizontal line at zero. Most residuals lie within 250,000 of zero, with wider misses at high fitted values and one point far below the rest, near -750,000."
 price_final <- lm(price ~ area + bath + year_built + cooling + lot,
                   data = duke_forest)
 
@@ -899,7 +903,7 @@ There is one extreme outlier, a house whose actual sale price is a lot lower tha
 
 ### Exercise 10
 
-Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
+Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -907,7 +911,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: modeling-price-with-multiple-variables-10
 #| echo: false
 learnr2::question(
-  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -918,6 +922,7 @@ learnr2::question(
 ```{r}
 #| label: modeling-price-with-multiple-variables-10-test
 #| echo: true
+#| fig-alt: "Scatterplot of residuals against predicted sale price from modeling price with five predictors, both in thousands of dollars, with a dashed line at $0K. Errors still grow for pricier homes, and one house sold for $714K less than predicted."
 price_final <- lm(price ~ area + bath + year_built + cooling + lot,
                   data = duke_forest)
 

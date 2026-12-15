@@ -494,6 +494,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrapping-11-test
 #| echo: true
+#| fig-alt: "Histograms of the difference in survival proportions (stat), with count on the y-axis, one panel for bootstrapped and one for shuffled differences, and a vertical line at the observed difference near 0.13. The shuffled differences center on 0, while the bootstrapped ones center on the observed 0.13."
 bind_rows(Shuffled = cpr_null, Bootstrapped = cpr_boot, .id = "simulation") |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 0.045) +
@@ -509,7 +510,7 @@ Shuffling assumes the null hypothesis, so the shuffled differences center on 0, 
 
 ### Exercise 12
 
-Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render.
+Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -517,7 +518,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-and-bootstrapping-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -528,6 +529,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrapping-12-test
 #| echo: true
+#| fig-alt: "Histograms of the difference in survival rates, treatment minus control, in percentage points, with one panel for 1,000 shuffles and one for 1,000 bootstrap resamples, a dotted line at 0 and a dashed line at the observed 13 points. Chance often gives a 13-point gap; the 90% interval, -3 to 28 points, includes 0."
 bind_rows(Shuffled = cpr_null, Bootstrapped = cpr_boot, .id = "simulation") |>
   mutate(simulation = fct_relevel(simulation, "Shuffled")) |>
   ggplot(aes(x = stat)) +
@@ -973,6 +975,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-12-test
 #| echo: true
+#| fig-alt: "Density histogram of 1,000 shuffled differences in breast cancer death rates (stat), with a normal curve centered at 0 and a dashed vertical line at the observed difference. The normal curve traces the shuffled differences closely, and the observed difference sits almost exactly in the middle."
 mammo_null |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)),
@@ -990,7 +993,7 @@ The normal curve traces the shuffled differences closely, and the observed diffe
 
 ### Exercise 13
 
-Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -998,7 +1001,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1009,6 +1012,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-13-test
 #| echo: true
+#| fig-alt: "Density histogram of 1,000 shuffled differences in breast cancer death rates, mammogram minus control, in percentage points, with a normal curve and a dashed line at the observed difference, and the shuffles at least as extreme as the observed gap in blue. Shuffles and the normal curve agree: the observed gap is ordinary (p near 0.87), so nearly every bar is blue except a thin gray band at 0."
 mammo_null |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(count / sum(count) / width),

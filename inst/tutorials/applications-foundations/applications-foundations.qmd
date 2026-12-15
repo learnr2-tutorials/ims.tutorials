@@ -387,6 +387,7 @@ learnr2::question(
 ```{r}
 #| label: variability-within-data-8-test
 #| echo: true
+#| fig-alt: "Stacked bar chart of the proportion of volunteers with each outcome, infection or no infection, for the placebo and vaccine treatment groups, with both bars the same height. The placebo bar is all infection, while about two thirds of the vaccine bar is no infection."
 malaria |>
   ggplot(aes(x = treatment, fill = outcome)) +
   geom_bar(position = "fill")
@@ -398,7 +399,7 @@ This plot shows the *data distribution*, which describes the shape, center, and 
 
 ### Exercise 9
 
-Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render.
+Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -406,7 +407,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: variability-within-data-9
 #| echo: false
 learnr2::question(
-  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -417,6 +418,7 @@ learnr2::question(
 ```{r}
 #| label: variability-within-data-9-test
 #| echo: true
+#| fig-alt: "Stacked bar chart of the percent of volunteers with each outcome, infection or no infection, in the placebo and vaccine groups of the PfSPZ malaria vaccine trial. 36% of vaccinated volunteers showed signs of infection, against all six given the placebo."
 malaria |>
   ggplot(aes(x = treatment, fill = outcome)) +
   geom_bar(position = "fill") +
@@ -785,6 +787,7 @@ learnr2::question(
 ```{r}
 #| label: simulating-the-study-10-test
 #| echo: true
+#| fig-alt: "Bar chart of the count of shuffles at each value of stat, the difference in infection rates, with six bars from about -0.55 to about 0.64, filled by whether stat is at least 0.64. The counts peak just below 0, and only the short bar at the far right is in the TRUE color."
 null_dist |>
   ggplot(aes(x = stat, fill = stat >= 0.64)) +
   geom_bar()
@@ -796,7 +799,7 @@ The bars sit at six of the seven possible differences. The seventh, -0.786, whic
 
 ### Exercise 11
 
-Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -804,7 +807,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simulating-the-study-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -815,6 +818,7 @@ learnr2::question(
 ```{r}
 #| label: simulating-the-study-11-test
 #| echo: true
+#| fig-alt: "Bar chart of the number of shuffles at each difference in infection rates, placebo minus vaccine, when the vaccine does nothing, with the ordinary bars in gray and the short bar at the far right in red. Only 12 of 1,000 shuffles matched the observed difference of 64.3 percentage points."
 null_dist |>
   ggplot(aes(x = stat, fill = stat >= 0.64)) +
   geom_bar(width = 0.15) +

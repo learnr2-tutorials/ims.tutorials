@@ -528,6 +528,7 @@ learnr2::question(
 ```{r}
 #| label: sex-discrimination-case-study-11-test
 #| echo: true
+#| fig-alt: "Histogram of the 1,000 shuffled differences, stat, from about -0.5 to 0.4, with a red vertical line at the observed difference, near 0.29. The histogram is centered near zero, and the line sits in its right tail with only a short bar or two beyond it."
 sex_null |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 1/12, center = 1/24) +
@@ -540,7 +541,7 @@ The histogram is centered near zero, and the observed 0.292 sits in its right ta
 
 ### Exercise 12
 
-Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -548,7 +549,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: sex-discrimination-case-study-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -559,6 +560,7 @@ learnr2::question(
 ```{r}
 #| label: sex-discrimination-case-study-12-test
 #| echo: true
+#| fig-alt: "Histogram of the number of shuffles at each difference in promotion rates, male minus female, in 1,000 shuffled experiments, with the bars at least as large as the observed gap, right of a dashed line near 29%, in blue and the rest in gray. With no effect of sex, only 2.4% of shuffles reached the observed 29.2-point gap."
 sex_null |>
   mutate(extreme = if_else(stat >= sex_obs$stat,
                            "At least as large as observed",
@@ -696,6 +698,7 @@ learnr2::question(
 ```{r}
 #| label: opportunity-cost-case-study-3-test
 #| echo: true
+#| fig-alt: "Horizontal stacked bar chart of the proportion of students in each group, control and treatment, filled by decision, buy video or not buy video, with every bar filled to 1. About 45% of the treatment bar is not buy video, against about 25% of the control bar."
 opportunity_cost |>
   ggplot(aes(y = group, fill = decision)) +
   geom_bar(position = "fill")
@@ -959,6 +962,7 @@ learnr2::question(
 ```{r}
 #| label: opportunity-cost-case-study-11-test
 #| echo: true
+#| fig-alt: "Histogram of the 1,000 shuffled differences, stat, from about -0.3 to 0.27, with a red vertical line at the observed difference of 0.2. The histogram is centered near zero, and only a few tiny bars reach the line or lie beyond it."
 opp_null |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 2/75, center = 1/75) +
@@ -971,7 +975,7 @@ Under the null hypothesis (no treatment effect), we would observe a difference o
 
 ### Exercise 12
 
-Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -979,7 +983,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: opportunity-cost-case-study-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -990,6 +994,7 @@ learnr2::question(
 ```{r}
 #| label: opportunity-cost-case-study-12-test
 #| echo: true
+#| fig-alt: "Histogram of the number of shuffles at each difference in the proportion not buying the video, treatment minus control, in 1,000 shuffled experiments, with the bars at least as large as the observed gap, right of a dashed line at 20%, in blue and the rest in gray. With no effect of the reminder, only 6 of 1,000 shuffles reached the observed 20-point gap."
 opp_null |>
   mutate(extreme = if_else(stat >= opp_obs$stat,
                            "At least as large as observed",

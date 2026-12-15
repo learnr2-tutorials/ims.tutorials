@@ -567,6 +567,7 @@ learnr2::question(
 ```{r}
 #| label: regression-output-and-multicollinearity-12-test
 #| echo: true
+#| fig-alt: "Point-range plot of slope estimates with confidence intervals for the alone and together models, with one panel each for credit_checks, debt_to_income, and term. In every panel the two intervals overlap, and the together estimate sits a little left of the alone estimate."
 bind_rows(
   alone = map(c("debt_to_income", "term", "credit_checks"),
               \(x) tidy(lm(reformulate(x, "interest_rate"), data = loans),
@@ -589,7 +590,7 @@ In each panel the two intervals overlap, and the together estimate sits a little
 
 ### Exercise 13
 
-Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
+Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -597,7 +598,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: regression-output-and-multicollinearity-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -608,6 +609,7 @@ learnr2::question(
 ```{r}
 #| label: regression-output-and-multicollinearity-13-test
 #| echo: true
+#| fig-alt: "Point-range plot of the change in interest rate in percentage points, with 95% confidence intervals, for each predictor as the only predictor and with the other two, with one panel each for credit checks, debt-to-income ratio, and loan term. Nearly uncorrelated predictors, so each slope barely moves when the others join: credit checks about 0.28 alone and 0.25 together, debt-to-income about 0.047 and 0.041, and loan term about 0.163 and 0.158, with overlapping intervals."
 bind_rows(
   alone = map(c("debt_to_income", "term", "credit_checks"),
               \(x) tidy(lm(reformulate(x, "interest_rate"), data = loans),
@@ -1077,6 +1079,7 @@ learnr2::question(
 ```{r}
 #| label: cross-validation-for-prediction-error-13-test
 #| echo: true
+#| fig-alt: "Scatterplot of cross-validated residuals against fitted body mass, with one panel for the larger model and one for the smaller model and a horizontal line at 0. The larger model's residuals stay within about 1,000 of 0 in four clusters, while the smaller model's residuals fan out past 1,000 and -1,000 at fitted values above 4,000."
 cv_predictions <- function(formula) {
   map(1:4, \(k) {
     lm(formula, data = filter(penguins_cv, fold != k)) |>
@@ -1103,7 +1106,7 @@ bind_rows(
 
 ### Exercise 14
 
-Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by `species`, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render.
+Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by `species`, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1111,7 +1114,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: cross-validation-for-prediction-error-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by species, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by species, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1122,6 +1125,7 @@ learnr2::question(
 ```{r}
 #| label: cross-validation-for-prediction-error-14-test
 #| echo: true
+#| fig-alt: "Scatterplot of cross-validated prediction errors in grams against predicted body mass, colored by species (Adelie, Chinstrap, Gentoo), with one panel for the smaller bill-length-only model and one for the larger model, and dashed lines at plus and minus 500 g. More predictors cut the CV SSE from 142 to 28 million: in the smaller model Gentoo errors run high and Chinstrap errors low, past 1,000 g, while in the larger model most errors of all three species stay within 500 g."
 cv_predictions <- function(formula) {
   map(1:4, \(k) {
     lm(formula, data = filter(penguins_cv, fold != k)) |>

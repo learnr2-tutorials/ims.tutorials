@@ -578,6 +578,7 @@ learnr2::question(
 ```{r}
 #| label: medical-consultant-case-study-12-test
 #| echo: true
+#| fig-alt: "Histogram of the bootstrapped proportions, stat, with one bar for each possible proportion from 0 to about 0.2. The distribution peaks near 0.05, stops at 0 on the left, and stretches in a thin tail to the right."
 boot_med |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 1 / 62)
@@ -589,7 +590,7 @@ The bootstrap distribution is lopsided: it stops at 0 on the left but stretches 
 
 ### Exercise 13
 
-Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Give it a minimal theme. Render.
+Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -597,7 +598,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: medical-consultant-case-study-13
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -608,6 +609,7 @@ learnr2::question(
 ```{r}
 #| label: medical-consultant-case-study-13-test
 #| echo: true
+#| fig-alt: "Histogram of the number of bootstrap samples at each bootstrapped proportion of clients with a complication, from 0% to about 20%, with dashed lines at the ends of the 95% interval and a red line at the national rate of 10%. The 95% interval, 0% to 11.3%, includes the national rate of 10%."
 med_ci <- boot_med |>
   get_confidence_interval(level = 0.95, type = "percentile")
 
@@ -998,6 +1000,7 @@ learnr2::question(
 ```{r}
 #| label: tappers-listeners-and-confidence-intervals-10-test
 #| echo: true
+#| fig-alt: "Plot of 100 intervals drawn as horizontal lines, one above the other by replicate, running from lower_ci to upper_ci on an x-axis from 0 to about 0.3, with a vertical line at 0.1. Most of the intervals cross the line, but a few stop short of it on the left."
 ci_sims |>
   ggplot(aes(y = replicate)) +
   geom_segment(aes(x = lower_ci, xend = upper_ci)) +
@@ -1010,7 +1013,7 @@ Each interval comes from a different sample of 62 clients, so each sits in a dif
 
 ### Exercise 11
 
-Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Give it a minimal theme. Render.
+Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1018,7 +1021,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: tappers-listeners-and-confidence-intervals-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1029,6 +1032,7 @@ learnr2::question(
 ```{r}
 #| label: tappers-listeners-and-confidence-intervals-11-test
 #| echo: true
+#| fig-alt: "Plot of 100 bootstrap 95% percentile intervals for a 10% complication rate, drawn as horizontal lines stacked by sample, colored gray if they captured 10% and red if not, with a vertical line at 10%. 93 of the 100 95% intervals captured the true rate, and every red one falls short on the low side."
 ci_sims |>
   ggplot(aes(y = replicate, color = captured)) +
   geom_segment(aes(x = lower_ci, xend = upper_ci)) +

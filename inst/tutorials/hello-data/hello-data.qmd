@@ -362,6 +362,7 @@ learnr2::question(
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-7-test
 #| echo: true
+#| fig-alt: "Bar chart of the proportion of patients who had a stroke, by group (control and treatment), with one panel for 30 days and one for 365 days. The treatment bar is taller in both panels, about 0.15 against 0.06 at 30 days and 0.20 against 0.12 at 365 days."
 stent |>
   summarize(prop_stroke = mean(outcome == "stroke"),
             .by = c(time, group)) |>
@@ -376,7 +377,7 @@ The treatment bar is taller in both panels, the opposite of what doctors expecte
 
 ### Exercise 8
 
-Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
+Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -384,7 +385,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: case-study-using-stents-to-prevent-strokes-8
 #| echo: false
 learnr2::question(
-  "Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -395,6 +396,7 @@ learnr2::question(
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-8-test
 #| echo: true
+#| fig-alt: "Bar chart of the percentage of patients who had a stroke, by group, with one panel for 30 days and one for 365 days. Patients who received a stent had more strokes, not fewer: 15% of the treatment group against 6% of the control group at 30 days, and 20% against 12% at 365 days."
 stent |>
   summarize(prop_stroke = mean(outcome == "stroke"),
             .by = c(time, group)) |>
@@ -835,7 +837,7 @@ county_clean
 
 ### Exercise 14
 
-`homeownership` is the percent of homes occupied by their owners, and `multi_unit` is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of `homeownership` against `multi_unit`, using `county_clean`. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+`homeownership` is the percent of homes occupied by their owners, and `multi_unit` is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of `homeownership` against `multi_unit`, using `county_clean`. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -843,7 +845,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: data-basics-14
 #| echo: false
 learnr2::question(
-  "homeownership is the percent of homes occupied by their owners, and multi_unit is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of homeownership against multi_unit, using county_clean. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "homeownership is the percent of homes occupied by their owners, and multi_unit is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of homeownership against multi_unit, using county_clean. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -854,6 +856,7 @@ learnr2::question(
 ```{r}
 #| label: data-basics-14-test
 #| echo: true
+#| fig-alt: "Scatterplot of homeownership rate against the percent of housing units in multi-unit structures for 3,137 US counties. Counties with more apartments and condos have lower homeownership: most counties cluster below 25% multi-unit and near 75% homeownership, and the few counties above 75% multi-unit have homeownership below 40%."
 county_clean |>
   ggplot(aes(x = multi_unit, y = homeownership)) +
   geom_point(alpha = 0.3) +
@@ -920,6 +923,7 @@ learnr2::question(
 ```{r}
 #| label: data-basics-16-test
 #| echo: true
+#| fig-alt: "Scatterplot of pop_change against median_hh_income for US counties. Most counties cluster near 0 population change, and population change tends to rise with income, though many counties break the trend."
 county_clean |>
   ggplot(aes(x = median_hh_income, y = pop_change)) +
   geom_point(alpha = 0.3)
@@ -931,7 +935,7 @@ Counties with higher median household incomes tend to have grown faster, a *posi
 
 ### Exercise 17
 
-Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -939,7 +943,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: data-basics-17
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -950,6 +954,7 @@ learnr2::question(
 ```{r}
 #| label: data-basics-17-test
 #| echo: true
+#| fig-alt: "Scatterplot of population change in percent from 2010 to 2017 against median household income for 3,137 US counties, with a straight trend line. Counties with higher median household incomes tended to grow faster, with the line rising from below 0% at the lowest incomes to about 10% above $100,000."
 county_clean |>
   ggplot(aes(x = median_hh_income, y = pop_change)) +
   geom_point(alpha = 0.3) +

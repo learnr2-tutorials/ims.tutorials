@@ -528,6 +528,7 @@ learnr2::question(
 ```{r}
 #| label: modelling-the-probability-of-an-event-12-test
 #| echo: true
+#| fig-alt: "Line chart of the logistic curve of callback rate against logit, from -5 to 6, with two red points for resumes with and without honors. The S-shaped curve is flat near 0 and 1 and steep in the middle, and both points sit on its lower left, below 0.25."
 resume_data |>
   summarize(callback_rate = mean(received_callback == "1"), .by = honors) |>
   mutate(logit = log(callback_rate / (1 - callback_rate))) |>
@@ -543,7 +544,7 @@ The curve is flat near 0 and 1 and steep in the middle, so one step on the logit
 
 ### Exercise 13
 
-Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
+Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -551,7 +552,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: modelling-the-probability-of-an-event-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -562,6 +563,7 @@ learnr2::question(
 ```{r}
 #| label: modelling-the-probability-of-an-event-13-test
 #| echo: true
+#| fig-alt: "Line chart of the logistic curve of callback probability against the logit of the callback probability, with dashed lines at 0% and 100% and two labeled red points, No honors: 7.6% and Honors: 16.3%, from 4,870 resumes. Listing honors moves a resume 0.87 up the logit scale, from a 7.6% to a 16.3% callback rate."
 resume_data |>
   summarize(callback_rate = mean(received_callback == "1"), .by = honors) |>
   mutate(logit = log(callback_rate / (1 - callback_rate)),
@@ -967,6 +969,7 @@ learnr2::question(
 ```{r}
 #| label: logistic-model-with-many-variables-11-test
 #| echo: true
+#| fig-alt: "Line chart of predicted callback probability against years of experience, 1 to 25, with one line for each race, Black and White. Both lines curve gently upward, and the White line sits above the Black line throughout, from about 0.065 against 0.043 at 1 year to about 0.10 against 0.068 at 25."
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
     data = resume_data, family = binomial) |>
@@ -985,7 +988,7 @@ The gap between the lines widens in percentage points as experience grows, but t
 
 ### Exercise 12
 
-Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
+Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -993,7 +996,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: logistic-model-with-many-variables-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1004,6 +1007,7 @@ learnr2::question(
 ```{r}
 #| label: logistic-model-with-many-variables-12-test
 #| echo: true
+#| fig-alt: "Line chart of predicted callback probability against years of experience for men applying in Chicago, with lines colored by race implied by name, Black and White, rising from about 6.5% and 4.3% at 1 year to about 10% and 7% at 25. A White-sounding name gets about 50% more callbacks at every level of experience."
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
     data = resume_data, family = binomial) |>

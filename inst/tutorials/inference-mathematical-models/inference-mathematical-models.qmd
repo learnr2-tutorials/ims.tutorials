@@ -330,6 +330,7 @@ learnr2::question(
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-6-test
 #| echo: true
+#| fig-alt: "Histogram of the simulated null distribution of differences in proportions from permutations. The distribution is symmetric and bell-shaped, centered at 0, with nearly all values between -0.2 and 0.2."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 2 / 75, boundary = 0)
@@ -515,6 +516,7 @@ learnr2::question(
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-12-test
 #| echo: true
+#| fig-alt: "Histogram of the simulated null distribution of differences in proportions on a density scale, with a normal curve of mean 0 and standard deviation 0.078 laid over it. The curve closely traces the bell-shaped histogram centered at 0."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 2 / 75, boundary = 0) +
@@ -529,7 +531,7 @@ The curve and the bars agree almost everywhere. While the mean (center) and stan
 
 ### Exercise 13
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -537,7 +539,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: central-limit-theorem-and-the-normal-distribution-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -548,6 +550,7 @@ learnr2::question(
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-13-test
 #| echo: true
+#| fig-alt: "Histogram of 10,000 permuted differences in the proportion of 150 students not buying the video, treatment minus control, on a density scale, with a blue normal curve over it. A normal curve with mean 0 and SE 0.078 matches the simulated null distribution."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 2 / 75, boundary = 0,
@@ -992,6 +995,7 @@ learnr2::question(
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-13-test
 #| echo: true
+#| fig-alt: "Histogram of bootstrap differences in stroke rate on a density scale, with a normal curve of mean 0.090 and standard deviation 0.028 over it and dashed vertical lines at 0.035 and 0.145. The curve traces the bell-shaped histogram centered near 0.09, and both dashed lines sit well to the right of zero."
 boot_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 0.01) +
@@ -1005,7 +1009,7 @@ Zero lies well to the left of the dashed lines. Since the interval does not cont
 
 ### Exercise 14
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1013,7 +1017,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: the-normal-model-for-tests-and-intervals-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1024,6 +1028,7 @@ learnr2::question(
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-14-test
 #| echo: true
+#| fig-alt: "Histogram of 10,000 bootstrap differences in 30-day stroke rate, treatment minus control, for 451 patients on a density scale, with a blue normal curve, dashed lines at the interval ends, and a solid line at 0%. Bootstrap and normal model agree: stents raised stroke risk 3.5 to 14.5 points."
 boot_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 0.01,

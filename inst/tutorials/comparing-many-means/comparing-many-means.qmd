@@ -395,6 +395,7 @@ learnr2::question(
 ```{r}
 #| label: batting-and-randomization-7-test
 #| echo: true
+#| fig-alt: "Side-by-side box plots of OBP for each position, OF, IF, and C. The medians sit near 0.32 for OF and IF and near 0.30 for C, with similar spreads and a few outliers among the outfielders and infielders."
 mlb |>
   ggplot(aes(x = position, y = OBP)) +
   geom_boxplot()
@@ -689,6 +690,7 @@ learnr2::question(
 ```{r}
 #| label: batting-and-randomization-15-test
 #| echo: true
+#| fig-alt: "Histogram of the 1,000 shuffled F statistics, stat, with a red vertical line at the observed F, about 3.5. The counts are highest just above 0 and trail off in a long right tail, with only a few short bars to the right of the line."
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
   specify(m1 ~ exam) |>
@@ -714,7 +716,7 @@ Unlike a difference in means, the shuffled F statistics do not center on zero: t
 
 ### Exercise 16
 
-Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -722,7 +724,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: batting-and-randomization-16
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -733,6 +735,7 @@ learnr2::question(
 ```{r}
 #| label: batting-and-randomization-16-test
 #| echo: true
+#| fig-alt: "Histogram of the number of shuffles at each F statistic in 1,000 shuffles of three exams, with the bars at least as large as the observed F, right of a dashed line near 3.5, in blue and the rest in gray. If the exams were equally hard, only 3.6% of shuffles would reach the observed F of 3.48."
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
   specify(m1 ~ exam) |>
@@ -973,6 +976,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-many-means-5-test
 #| echo: true
+#| fig-alt: "Histograms of OBP, one panel per position, OF, IF, and C, stacked vertically on a shared x-axis from about 0.15 to 0.45. Each is roughly mound-shaped and centered near 0.30, with one outfielder below 0.2 as the most extreme value."
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
   calculate(stat = "F")
@@ -1123,6 +1127,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-many-means-9-test
 #| echo: true
+#| fig-alt: "Histogram of the 1,000 shuffled F statistics, stat, on a density scale, with a blue F distribution curve on top and a red vertical line at the observed F, about 5.1. The curve tracks the bars from the tallest bin near 0 down the long right tail, and almost nothing lies beyond the line."
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
   calculate(stat = "F")
@@ -1147,7 +1152,7 @@ The curve traces the bars from the tall first bin down the long right tail, so t
 
 ### Exercise 10
 
-Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1155,7 +1160,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-many-means-10
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1166,6 +1171,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-many-means-10-test
 #| echo: true
+#| fig-alt: "Histogram in light gray of 1,000 shuffled F statistics for on-base percentage by position, on a density scale, with a thick blue F distribution curve on top and a dashed line at the observed F. Both put the observed F of 5.08 in the far tail: position matters (p = 0.007)."
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
   calculate(stat = "F")

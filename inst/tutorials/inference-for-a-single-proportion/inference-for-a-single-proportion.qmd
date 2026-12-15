@@ -515,6 +515,7 @@ learnr2::question(
 ```{r}
 #| label: bootstrap-test-for-a-proportion-10-test
 #| echo: true
+#| fig-alt: "Histogram of simulated complication rates (stat) under the null hypothesis, with count on the y-axis and a dashed vertical line at the observed 3 of 62. The distribution peaks near 0.1, stops at 0 on the left, and stretches past 0.25 on the right, and the dashed line sits in the left shoulder, not out in the tail."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 1 / 62, center = 0) +
@@ -527,7 +528,7 @@ The distribution is lopsided: it stops at zero on the left but stretches to 0.27
 
 ### Exercise 11
 
-Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render.
+Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -535,7 +536,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: bootstrap-test-for-a-proportion-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -546,6 +547,7 @@ learnr2::question(
 ```{r}
 #| label: bootstrap-test-for-a-proportion-11-test
 #| echo: true
+#| fig-alt: "Histogram of complication rates in 10,000 simulated studies of 62 surgeries if the consultant matched the US rate of 10%, with a dashed line at her observed rate and the bars at or below it in blue. 12.5% of simulated studies had 3 or fewer complications, so her record could easily be chance."
 null_dist |>
   ggplot(aes(x = stat, fill = stat <= 3 / 62)) +
   geom_histogram(binwidth = 1 / 62, center = 0) +
@@ -1079,6 +1081,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-a-proportion-15-test
 #| echo: true
+#| fig-alt: "Density histogram of 10,000 simulated proportions supporting the regulation (stat) if borrowers were evenly split, with a normal curve centered at 0.5 and a dashed vertical line at the observed 0.51. The normal curve traces the bell-shaped histogram almost exactly, and the dashed line sits close to the center."
 set.seed(16)
 read_csv("data/payday_credit_check.csv", show_col_types = FALSE) |>
   specify(response = support, success = "yes") |>
@@ -1097,7 +1100,7 @@ The normal curve traces the simulated histogram almost exactly, unlike the consu
 
 ### Exercise 16
 
-Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render.
+Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1105,7 +1108,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-a-proportion-16
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1116,6 +1119,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-a-proportion-16-test
 #| echo: true
+#| fig-alt: "Density histogram of 10,000 simulated proportions supporting a credit-check rule if borrowers were evenly split, with a normal curve, a dashed line at the observed 51%, and the bars at or above it in blue. Simulation and normal model agree on a p-value near 0.3: no clear majority support."
 set.seed(16)
 read_csv("data/payday_credit_check.csv", show_col_types = FALSE) |>
   specify(response = support, success = "yes") |>

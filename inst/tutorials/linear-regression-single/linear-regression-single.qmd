@@ -207,6 +207,7 @@ learnr2::question(
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-2-test
 #| echo: true
+#| fig-alt: "Scatterplot of possum head length against total length. The points rise from lower left to upper right in a moderate positive linear trend, with considerable scatter."
 possum |>
   ggplot(aes(x = total_l, y = head_l)) +
   geom_point()
@@ -239,6 +240,7 @@ learnr2::question(
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-3-test
 #| echo: true
+#| fig-alt: "Scatterplot of possum head length against total length, with a straight least squares line. The line rises from about 86 at a total length of 75 to about 98 at 96.5, and the points scatter around it."
 possum |>
   ggplot(aes(x = total_l, y = head_l)) +
   geom_point() +
@@ -272,6 +274,7 @@ learnr2::question(
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-4-test
 #| echo: true
+#| fig-alt: "Scatterplot of possum head length against total length, with points colored by sex, f or m, and one straight trend line for all possums. The two colors overlap heavily along the rising line."
 possum |>
   ggplot(aes(x = total_l, y = head_l)) +
   geom_point(aes(color = sex)) +
@@ -490,6 +493,7 @@ learnr2::question(
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-11-test
 #| echo: true
+#| fig-alt: "Residual plot of residuals against fitted values from the possum regression, with a dashed horizontal line at zero. The residuals scatter evenly above and below zero, mostly between -4 and 4, with no curve."
 possum_fit |>
   augment() |>
   ggplot(aes(x = .fitted, y = .resid)) +
@@ -524,6 +528,7 @@ learnr2::question(
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-12-test
 #| echo: true
+#| fig-alt: "Scatterplot of possum head length against total length, with a line through the fitted values. The fitted values form one straight rising line, and each point sits some vertical distance above or below it."
 possum_fit |>
   augment(data = possum) |>
   ggplot(aes(x = total_l, y = head_l)) +
@@ -537,7 +542,7 @@ Every fitted value lies on one straight line, and each point's vertical distance
 
 ### Exercise 13
 
-Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render.
+Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -545,7 +550,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: fitting-a-line-residuals-and-correlation-13
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -556,6 +561,7 @@ learnr2::question(
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-13-test
 #| echo: true
+#| fig-alt: "Scatterplot of head length in mm against total length in cm for 104 brushtail possums, with points colored by sex, Female or Male, and a fitted regression line. Each extra 10 cm of body goes with about 5.7 mm more head, on average."
 possum_fit |>
   augment(data = possum) |>
   ggplot(aes(x = total_l, y = head_l)) +
@@ -633,6 +639,7 @@ learnr2::question(
 ```{r}
 #| label: least-squares-regression-and-outliers-1-test
 #| echo: true
+#| fig-alt: "Scatterplot of gift aid against family income for Elmhurst College students, with a straight least squares line. The line slopes downward from about 24 at zero income to about 13 near 270, so higher family income goes with lower gift aid."
 elmhurst |>
   ggplot(aes(x = family_income, y = gift_aid)) +
   geom_point() +
@@ -817,6 +824,7 @@ learnr2::question(
 ```{r}
 #| label: least-squares-regression-and-outliers-7-test
 #| echo: true
+#| fig-alt: "Histogram of Mario Kart total price. Nearly every auction sits in a tall cluster below 80, with two isolated bars far to the right, one near 120 and one above 300."
 mariokart |>
   ggplot(aes(x = total_pr)) +
   geom_histogram(binwidth = 5)
@@ -1011,6 +1019,7 @@ learnr2::question(
 ```{r}
 #| label: least-squares-regression-and-outliers-13-test
 #| echo: true
+#| fig-alt: "Scatterplot of Mario Kart total price against condition coded 0 for used and 1 for new, with points jittered horizontally and a least squares line. The line rises from about 43 at 0 to about 54 at 1, the two group averages."
 mariokart |>
   filter(total_pr < 100) |>
   mutate(new = if_else(cond == "new", 1, 0)) |>
@@ -1025,7 +1034,7 @@ To incorporate the game condition variable into a regression equation, we must c
 
 ### Exercise 14
 
-Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render.
+Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1033,7 +1042,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: least-squares-regression-and-outliers-14
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1044,6 +1053,7 @@ learnr2::question(
 ```{r}
 #| label: least-squares-regression-and-outliers-14-test
 #| echo: true
+#| fig-alt: "Jittered scatterplot of total price, auction plus shipping, for 141 eBay auctions of Mario Kart Wii under 100 dollars, by condition, Used (0) or New (1), with a least squares line joining the two groups. New copies sold for about 10.90 dollars more than used ones."
 mariokart |>
   filter(total_pr < 100) |>
   mutate(new = if_else(cond == "new", 1, 0)) |>

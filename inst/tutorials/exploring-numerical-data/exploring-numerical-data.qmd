@@ -210,6 +210,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-1-test
 #| echo: true
+#| fig-alt: "Scatterplot of loan_amount against total_income for 50 loans. Most borrowers have incomes below 1e+05 dollars, and a handful have incomes above 2.5e+05, with loan amounts ranging from under 10,000 to 40,000."
 loan50 |>
   ggplot(aes(x = total_income, y = loan_amount)) +
   geom_point()
@@ -240,6 +241,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-2-test
 #| echo: true
+#| fig-alt: "Dot plot of interest_rate, one dot per loan, stacked where rates coincide. Most rates fall between about 5 and 13, with the tallest stack at 10 and a few rates above 20."
 loan50 |>
   ggplot(aes(x = interest_rate)) +
   geom_dotplot(binwidth = 1)
@@ -299,6 +301,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-4-test
 #| echo: true
+#| fig-alt: "Histogram of interest_rate in bins 2.5 points wide from 5 to 27.5, with count on the y-axis. The distribution is right skewed: the 7.5 to 10 bin is tallest at 15 loans, and each of the three bins above 20 holds a single loan."
 loan50 |>
   ggplot(aes(x = interest_rate)) +
   geom_histogram(breaks = seq(5, 27.5, 2.5))
@@ -329,6 +332,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-5-test
 #| echo: true
+#| fig-alt: "Density plot of interest_rate. The curve has one prominent peak near 10, a small bump near 17, and a long right tail out past 25."
 loan50 |>
   ggplot(aes(x = interest_rate)) +
   geom_density()
@@ -424,6 +428,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-8-test
 #| echo: true
+#| fig-alt: "Horizontal box plot of interest_rate. The box runs from about 8 to about 14 with the median near 10, the whiskers reach from about 5 to about 21, and two outlying points sit near 25 and 26."
 loan50 |>
   ggplot(aes(x = interest_rate)) +
   geom_boxplot()
@@ -519,6 +524,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-11-test
 #| echo: true
+#| fig-alt: "Histogram of interest_rate in bins 2.5 points wide, with a dashed vertical line at the median and a solid vertical line at the mean. The distribution is right skewed, and the mean line sits to the right of the median line, just below 10."
 loan50 |>
   ggplot(aes(x = interest_rate)) +
   geom_histogram(breaks = seq(5, 27.5, 2.5)) +
@@ -532,7 +538,7 @@ The mean sits to the right of the median, pulled by the long right tail. If we a
 
 ### Exercise 12
 
-Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
+Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -540,7 +546,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: center-spread-and-shape-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -551,6 +557,7 @@ learnr2::question(
 ```{r}
 #| label: center-spread-and-shape-12-test
 #| echo: true
+#| fig-alt: "Histogram of interest rates on 50 Lending Club loans, with the number of loans on the y-axis and labeled vertical lines at the median (dashed) and the mean (solid). A right-skewed distribution: the mean (11.6%) sits above the median (9.9%)."
 loan50 |>
   ggplot(aes(x = interest_rate)) +
   geom_histogram(breaks = seq(5, 27.5, 2.5)) +
@@ -627,6 +634,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-1-test
 #| echo: true
+#| fig-alt: "Histogram of pop2017 for US counties, with count on the y-axis. The distribution is extremely right skewed: nearly all counties fall in the left-most bin, and the x-axis stretches to 1.0e+07 for a single county."
 county |>
   drop_na(pop2017) |>
   ggplot(aes(x = pop2017)) +
@@ -658,6 +666,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-2-test
 #| echo: true
+#| fig-alt: "Histogram of pop2017 for US counties, with the x-axis on a base-10 log scale from below 1e+03 to 1e+07. On the log scale the distribution is roughly symmetric and bell-shaped, peaking between 1e+04 and 1e+05."
 county |>
   drop_na(pop2017) |>
   ggplot(aes(x = pop2017)) +
@@ -690,6 +699,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-3-test
 #| echo: true
+#| fig-alt: "Scatterplot of pop_change against pop2010 for US counties. Almost every county is squeezed against the left edge near 0 population, while a few large counties stretch the x-axis to 1.0e+07, so no pattern is visible."
 county |>
   drop_na(pop_change) |>
   ggplot(aes(x = pop2010, y = pop_change)) +
@@ -721,6 +731,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-4-test
 #| echo: true
+#| fig-alt: "Scatterplot of pop_change against pop2010 for US counties, with the x-axis on a base-10 log scale. The points spread out into a cloud, and population change tends to rise with county size."
 county |>
   drop_na(pop_change) |>
   ggplot(aes(x = pop2010, y = pop_change)) +
@@ -753,6 +764,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-5-test
 #| echo: true
+#| fig-alt: "Scatterplot of median_hh_income against poverty for US counties, with a smooth curve through the points. The relationship is nonlinear: income falls steeply as poverty rises from 0 to about 20, then flattens out at higher poverty rates."
 county |>
   drop_na(poverty, median_hh_income) |>
   ggplot(aes(x = poverty, y = median_hh_income)) +
@@ -820,6 +832,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-7-test
 #| echo: true
+#| fig-alt: "Map of the lower 48 US states with counties filled by poverty rate, from dark blue for low rates to light blue for rates near 50, and a few unmatched counties in gray. The lighter, higher-poverty counties cluster in the Deep South, Kentucky, parts of South Dakota, and Arizona and New Mexico."
 county_map |>
   ggplot(aes(x = long, y = lat, group = group, fill = poverty)) +
   geom_polygon() +
@@ -832,7 +845,7 @@ Notably, the deep south shows higher poverty rates, as does much of Arizona and 
 
 ### Exercise 8
 
-Improve the map. Use a color scale that runs from light to dark, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render.
+Improve the map. Use a color scale that runs from light to dark, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -840,7 +853,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: transforming-and-mapping-data-8
 #| echo: false
 learnr2::question(
-  "Improve the map. Use a color scale that runs from light to dark, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the map. Use a color scale that runs from light to dark, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -851,6 +864,7 @@ learnr2::question(
 ```{r}
 #| label: transforming-and-mapping-data-8-test
 #| echo: true
+#| fig-alt: "Map of the lower 48 US states with counties filled by poverty rate on a scale from dark purple near 10% to yellow above 50%, and a few unmatched counties in gray. Poverty is concentrated in the Deep South, the Mississippi Delta, Appalachia, and the Southwest, with a few bright counties in South Dakota."
 county_map |>
   ggplot(aes(x = long, y = lat, group = group, fill = poverty)) +
   geom_polygon() +

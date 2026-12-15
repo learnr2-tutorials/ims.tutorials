@@ -618,6 +618,7 @@ learnr2::question(
 ```{r}
 #| label: a-confidence-interval-for-one-mean-14-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 bootstrap means of redundant adjective use among English speakers with 4-item displays, with vertical lines at the ends of the 95% percentile interval, about 19 and 56. The distribution is a single symmetric hump centered near 37."
 ci_eng_4 <- boot_eng_4 |>
   get_confidence_interval(level = 0.95, type = "percentile")
 
@@ -633,7 +634,7 @@ The bootstrap means pile up around 37, though no English speaker scored near 37.
 
 ### Exercise 15
 
-Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Give it a minimal theme. Render.
+Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -641,7 +642,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: a-confidence-interval-for-one-mean-15
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the interval between the two lines, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the interval, and a caption giving the number of speakers, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -652,6 +653,7 @@ learnr2::question(
 ```{r}
 #| label: a-confidence-interval-for-one-mean-15-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 bootstrap means of the percentage of answers with a redundant adjective among 22 English speakers with 4-item displays, with the 95% interval shaded between two vertical lines. The 95% confidence interval for the mean usage runs from 19.1% to 56.4%."
 ci_eng_4 <- boot_eng_4 |>
   get_confidence_interval(level = 0.95, type = "percentile")
 
@@ -1096,6 +1098,7 @@ learnr2::question(
 ```{r}
 #| label: testing-paired-and-independent-means-12-test
 #| echo: true
+#| fig-alt: "Side-by-side bar chart of mean redundant adjective percentage by display size, 4 or 16 items, with fill showing language, English or Spanish. Usage is higher with 16 items in both languages, and the gap between languages is wide with 4 items, about 37 versus 3, and narrower with 16, about 80 versus 61."
 redundant |>
   summarize(mean_redundant_perc = mean(redundant_perc),
             .by = c(language, items)) |>
@@ -1109,7 +1112,7 @@ Usage rises from 4 to 16 items in both languages, and the gap between languages 
 
 ### Exercise 13
 
-Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Give it a minimal theme. Render.
+Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1117,7 +1120,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: testing-paired-and-independent-means-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Show the y-axis as percentages, label each bar with its value, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of speakers and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1128,6 +1131,7 @@ learnr2::question(
 ```{r}
 #| label: testing-paired-and-independent-means-13-test
 #| echo: true
+#| fig-alt: "Side-by-side bar chart of mean redundant adjective use by number of items in the display, with fill showing language: 37.3% English and 2.7% Spanish with 4 items, 80.5% English and 61.4% Spanish with 16. English speakers were more redundant with 4 items (p = 0.002), but the gap was not clear with 16 (p = 0.11)."
 redundant |>
   summarize(mean_redundant_perc = mean(redundant_perc),
             .by = c(language, items)) |>

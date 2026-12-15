@@ -588,6 +588,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-test-of-independence-14-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 chi-squared statistics (stat) from shuffled responses, with count on the y-axis and a red vertical line at the observed 40.13. The shuffles pile up between 0 and 5 with a long right tail that ends near 13, far short of the red line."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 1) +
@@ -600,7 +601,7 @@ A chi-squared statistic adds up squares, so it can never be negative, and the sh
 
 ### Exercise 15
 
-Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -608,7 +609,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-test-of-independence-15
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -619,6 +620,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-test-of-independence-15-test
 #| echo: true
+#| fig-alt: "Histogram of chi-squared statistics from 1,000 shuffles of the responses of 219 sellers, with a red dashed line labeled Observed: 40.13. No shuffle came near the observed 40.13: the question changed what sellers disclosed."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 1, fill = "gray60", color = "white") +
@@ -693,6 +695,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-test-of-independence-1-test
 #| echo: true
+#| fig-alt: "Line plot of chi-squared density curves from 0 to 25, colored by degrees of freedom: 2, 4, and 9. The df = 2 curve starts highest at 0 and falls steadily, while the df = 4 and df = 9 curves peak further right and lower, and the larger the degrees of freedom, the longer the right tail extends."
 expand_grid(df = c(2, 4, 9), x = seq(0, 25, by = 0.1)) |>
   mutate(density = dchisq(x, df = df)) |>
   ggplot(aes(x = x, y = density, color = factor(df))) +
@@ -1006,6 +1009,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-test-of-independence-11-test
 #| echo: true
+#| fig-alt: "Density histogram of 1,000 chi-squared statistics (stat) from shuffled diabetes outcomes, with a chi-squared curve with 2 degrees of freedom and a red vertical line at the observed 8.16. The curve follows the histogram closely, tallest at 0 with a long right tail, and very few shuffles fall beyond the red line."
 set.seed(4747)
 diabetes2 |>
   specify(outcome ~ treatment) |>
@@ -1024,7 +1028,7 @@ The curve follows the histogram closely: tallest at zero, then a long tail to th
 
 ### Exercise 12
 
-Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render.
+Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1032,7 +1036,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-test-of-independence-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1043,6 +1047,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-test-of-independence-12-test
 #| echo: true
+#| fig-alt: "Density histogram of chi-squared statistics from 1,000 shuffles of the outcomes for 699 patients, with a chi-squared curve with 2 degrees of freedom, a red dashed line at the observed statistic, and the thin sliver of bars beyond it in blue. Simulation (p = 0.015) and the chi-squared curve (p = 0.017) agree: the treatments differ."
 set.seed(4747)
 diabetes2 |>
   specify(outcome ~ treatment) |>

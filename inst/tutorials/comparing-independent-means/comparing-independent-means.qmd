@@ -551,6 +551,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrapping-12-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 bootstrap differences in mean change in heart pumping capacity, ESC minus control, with a solid vertical line at the observed difference, 7.83, and dashed lines at the ends of the 90% interval, 4.56 and 11.2. The distribution is a single hump centered near 7.5, and every difference is above zero, the smallest near 2."
 set.seed(470)
 stem_cell |>
   mutate(change = after - before) |>
@@ -569,7 +570,7 @@ The smallest of the 1,000 bootstrap differences is 2.04, so none reaches zero. B
 
 ### Exercise 13
 
-Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -577,7 +578,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-and-bootstrapping-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -588,6 +589,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrapping-13-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 bootstrap differences in mean change in pumping capacity, ESC minus control, for 18 sheep, with a thin line at zero, a thick line at the observed difference, and dashed lines at the ends of the 90% interval. No bootstrap difference reaches zero: the 90% interval runs from 4.6 to 11.2 points."
 set.seed(470)
 stem_cell |>
   mutate(change = after - before) |>
@@ -758,6 +760,7 @@ learnr2::question(
 ```{r}
 #| label: the-t-distribution-for-two-means-4-test
 #| echo: true
+#| fig-alt: "Histograms of birth weight in pounds, one panel for nonsmoker mothers and one for smoker mothers, each with its own count scale. Both distributions are bell-shaped with a longer left tail, peaking around 7 to 8 pounds, and the smoker panel has far fewer births."
 births14 |>
   filter(!is.na(habit)) |>
   ggplot(aes(x = weight)) +
@@ -1022,6 +1025,7 @@ learnr2::question(
 ```{r}
 #| label: the-t-distribution-for-two-means-12-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 shuffled differences in mean exam score on a density scale, with a t-distribution curve laid over it and dashed vertical lines at -3.14 and 3.14. The curve closely traces the histogram, which is centered at zero, and a large share of the shuffles fall beyond the dashed lines."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 1) +
@@ -1035,7 +1039,7 @@ The t-curve, built only from the means, standard deviations, and sample sizes, t
 
 ### Exercise 13
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1043,7 +1047,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: the-t-distribution-for-two-means-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1054,6 +1058,7 @@ learnr2::question(
 ```{r}
 #| label: the-t-distribution-for-two-means-13-test
 #| echo: true
+#| fig-alt: "Histogram of 1,000 shuffled differences in mean score, Version A minus Version B, for 113 students on a density scale, with a blue t-distribution curve over it and dashed lines at -3.14 and 3.14. A t-curve with SE 2.60 matches the shuffles, and a 3.14-point gap is common by chance."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 1,

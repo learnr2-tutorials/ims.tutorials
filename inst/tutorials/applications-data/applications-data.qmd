@@ -419,6 +419,7 @@ learnr2::question(
 ```{r}
 #| label: case-study-olympic-1500m-10-test
 #| echo: true
+#| fig-alt: "Scatterplot of men's 1500m gold medal time in minutes against year since 1952, with points colored by race type: Olympic, T11, T12, and T13. Olympic winners run about 3.5 to 3.75 minutes and are faster than the Paralympic winners in every year but 2016, when the T13 point sits just below the Olympic one."
 paralympic_1500 |>
   filter(division == "Men", year > 1950) |>
   ggplot(aes(x = year, y = time_min, color = type)) +
@@ -461,7 +462,7 @@ In the Rio de Janeiro 2016 Games, the T13 gold medal athlete ran faster (3:48.29
 
 ### Exercise 12
 
-Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
+Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -469,7 +470,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: case-study-olympic-1500m-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -480,6 +481,7 @@ learnr2::question(
 ```{r}
 #| label: case-study-olympic-1500m-12-test
 #| echo: true
+#| fig-alt: "Scatterplot of men's 1500m winning time in minutes against year, 1952 to 2020, with points colored by race type (Olympic, T11, T12, T13) and a dashed vertical line at 2016. Olympic winners are faster every year except 2016, when the T13 winner beat them."
 paralympic_1500 |>
   filter(division == "Men", year > 1950) |>
   ggplot(aes(x = year, y = time_min, color = type)) +
@@ -585,6 +587,7 @@ learnr2::question(
 ```{r}
 #| label: simpsons-paradox-2-test
 #| echo: true
+#| fig-alt: "Scatterplot of men's Olympic and T11 1500m gold medal time in minutes against year, with one straight trend line through all the points. The points form two separate bands, a fast one near 3.6 minutes and a slow one above 4 minutes from 1984 on, and the single line slopes upward."
 men_1500 |>
   ggplot(aes(x = year, y = time_min)) +
   geom_point(size = 2) +
@@ -616,6 +619,7 @@ learnr2::question(
 ```{r}
 #| label: simpsons-paradox-3-test
 #| echo: true
+#| fig-alt: "Scatterplot of men's 1500m gold medal time in minutes against year, with points and a separate trend line colored by race type, Olympic and T11. Both lines slope downward, the T11 line far more steeply, and the T11 times all sit above the Olympic times."
 men_1500 |>
   ggplot(aes(x = year, y = time_min, color = type)) +
   geom_point(size = 2) +
@@ -660,7 +664,7 @@ Often the paradox happens because the third variable (here, race type) is imbala
 
 ### Exercise 5
 
-Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
+Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -668,7 +672,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simpsons-paradox-5
 #| echo: false
 learnr2::question(
-  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -679,6 +683,7 @@ learnr2::question(
 ```{r}
 #| label: simpsons-paradox-5-test
 #| echo: true
+#| fig-alt: "Scatterplot of men's Olympic and T11 Paralympic 1500m winning time in minutes against year, with points and a trend line for each race type. Winners of both races have gotten faster, though the pooled trend points the other way."
 men_1500 |>
   ggplot(aes(x = year, y = time_min, color = type)) +
   geom_point(size = 2) +
@@ -717,6 +722,7 @@ learnr2::question(
 ```{r}
 #| label: simpsons-paradox-6-test
 #| echo: true
+#| fig-alt: "Scatterplot of women's 1500m gold medal time in minutes against year, with points and a separate trend line colored by race type, Olympic and T11. The Olympic line is nearly flat at about 4 minutes, while the 5 T11 times fall steeply from above 5.5 minutes in 1984 to about 4.6 minutes in 2020."
 paralympic_1500 |>
   filter(division == "Women", type %in% c("Olympic", "T11")) |>
   ggplot(aes(x = year, y = time_min, color = type)) +

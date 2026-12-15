@@ -495,6 +495,7 @@ learnr2::question(
 ```{r}
 #| label: sampling-principles-and-strategies-11-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of mean_salary for each team, sorted from the New York Yankees, above 8,000, down to the Pittsburgh Pirates, below 1,500, with a vertical line at the population mean, a little above 3,000. Fewer than half the bars reach past the line, and the Yankees bar stands far beyond the rest."
 mlb |>
   summarize(mean_salary = mean(salary), .by = team) |>
   ggplot(aes(x = mean_salary, y = fct_reorder(team, mean_salary))) +
@@ -508,7 +509,7 @@ Only 13 of the 30 teams are above the population mean, because a few expensive r
 
 ### Exercise 12
 
-Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Give it a minimal theme. Render.
+Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -516,7 +517,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: sampling-principles-and-strategies-12
 #| echo: false
 learnr2::question(
-  "Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -527,6 +528,7 @@ learnr2::question(
 ```{r}
 #| label: sampling-principles-and-strategies-12-test
 #| echo: true
+#| fig-alt: "Horizontal bar chart of mean player salary by team in 2010, in millions of dollars, sorted from the New York Yankees, above $8M, down to the Pittsburgh Pirates, near $1.3M, with a dashed line at the overall mean. The Yankees paid six times what the Pirates did, so team is a natural stratum."
 mlb |>
   summarize(mean_salary = mean(salary), .by = team) |>
   ggplot(aes(x = mean_salary, y = fct_reorder(team, mean_salary))) +
@@ -694,6 +696,7 @@ learnr2::question(
 ```{r}
 #| label: experiments-and-observational-studies-4-test
 #| echo: true
+#| fig-alt: "Grouped bar chart of prop_stroke, the proportion of patients who had a stroke, at each time, 30 days and 365 days, with control and treatment bars side by side. The treatment bar is taller at both times, about 0.15 against 0.06 at 30 days and 0.20 against 0.12 at 365 days."
 stent |>
   summarize(prop_stroke = mean(outcome == "stroke"),
             .by = c(time, group)) |>
@@ -707,7 +710,7 @@ The treatment bar is taller at both times, and more than 200 patients stand behi
 
 ### Exercise 5
 
-Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
+Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -715,7 +718,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: experiments-and-observational-studies-5
 #| echo: false
 learnr2::question(
-  "Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -726,6 +729,7 @@ learnr2::question(
 ```{r}
 #| label: experiments-and-observational-studies-5-test
 #| echo: true
+#| fig-alt: "Grouped bar chart of the percent of patients who had a stroke by time since enrollment in the stent experiment, with control and treatment bars side by side, labeled 5.7% and 14.7% at 30 days and 12.3% and 20.1% at 365 days. Random assignment made the groups alike, so the extra strokes point to the stent."
 stent |>
   summarize(prop_stroke = mean(outcome == "stroke"),
             .by = c(time, group)) |>
@@ -769,6 +773,7 @@ learnr2::question(
 ```{r}
 #| label: experiments-and-observational-studies-6-test
 #| echo: true
+#| fig-alt: "Scatterplot of homeownership against multi_unit for each county, with faint points. Homeownership falls as multi_unit rises: most counties cluster below 25 on multi_unit and between about 65 and 90 on homeownership, with a thin tail down to about 20 to 25 at multi_unit near 90 to 100."
 county |>
   ggplot(aes(x = multi_unit, y = homeownership)) +
   geom_point(alpha = 0.3)
@@ -862,6 +867,7 @@ learnr2::question(
 ```{r}
 #| label: experiments-and-observational-studies-9-test
 #| echo: true
+#| fig-alt: "Scatterplot of homeownership against multi_unit for each county, with faint points colored by metro, no or yes. Homeownership falls as multi_unit rises, and the metro points crowd the lower right while the non-metro points cluster at the upper left."
 county |>
   drop_na(metro) |>
   ggplot(aes(x = multi_unit, y = homeownership, color = metro)) +
@@ -874,7 +880,7 @@ The metro counties crowd the lower right. Because a confounding variable is asso
 
 ### Exercise 10
 
-Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -882,7 +888,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: experiments-and-observational-studies-10
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -893,6 +899,7 @@ learnr2::question(
 ```{r}
 #| label: experiments-and-observational-studies-10-test
 #| echo: true
+#| fig-alt: "Scatterplot of homeownership rate (%) against housing units in multi-unit structures (%) for US counties, with faint points colored by metro area, no or yes. Metro counties have more apartments and less ownership, so density may explain the link."
 county |>
   drop_na(metro) |>
   ggplot(aes(x = multi_unit, y = homeownership, color = metro)) +

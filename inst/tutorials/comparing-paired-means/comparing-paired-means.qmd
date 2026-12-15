@@ -389,6 +389,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-8-test
 #| echo: true
+#| fig-alt: "Scatterplot of amazon_new against bookstore_new, one point per textbook, with the line where the two prices are equal. Prices run from under 10 to about 230, and nearly every point sits close to the line, with a few books well below it, priced higher at the bookstore."
 textbooks |>
   ggplot(aes(x = bookstore_new, y = amazon_new)) +
   geom_point() +
@@ -640,6 +641,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-15-test
 #| echo: true
+#| fig-alt: "Histogram of mean price differences (stat) from shuffling prices within each textbook, with count on the y-axis and vertical lines at about -3.6 and 3.6. The histogram is bell-shaped and centered on 0, and only thin tails reach past the two lines."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 0.25) +
@@ -652,7 +654,7 @@ As expected (because the differences were generated under the null hypothesis), 
 
 ### Exercise 16
 
-Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -660,7 +662,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-and-bootstrap-for-paired-differences-16
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -671,6 +673,7 @@ learnr2::question(
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-16-test
 #| echo: true
+#| fig-alt: "Histogram of 10,000 shuffled mean price differences, UCLA Bookstore minus Amazon, with red vertical lines at the observed difference and its negative. The shuffles center on $0, and only 2% of shuffles give a mean difference as far from $0 as the observed $3.58."
 null_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(binwidth = 0.25, fill = "gray75", color = "white") +
@@ -840,6 +843,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-4-test
 #| echo: true
+#| fig-alt: "Histogram of price_diff for 68 textbooks in bins 10 wide, with count on the y-axis. The distribution is strongly right skewed: 50 books fall in the bin around 0, and a long right tail reaches past 75."
 textbooks |>
   ggplot(aes(x = price_diff)) +
   geom_histogram(binwidth = 10)
@@ -1053,6 +1057,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-11-test
 #| echo: true
+#| fig-alt: "Density histogram of bootstrap mean differences (stat), with a t curve centered at 3.58 laid over it and dashed vertical lines at 0.33 and 6.83. The t curve follows the histogram closely, though the histogram leans a little to the right, and 0 sits just outside the left dashed line."
 boot_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 0.25) +
@@ -1066,7 +1071,7 @@ The t curve follows the bootstrap histogram closely, though the histogram leans 
 
 ### Exercise 12
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1074,7 +1079,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-the-mean-paired-difference-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1085,6 +1090,7 @@ learnr2::question(
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-12-test
 #| echo: true
+#| fig-alt: "Density histogram of 10,000 bootstrap mean price differences, UCLA Bookstore minus Amazon, with a blue t curve laid over it, dashed lines at the interval ends, and a solid line at $0. Bootstrap and t-model agree: the bookstore charged $0.33 to $6.83 more on average, and $0 sits just outside the interval."
 boot_dist |>
   ggplot(aes(x = stat)) +
   geom_histogram(aes(y = after_stat(density)), binwidth = 0.25,
