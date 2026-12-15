@@ -2,6 +2,12 @@
 
 ## ims.tutorials (development version)
 
+- Applications: Data’s Simpson’s paradox topic grows from 7 to 12
+  exercises: a summary of the times, the slowest and fastest races,
+  races per Games, and mean time by decade, which sets up the paradox.
+  Every tutorial now has 25 to 35 exercises, the making-tutorials
+  guide’s new standard.
+
 - The second topic no longer ends with a commit exercise, since the
   Summary’s commit follows it at once. A commit still closes the first
   topic. The removed exercise’s knowledge drop stays, as the topic’s
