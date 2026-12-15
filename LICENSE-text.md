@@ -1,4 +1,4 @@
 # License
 
     YEAR: 2026
-    COPYRIGHT HOLDER: ims.tutorials authors
+    COPYRIGHT HOLDER: openintro.modern authors

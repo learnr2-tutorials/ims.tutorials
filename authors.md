@@ -8,16 +8,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/learnr2-tutorials/ims.tutorials/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/learnr2-tutorials/openintro.modern/blob/main/DESCRIPTION)
 
-Kane D (2026). *ims.tutorials: Tutorials for Introduction to Modern
+Kane D (2026). *openintro.modern: Tutorials for Introduction to Modern
 Statistics*. R package version 0.1.1.9002,
-<https://learnr2-tutorials.github.io/ims.tutorials/>.
+<https://learnr2-tutorials.github.io/openintro.modern/>.
 
     @Manual{,
-      title = {ims.tutorials: Tutorials for Introduction to Modern Statistics},
+      title = {openintro.modern: Tutorials for Introduction to Modern Statistics},
       author = {David Kane},
       year = {2026},
       note = {R package version 0.1.1.9002},
-      url = {https://learnr2-tutorials.github.io/ims.tutorials/},
+      url = {https://learnr2-tutorials.github.io/openintro.modern/},
     }

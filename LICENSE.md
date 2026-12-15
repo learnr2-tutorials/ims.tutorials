@@ -1,6 +1,6 @@
 # MIT License
 
-Copyright (c) 2026 ims.tutorials authors
+Copyright (c) 2026 openintro.modern authors
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the
@@ -29,5 +29,5 @@ Modern Statistics*](https://openintrostat.github.io/ims/) by Mine
 MIT license above. It stays under the book’s [Creative Commons
 Attribution-ShareAlike 3.0
 license](https://creativecommons.org/licenses/by-sa/3.0/). See
-[`inst/COPYRIGHTS`](https://learnr2-tutorials.github.io/ims.tutorials/inst/COPYRIGHTS)
+[`inst/COPYRIGHTS`](https://learnr2-tutorials.github.io/openintro.modern/inst/COPYRIGHTS)
 for which files it covers.

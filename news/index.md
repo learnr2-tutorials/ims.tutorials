@@ -1,6 +1,20 @@
 # Changelog
 
-## ims.tutorials (development version)
+## openintro.modern (development version)
+
+- The package is renamed from `ims.tutorials` to `openintro.modern`,
+  under the making-tutorials guide’s naming rules: the book’s series and
+  a word from its title, with no `tutorials`. The repository moves to
+  learnr2-tutorials/openintro.modern and the website to
+  <https://learnr2-tutorials.github.io/openintro.modern/>.
+
+- Two tutorials are renamed so that no path in the package passes 100
+  bytes under the longer package name:
+  `hypothesis-testing-randomization` becomes `hypothesis-testing`, and
+  `inference-for-a-single-proportion` becomes
+  `inference-single-proportion`. Their titles, and students’ saved
+  answers, are unchanged; the repo each asks students to create takes
+  the new name.
 
 - Five tutorials whose topics were badly unbalanced now have two topics
   of 12 to 14 exercises each: Hello Data (was 9 and 17), Exploring
@@ -55,7 +69,7 @@
   repo-URL exercise is gone; the file URL contains it. Each tutorial is
   one exercise shorter.
 
-## ims.tutorials 0.0.0.9004
+## openintro.modern 0.0.0.9004
 
 - Knowledge drops now show the book’s own diagrams: 63 figures across 21
   tutorials, such as the tree of variable types in Hello Data, the
@@ -136,7 +150,7 @@
 - Added **infer** to `Suggests`, used by the simulation answer chunks
   from Chapter 11 on.
 
-## ims.tutorials 0.0.0.9002
+## openintro.modern 0.0.0.9002
 
 - Tutorial directories drop their two-digit chapter prefix
   (`01-hello-data` is now `hello-data`); each tutorial’s YAML header
@@ -167,12 +181,12 @@
 
 - Removed the Histograms tutorial (`06-histograms`) merged in pull
   request
-  [\#2](https://github.com/learnr2-tutorials/ims.tutorials/issues/2). It
-  duplicated Chapter 6’s slot, which belongs to Applications: Explore,
-  covered ground Exploring Numerical Data already covers, and used
-  in-browser exercises and editable answers that this package does not.
-  Its CLAUDE.md section, which said learnr2 has no `show_file()`, was
-  dropped too. The tutorial remains in the git history.
+  [\#2](https://github.com/learnr2-tutorials/openintro.modern/issues/2).
+  It duplicated Chapter 6’s slot, which belongs to Applications:
+  Explore, covered ground Exploring Numerical Data already covers, and
+  used in-browser exercises and editable answers that this package does
+  not. Its CLAUDE.md section, which said learnr2 has no `show_file()`,
+  was dropped too. The tutorial remains in the git history.
 
 - Renamed the package from `stat101.tutorials` to `ims.tutorials`,
   matching the GitHub repository.

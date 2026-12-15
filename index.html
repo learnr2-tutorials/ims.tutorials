@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Tutorials for Introduction to Modern Statistics • ims.tutorials</title>
+<title>Tutorials for Introduction to Modern Statistics • openintro.modern</title>
 <script src="deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
@@ -19,7 +19,7 @@
 
     <nav class="navbar navbar-expand-lg fixed-top bg-light" data-bs-theme="light" aria-label="Site navigation"><div class="container">
 
-    <a class="navbar-brand me-2" href="index.html">ims.tutorials</a>
+    <a class="navbar-brand me-2" href="index.html">openintro.modern</a>
 
     <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1.9002</small>
 
@@ -37,7 +37,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/learnr2-tutorials/ims.tutorials/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/learnr2-tutorials/openintro.modern/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -50,18 +50,18 @@
 </h1></div>
 <!-- badges: start -->
 
-<p>Package website: <a href="https://learnr2-tutorials.github.io/ims.tutorials/" class="uri">https://learnr2-tutorials.github.io/ims.tutorials/</a></p>
+<p>Package website: <a href="https://learnr2-tutorials.github.io/openintro.modern/" class="uri">https://learnr2-tutorials.github.io/openintro.modern/</a></p>
 <div class="section level2">
 <h2 id="about-this-package">About this package<a class="anchor" aria-label="anchor" href="#about-this-package"></a>
 </h2>
-<p><strong>ims.tutorials</strong> is a collection of tutorials, one per chapter, accompanying <a href="https://openintrostat.github.io/ims/" class="external-link"><em>Introduction to Modern Statistics</em></a> by Mine Çetinkaya-Rundel and Johanna Hardin. Students work through each chapter’s ideas in R, using AI to build an analysis in their own Quarto document. Built with <strong><a href="https://github.com/PPBDS/learnr2" class="external-link">learnr2</a></strong>: each tutorial is a Quarto document rendered to a static web page.</p>
+<p><strong>openintro.modern</strong> is a collection of tutorials, one per chapter, accompanying <a href="https://openintrostat.github.io/ims/" class="external-link"><em>Introduction to Modern Statistics</em></a> by Mine Çetinkaya-Rundel and Johanna Hardin. Students work through each chapter’s ideas in R, using AI to build an analysis in their own Quarto document. Built with <strong><a href="https://github.com/PPBDS/learnr2" class="external-link">learnr2</a></strong>: each tutorial is a Quarto document rendered to a static web page.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
 <p>Install the development version from <a href="https://github.com/" class="external-link">GitHub</a> with:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"learnr2-tutorials/ims.tutorials"</span>, dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"learnr2-tutorials/openintro.modern"</span>, dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p>This also installs the development version of <strong>learnr2</strong> and every package the tutorials use, including the book’s data packages, <strong>openintro</strong> and <strong>usdata</strong>. Rendering a tutorial requires the <a href="https://quarto.org/docs/get-started/" class="external-link">Quarto CLI</a>.</p>
 </div>
 <div class="section level2">
@@ -70,7 +70,7 @@
 <p>The recommended way to launch tutorials is with the <a href="https://open-vsx.org/extension/PPBDS/vscode-r-tutorials" class="external-link">R Tutorials extension for VS Code</a>, which lists every installed tutorial and lets you start one with a click.</p>
 <p>As a backup, you can launch a tutorial from the R console with <code><a href="https://ppbds.github.io/learnr2/reference/run_tutorial.html" class="external-link">learnr2::run_tutorial()</a></code>, providing the short name of the tutorial and the package name.</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>learnr2<span class="sc">::</span><span class="fu">run_tutorial</span>(<span class="at">name =</span> <span class="st">"hello-data"</span>,</span>
-<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a>                     <span class="at">package =</span> <span class="st">"ims.tutorials"</span>)</span></code></pre></div>
+<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a>                     <span class="at">package =</span> <span class="st">"openintro.modern"</span>)</span></code></pre></div>
 <ul>
 <li>
 <em>Hello Data</em> (“hello-data”). Chapter 1: the stent experiment, cases and variables in <code>loan50</code>, associations among US counties, and experiments versus observational studies.</li>
@@ -93,7 +93,7 @@
 <li>
 <em>Applications: Model</em> (“applications-model”). Chapter 10: a case study of house prices in <code>duke_forest</code>, from correlation and a one-predictor model to a multiple regression chosen by backward elimination.</li>
 <li>
-<em>Hypothesis Testing with Randomization</em> (“hypothesis-testing-randomization”). Chapter 11: hypotheses, randomization tests, null distributions, p-values, and statistical discernibility, with the <code>sex_discrimination</code> and <code>opportunity_cost</code> experiments.</li>
+<em>Hypothesis Testing with Randomization</em> (“hypothesis-testing”). Chapter 11: hypotheses, randomization tests, null distributions, p-values, and statistical discernibility, with the <code>sex_discrimination</code> and <code>opportunity_cost</code> experiments.</li>
 <li>
 <em>Confidence Intervals with Bootstrapping</em> (“confidence-intervals-bootstrap”). Chapter 12: bootstrapping a proportion and bootstrap percentile confidence intervals, with the chapter’s medical consultant and tappers-and-listeners case studies, and a simulation of what 95% confidence means.</li>
 <li>
@@ -103,7 +103,7 @@
 <li>
 <em>Applications: Foundations</em> (“applications-foundations”). Chapter 15: a randomization test on the 20-volunteer malaria vaccine trial, <code>malaria</code>, comparing data, randomization, and bootstrap distributions.</li>
 <li>
-<em>Inference for a Single Proportion</em> (“inference-for-a-single-proportion”). Chapter 16: the bootstrap test for a proportion and the normal model (success-failure condition, confidence intervals, Z test), with the chapter’s medical consultant and payday loan polls.</li>
+<em>Inference for a Single Proportion</em> (“inference-single-proportion”). Chapter 16: the bootstrap test for a proportion and the normal model (success-failure condition, confidence intervals, Z test), with the chapter’s medical consultant and payday loan polls.</li>
 <li>
 <em>Inference for Comparing Two Proportions</em> (“comparing-two-proportions”). Chapter 17: randomization tests, bootstrap intervals, and the normal model for a difference in proportions, with pooled and unpooled standard errors, using <code>cpr</code>, <code>fish_oil_18</code>, and <code>mammogram</code>.</li>
 <li>
@@ -132,8 +132,8 @@
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
 <ul class="list-unstyled">
-<li><a href="https://github.com/learnr2-tutorials/ims.tutorials/" class="external-link">Browse source code</a></li>
-<li><a href="https://github.com/learnr2-tutorials/ims.tutorials/issues" class="external-link">Report a bug</a></li>
+<li><a href="https://github.com/learnr2-tutorials/openintro.modern/" class="external-link">Browse source code</a></li>
+<li><a href="https://github.com/learnr2-tutorials/openintro.modern/issues" class="external-link">Report a bug</a></li>
 </ul>
 </div>
 
@@ -149,7 +149,7 @@
 <div class="citation">
 <h2 data-toc-skip>Citation</h2>
 <ul class="list-unstyled">
-<li><a href="authors.html#citation">Citing ims.tutorials</a></li>
+<li><a href="authors.html#citation">Citing openintro.modern</a></li>
 </ul>
 </div>
 
@@ -163,7 +163,7 @@
 <div class="dev-status">
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
-<li><a href="https://github.com/learnr2-tutorials/ims.tutorials/actions" class="external-link"><img src="https://github.com/learnr2-tutorials/ims.tutorials/workflows/R-CMD-check/badge.svg" alt="R build status"></a></li>
+<li><a href="https://github.com/learnr2-tutorials/openintro.modern/actions" class="external-link"><img src="https://github.com/learnr2-tutorials/openintro.modern/workflows/R-CMD-check/badge.svg" alt="R build status"></a></li>
 </ul>
 </div>
 
