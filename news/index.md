@@ -2,6 +2,17 @@
 
 ## ims.tutorials (development version)
 
+- Answer chunks are now labeled `-answer`, as the guide says, not
+  `-test`. Only a question’s label keys a student’s saved answer, so no
+  saved answer is lost.
+
+- Students now download each file from its tutorial’s own `data/`
+  directory, the copy the answer chunks read, not from `inst/extdata/`.
+  The download test, which fetched every URL, is replaced by one that
+  checks, with no network, that each download URL names a file in its
+  tutorial’s `data/`. **httr2** leaves `Suggests`. `inst/extdata/` stays
+  until the student image ships this version.
+
 - Every exercise that makes a plot now asks for a screenshot of the plot
   in the rendered page, pasted into the answer box, in place of
   `show_file("analysis.qmd")`: 169 exercises across all 27 tutorials.

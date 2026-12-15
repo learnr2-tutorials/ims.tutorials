@@ -91,9 +91,7 @@
 <li>
 <strong>No caching.</strong> The guide (§2, <em>Caching</em>) walks every tutorial through a three-exercise cache arc. Students learned caching before these tutorials, and the focus here is statistics, so no tutorial caches a chunk, adds <code>analysis_cache</code> to <code>.gitignore</code>, or has a clean-up exercise that exists only to prepare for caching.</li>
 <li>
-<strong>Answer chunks are labeled <code>-test</code>, not <code>-answer</code>.</strong> The guide (§6, <em>Code chunk conventions</em>) uses <code>section-name-N-answer</code>. The suffix is cosmetic, and only a question’s label keys a student’s saved answer, so the existing tutorials keep <code>-test</code> rather than churn.</li>
-<li>
-<strong>Student downloads come from <code>inst/extdata/</code>.</strong> The guide (§6, <em>Data handling</em>) points download URLs at <code>inst/tutorials/&lt;name&gt;/data/</code>. Here each file students download lives in <code>inst/extdata/</code>, so renaming a tutorial never breaks a URL, with an identical copy in the tutorial’s <code>data/</code> for its answer chunks to read. The download URL is <code>https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/&lt;file&gt;</code>, and <code>tests/testthat/test-downloads.R</code> checks each URL and that the two copies match.</li>
+<strong><code>inst/extdata/</code> is not yet deleted</strong> (<em>not yet done</em>). Student downloads now come from each tutorial’s <code>data/</code>, as the guide (§6, <em>Data handling</em>) says. The old copies in <code>inst/extdata/</code> stay only because the package installed in the student image still downloads from them. Delete the directory once the image ships this version.</li>
 </ul></div>
 </div>
 
