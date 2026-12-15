@@ -128,7 +128,7 @@ We turned each case study's counts into a CSV file with one row per person, the 
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/medical_consultant.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/medical_consultant.csv
 ```
 
 into your `data` directory, keeping the name `medical_consultant.csv`.
@@ -139,7 +139,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-4
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -160,7 +160,7 @@ People providing an organ for donation sometimes seek the help of a special medi
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/tappers.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/tappers.csv
 ```
 
 into your `data` directory, keeping the name `tappers.csv`.
@@ -171,7 +171,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-5
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/tappers.csv into your data directory, keeping the name tappers.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/confidence-intervals-bootstrap/data/tappers.csv into your data directory, keeping the name tappers.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

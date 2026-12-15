@@ -2,11 +2,11 @@
 # installed (for example, an incomplete build).
 
 tutorial_names <- function() {
-  learnr2::available_tutorials(package = "ims.tutorials")$name
+  learnr2::available_tutorials(package = "openintro.modern")$name
 }
 
 test_that("every tutorial directory holds a .qmd", {
-  tutorials <- learnr2::available_tutorials(package = "ims.tutorials")
+  tutorials <- learnr2::available_tutorials(package = "openintro.modern")
   skip_if(nrow(tutorials) == 0, "No tutorials yet")
   expect_true(all(tutorials$format == "quarto"))
 })
@@ -14,7 +14,7 @@ test_that("every tutorial directory holds a .qmd", {
 # The making-tutorials guide (§8, *Files and format*) requires each tutorial's .qmd file name and its download-answers
 # filename_prefix to equal the directory name.
 test_that("each tutorial's file name and download prefix match its directory", {
-  tutorials <- learnr2::available_tutorials(package = "ims.tutorials")
+  tutorials <- learnr2::available_tutorials(package = "openintro.modern")
   skip_if(nrow(tutorials) == 0, "No tutorials yet")
 
   for (i in seq_len(nrow(tutorials))) {
@@ -34,7 +34,7 @@ test_that("every tutorial passes learnr2's checks", {
   skip_if(length(tutorial_names()) == 0, "No tutorials yet")
 
   expect_no_error(learnr2::check_tutorials(
-    "ims.tutorials", render = !is.null(quarto::quarto_path())
+    "openintro.modern", render = !is.null(quarto::quarto_path())
   ))
 })
 
@@ -42,16 +42,16 @@ test_that("every tutorial passes learnr2's checks", {
 # portable tarballs. Long tutorial slugs plus long figure names reach it easily
 # (see the making-tutorials guide, §7, *A book chapter*).
 test_that("every tutorial file has a portable path", {
-  root <- system.file("tutorials", package = "ims.tutorials")
+  root <- system.file("tutorials", package = "openintro.modern")
   skip_if(!nzchar(root), "No tutorials installed")
   files <- list.files(root, recursive = TRUE)
-  paths <- file.path("ims.tutorials", "inst", "tutorials", files)
+  paths <- file.path("openintro.modern", "inst", "tutorials", files)
   long <- paths[nchar(paths, type = "bytes") > 100]
   expect_equal(long, character(0))
 })
 
 tutorial_lines <- function(name) {
-  dir <- system.file("tutorials", name, package = "ims.tutorials")
+  dir <- system.file("tutorials", name, package = "openintro.modern")
   qmd <- list.files(dir, pattern = "\\.qmd$", full.names = TRUE)[1]
   readLines(qmd, warn = FALSE)
 }
@@ -63,7 +63,7 @@ test_that("tutorial images exist and are used", {
   skip_if(length(tutorial_names()) == 0, "No tutorials yet")
 
   for (name in tutorial_names()) {
-    dir <- system.file("tutorials", name, package = "ims.tutorials")
+    dir <- system.file("tutorials", name, package = "openintro.modern")
     lines <- tutorial_lines(name)
     refs <- unlist(regmatches(lines, gregexpr("images/[^)\"' ]+", lines)))
     files <- list.files(file.path(dir, "images"))
@@ -109,17 +109,17 @@ test_that("tutorials follow the book-text, caching, and help-page rules", {
 # and a file that is there.
 test_that("every download URL points at a file in its tutorial's data/", {
   skip_if(length(tutorial_names()) == 0, "No tutorials yet")
-  prefix <- "https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/"
+  prefix <- "https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/"
 
   for (name in tutorial_names()) {
     lines <- tutorial_lines(name)
     urls <- unique(unlist(regmatches(
-      lines, gregexpr("https://[^ )`\"]*ims\\.tutorials[^ )`\"]*/data/[^ )`\"]+", lines)
+      lines, gregexpr("https://[^ )`\"]*openintro\\.modern[^ )`\"]*/data/[^ )`\"]+", lines)
     )))
     for (url in urls) {
       expect_true(startsWith(url, paste0(prefix, name, "/data/")), label = url)
       file <- system.file("tutorials", name, "data", basename(url),
-                          package = "ims.tutorials")
+                          package = "openintro.modern")
       expect_true(nzchar(file), label = paste(url, "exists"))
     }
   }
@@ -131,7 +131,7 @@ test_that("tutorials have default components", {
   skip_if(length(tutorial_names()) == 0, "No tutorials yet")
 
   for (name in tutorial_names()) {
-    dir <- system.file("tutorials", name, package = "ims.tutorials")
+    dir <- system.file("tutorials", name, package = "openintro.modern")
     qmd <- list.files(dir, pattern = "\\.qmd$", full.names = TRUE)[1]
     contents <- paste(readLines(qmd), collapse = "\n")
     expect_match(contents, "learnr2::student_info()", fixed = TRUE, label = name)

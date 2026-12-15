@@ -6,14 +6,14 @@
 <!-- badges: start -->
 
 [![R build
-status](https://github.com/learnr2-tutorials/ims.tutorials/workflows/R-CMD-check/badge.svg)](https://github.com/learnr2-tutorials/ims.tutorials/actions)
+status](https://github.com/learnr2-tutorials/openintro.modern/workflows/R-CMD-check/badge.svg)](https://github.com/learnr2-tutorials/openintro.modern/actions)
 <!-- badges: end -->
 
-Package website: <https://learnr2-tutorials.github.io/ims.tutorials/>
+Package website: <https://learnr2-tutorials.github.io/openintro.modern/>
 
 ## About this package
 
-**ims.tutorials** is a collection of tutorials, one per chapter,
+**openintro.modern** is a collection of tutorials, one per chapter,
 accompanying [*Introduction to Modern
 Statistics*](https://openintrostat.github.io/ims/) by Mine
 Çetinkaya-Rundel and Johanna Hardin. Students work through each
@@ -26,7 +26,7 @@ each tutorial is a Quarto document rendered to a static web page.
 Install the development version from [GitHub](https://github.com/) with:
 
 ``` r
-remotes::install_github("learnr2-tutorials/ims.tutorials", dependencies = TRUE)
+remotes::install_github("learnr2-tutorials/openintro.modern", dependencies = TRUE)
 ```
 
 This also installs the development version of **learnr2** and every
@@ -46,7 +46,7 @@ As a backup, you can launch a tutorial from the R console with
 the package name.
 
     learnr2::run_tutorial(name = "hello-data",
-                         package = "ims.tutorials")
+                         package = "openintro.modern")
 
 - *Hello Data* (“hello-data”). Chapter 1: the stent experiment, cases
   and variables in `loan50`, associations among US counties, and
@@ -83,7 +83,7 @@ the package name.
   of house prices in `duke_forest`, from correlation and a one-predictor
   model to a multiple regression chosen by backward elimination.
 - *Hypothesis Testing with Randomization*
-  (“hypothesis-testing-randomization”). Chapter 11: hypotheses,
+  (“hypothesis-testing”). Chapter 11: hypotheses,
   randomization tests, null distributions, p-values, and statistical
   discernibility, with the `sex_discrimination` and `opportunity_cost`
   experiments.
@@ -104,7 +104,7 @@ the package name.
   a randomization test on the 20-volunteer malaria vaccine trial,
   `malaria`, comparing data, randomization, and bootstrap distributions.
 - *Inference for a Single Proportion*
-  (“inference-for-a-single-proportion”). Chapter 16: the bootstrap test
+  (“inference-single-proportion”). Chapter 16: the bootstrap test
   for a proportion and the normal model (success-failure condition,
   confidence intervals, Z test), with the chapter’s medical consultant
   and payday loan polls.

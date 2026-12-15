@@ -126,7 +126,7 @@ The book types its small datasets in by hand, inside its own code. We saved the 
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/expenses.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-explore/data/expenses.csv
 ```
 
 into your `data` directory, keeping the name `expenses.csv`.
@@ -137,7 +137,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-4
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/expenses.csv into your data directory, keeping the name expenses.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-explore/data/expenses.csv into your data directory, keeping the name expenses.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -158,7 +158,7 @@ The file holds the costs of a manufacturing company, split into five categories.
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/duke_hires.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-explore/data/duke_hires.csv
 ```
 
 into your `data` directory, keeping the name `duke_hires.csv`.
@@ -169,7 +169,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-5
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/duke_hires.csv into your data directory, keeping the name duke_hires.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-explore/data/duke_hires.csv into your data directory, keeping the name duke_hires.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -190,7 +190,7 @@ The file holds the number of people Duke University hired in each month from 201
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/brexit.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-explore/data/brexit.csv
 ```
 
 into your `data` directory, keeping the name `brexit.csv`.
@@ -201,7 +201,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-6
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/brexit.csv into your data directory, keeping the name brexit.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-explore/data/brexit.csv into your data directory, keeping the name brexit.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

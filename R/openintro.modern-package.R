@@ -7,7 +7,7 @@
 #' `analysis.qmd`, using AI, and submit evidence of each step.
 #'
 #' @description
-#' The ims.tutorials package provides interactive tutorials covering the
+#' The openintro.modern package provides interactive tutorials covering the
 #' concepts of an introductory statistics course, worked through in R.
 #'
 #' @section Tutorials:
@@ -22,12 +22,12 @@
 #'   \item \strong{Linear Regression with Multiple Predictors} (linear-regression-multiple): Chapter 8 --- indicator and categorical predictors, multiple regression, adjusted R-squared, and stepwise model selection
 #'   \item \strong{Logistic Regression} (logistic-regression): Chapter 9 --- callback rates, the logit, logistic models with one and many predictors, predicted probabilities, and groups of different sizes
 #'   \item \strong{Applications: Model} (applications-model): Chapter 10 --- correlation, simple and multiple regression of house prices, residual plots, and backward elimination
-#'   \item \strong{Hypothesis Testing with Randomization} (hypothesis-testing-randomization): Chapter 11 --- hypotheses, randomization tests, null distributions, p-values, statistical discernibility
+#'   \item \strong{Hypothesis Testing with Randomization} (hypothesis-testing): Chapter 11 --- hypotheses, randomization tests, null distributions, p-values, statistical discernibility
 #'   \item \strong{Confidence Intervals with Bootstrapping} (confidence-intervals-bootstrap): Chapter 12 --- bootstrapping, bootstrap percentile confidence intervals, confidence level
 #'   \item \strong{Inference with Mathematical Models} (inference-mathematical-models): Chapter 13 --- the Central Limit Theorem, the normal model, standard errors, normal-based tests and intervals
 #'   \item \strong{Decision Errors} (decision-errors): Chapter 14 --- two-sided tests, Type 1 and Type 2 errors, the discernibility level, power
 #'   \item \strong{Applications: Foundations} (applications-foundations): Chapter 15 --- the malaria vaccine case study, a randomization test, and three kinds of distribution
-#'   \item \strong{Inference for a Single Proportion} (inference-for-a-single-proportion): Chapter 16 --- the bootstrap test for a proportion, the success-failure condition, normal intervals and tests
+#'   \item \strong{Inference for a Single Proportion} (inference-single-proportion): Chapter 16 --- the bootstrap test for a proportion, the success-failure condition, normal intervals and tests
 #'   \item \strong{Inference for Comparing Two Proportions} (comparing-two-proportions): Chapter 17 --- randomization test, bootstrap interval, and the normal model for a difference in proportions
 #'   \item \strong{Inference for Two-Way Tables} (inference-two-way-tables): Chapter 18 --- expected counts, the chi-squared statistic, randomization test of independence, the chi-squared distribution
 #'   \item \strong{Inference for a Single Mean} (inference-single-mean): Chapter 19 --- bootstrap interval for a mean, the t-distribution, t-intervals and t-tests
@@ -43,7 +43,7 @@
 #'
 #' @section Running Tutorials:
 #' To run a tutorial, use:
-#' \code{learnr2::run_tutorial(name = "tutorial_name", package = "ims.tutorials")}
+#' \code{learnr2::run_tutorial(name = "tutorial_name", package = "openintro.modern")}
 #'
 #' @importFrom learnr2 question
 #'

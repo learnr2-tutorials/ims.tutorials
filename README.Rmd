@@ -17,21 +17,21 @@ knitr::opts_chunk$set(
 # IMS Tutorials
 
 <!-- badges: start -->
-[![R build status](https://github.com/learnr2-tutorials/ims.tutorials/workflows/R-CMD-check/badge.svg)](https://github.com/learnr2-tutorials/ims.tutorials/actions)
+[![R build status](https://github.com/learnr2-tutorials/openintro.modern/workflows/R-CMD-check/badge.svg)](https://github.com/learnr2-tutorials/openintro.modern/actions)
 <!-- badges: end -->
 
-Package website: <https://learnr2-tutorials.github.io/ims.tutorials/>
+Package website: <https://learnr2-tutorials.github.io/openintro.modern/>
 
 ## About this package
 
-**ims.tutorials** is a collection of tutorials, one per chapter, accompanying [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) by Mine Çetinkaya-Rundel and Johanna Hardin. Students work through each chapter's ideas in R, using AI to build an analysis in their own Quarto document. Built with **[learnr2](https://github.com/PPBDS/learnr2)**: each tutorial is a Quarto document rendered to a static web page.
+**openintro.modern** is a collection of tutorials, one per chapter, accompanying [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) by Mine Çetinkaya-Rundel and Johanna Hardin. Students work through each chapter's ideas in R, using AI to build an analysis in their own Quarto document. Built with **[learnr2](https://github.com/PPBDS/learnr2)**: each tutorial is a Quarto document rendered to a static web page.
 
 ## Installation
 
 Install the development version from [GitHub](https://github.com/) with:
 
 ``` r
-remotes::install_github("learnr2-tutorials/ims.tutorials", dependencies = TRUE)
+remotes::install_github("learnr2-tutorials/openintro.modern", dependencies = TRUE)
 ```
 
 This also installs the development version of **learnr2** and every package the tutorials use, including the book's data packages, **openintro** and **usdata**. Rendering a tutorial requires the [Quarto CLI](https://quarto.org/docs/get-started/).
@@ -44,7 +44,7 @@ As a backup, you can launch a tutorial from the R console with `learnr2::run_tut
 
 ```
 learnr2::run_tutorial(name = "hello-data",
-                     package = "ims.tutorials")
+                     package = "openintro.modern")
 ```
 
 - *Hello Data* ("hello-data"). Chapter 1: the stent experiment, cases and variables in `loan50`, associations among US counties, and experiments versus observational studies.
@@ -57,12 +57,12 @@ learnr2::run_tutorial(name = "hello-data",
 - *Linear Regression with Multiple Predictors* ("linear-regression-multiple"). Chapter 8: indicator and categorical predictors, many predictors, adjusted R-squared, and backward and forward selection, modeling interest rates in `loans_full_schema`.
 - *Logistic Regression* ("logistic-regression"). Chapter 9: callback rates in the `resume` hiring experiment, the logit, logistic models with one and many predictors, predicted probabilities, and groups of different sizes.
 - *Applications: Model* ("applications-model"). Chapter 10: a case study of house prices in `duke_forest`, from correlation and a one-predictor model to a multiple regression chosen by backward elimination.
-- *Hypothesis Testing with Randomization* ("hypothesis-testing-randomization"). Chapter 11: hypotheses, randomization tests, null distributions, p-values, and statistical discernibility, with the `sex_discrimination` and `opportunity_cost` experiments.
+- *Hypothesis Testing with Randomization* ("hypothesis-testing"). Chapter 11: hypotheses, randomization tests, null distributions, p-values, and statistical discernibility, with the `sex_discrimination` and `opportunity_cost` experiments.
 - *Confidence Intervals with Bootstrapping* ("confidence-intervals-bootstrap"). Chapter 12: bootstrapping a proportion and bootstrap percentile confidence intervals, with the chapter's medical consultant and tappers-and-listeners case studies, and a simulation of what 95% confidence means.
 - *Inference with Mathematical Models* ("inference-mathematical-models"). Chapter 13: the Central Limit Theorem, the normal model, standard errors, and normal-based tests and intervals, checked against simulation, with `opportunity_cost` and `stent30`.
 - *Decision Errors* ("decision-errors"). Chapter 14: two-sided tests, Type 1 and Type 2 errors, the discernibility level, and power, simulated on the `cpr` blood-thinner experiment.
 - *Applications: Foundations* ("applications-foundations"). Chapter 15: a randomization test on the 20-volunteer malaria vaccine trial, `malaria`, comparing data, randomization, and bootstrap distributions.
-- *Inference for a Single Proportion* ("inference-for-a-single-proportion"). Chapter 16: the bootstrap test for a proportion and the normal model (success-failure condition, confidence intervals, Z test), with the chapter's medical consultant and payday loan polls.
+- *Inference for a Single Proportion* ("inference-single-proportion"). Chapter 16: the bootstrap test for a proportion and the normal model (success-failure condition, confidence intervals, Z test), with the chapter's medical consultant and payday loan polls.
 - *Inference for Comparing Two Proportions* ("comparing-two-proportions"). Chapter 17: randomization tests, bootstrap intervals, and the normal model for a difference in proportions, with pooled and unpooled standard errors, using `cpr`, `fish_oil_18`, and `mammogram`.
 - *Inference for Two-Way Tables* ("inference-two-way-tables"). Chapter 18: expected counts, the chi-squared statistic, a randomization test of independence, and the chi-squared distribution, using `ask` and `diabetes2`.
 - *Inference for a Single Mean* ("inference-single-mean"). Chapter 19: bootstrap and t-distribution intervals and a t-test for a mean, using the chapter's sample of 100 runners from `run17`.

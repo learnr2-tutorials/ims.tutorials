@@ -7,6 +7,6 @@
 # * https://testthat.r-lib.org/articles/special-files.html
 
 library(testthat)
-library(ims.tutorials)
+library(openintro.modern)
 
-test_check("ims.tutorials")
+test_check("openintro.modern")

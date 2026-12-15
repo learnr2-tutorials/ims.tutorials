@@ -1,6 +1,6 @@
-# Project guide: ims.tutorials
+# Project guide: openintro.modern
 
-`ims.tutorials` is a learnr2 tutorial package with one tutorial per chapter of
+`openintro.modern` is a learnr2 tutorial package with one tutorial per chapter of
 *Introduction to Modern Statistics*, covering an introductory statistics course
 (distributions, sampling, estimation, uncertainty, regression) worked through in R.
 
@@ -37,7 +37,7 @@ else (the possum in Chapter 7). A book figure keeps the book's own alt text.
 The Applications chapters have no review summary, so their tutorials have none.
 
 Each chapter and its tutorial are listed, with links, in making-tutorials'
-[projects.md](https://github.com/learnr2-tutorials/making-tutorials/blob/main/projects.md#imstutorials).
+[projects.md](https://github.com/learnr2-tutorials/making-tutorials/blob/main/projects.md#openintromodern).
 
 OpenIntro also publishes learnr tutorials and R labs for the book
 ([openintro.org/book/ims](https://www.openintro.org/book/ims/)). They show which
@@ -52,7 +52,7 @@ chunks there, so do not copy their structure.
   **cherryblossom**, and **palmerpenguins**. Four chapters give some data only as
   counts or in their code, so their tutorials build small CSVs that students download
   (`applications-explore`, `applications-infer`, `confidence-intervals-bootstrap`,
-  `inference-for-a-single-proportion`).
+  `inference-single-proportion`).
 - **Simulation before formulas.** The book teaches inference by randomization and the
   bootstrap (Part 4) before the normal model, and the tutorials do the same: students
   simulate first, then check the result against the formula. Our answer chunks

@@ -33,7 +33,7 @@ This tutorial covers [Chapter 16: Inference for a single proportion](https://ope
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-a-single-proportion`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `inference-single-proportion`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for a Single Proportion"` and your name as the author. In a bash Terminal, render it:
 
@@ -53,7 +53,7 @@ In the R Terminal, run `show_file(".gitignore")`. CP/CR.
 #| label: introduction-1
 #| echo: false
 learnr2::question(
-  "You should be doing this tutorial in a repo named inference-for-a-single-proportion. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for a Single Proportion\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  "You should be doing this tutorial in a repo named inference-single-proportion. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for a Single Proportion\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -99,7 +99,7 @@ Simulations are typically programmed into a computer, which is much more efficie
 
 ### Exercise 3
 
-The chapter gives its data only as counts, so you will download files we built from those counts. Create a `data` directory at the top level of the `inference-for-a-single-proportion` repo.
+The chapter gives its data only as counts, so you will download files we built from those counts. Create a `data` directory at the top level of the `inference-single-proportion` repo.
 
 In the bash Terminal, run `ls`. CP/CR.
 
@@ -107,7 +107,7 @@ In the bash Terminal, run `ls`. CP/CR.
 #| label: introduction-3
 #| echo: false
 learnr2::question(
-  "The chapter gives its data only as counts, so you will download files we built from those counts. Create a data directory at the top level of the inference-for-a-single-proportion repo. In the bash Terminal, run ls. CP/CR.",
+  "The chapter gives its data only as counts, so you will download files we built from those counts. Create a data directory at the top level of the inference-single-proportion repo. In the bash Terminal, run ls. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -128,7 +128,7 @@ The book reports each of the chapter's studies only as a count, such as 3 compli
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/medical_consultant.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/inference-single-proportion/data/medical_consultant.csv
 ```
 
 into your `data` directory, keeping the name `medical_consultant.csv`.
@@ -139,7 +139,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-4
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/inference-single-proportion/data/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -160,8 +160,8 @@ One consultant tried to attract patients by noting the average complication rate
 Download the two files at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/payday_regulation.csv
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/payday_credit_check.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/inference-single-proportion/data/payday_regulation.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/inference-single-proportion/data/payday_credit_check.csv
 ```
 
 into your `data` directory, keeping their names.
@@ -172,7 +172,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-5
 #| echo: false
 learnr2::question(
-  "Download the two files at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/payday_regulation.csv https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/inference-for-a-single-proportion/data/payday_credit_check.csv into your data directory, keeping their names. In the bash Terminal, run ls data. CP/CR.",
+  "Download the two files at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/inference-single-proportion/data/payday_regulation.csv https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/inference-single-proportion/data/payday_credit_check.csv into your data directory, keeping their names. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1160,7 +1160,7 @@ learnr2::question(
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-a-single-proportion/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/inference-single-proportion/blob/main/analysis.qmd`.
 
 ###
 
@@ -1188,7 +1188,7 @@ learnr2::question(
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-a-single-proportion/`.
+Your answer should look like `https://your-github-username.github.io/inference-single-proportion/`.
 
 ###
 
@@ -1214,5 +1214,5 @@ learnr2::question(
 ```{r}
 #| label: your-answers-2
 #| echo: false
-learnr2::download_answers_button(filename_prefix = "inference-for-a-single-proportion")
+learnr2::download_answers_button(filename_prefix = "inference-single-proportion")
 ```

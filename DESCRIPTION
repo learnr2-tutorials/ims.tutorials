@@ -1,4 +1,4 @@
-Package: ims.tutorials
+Package: openintro.modern
 Title: Tutorials for Introduction to Modern Statistics
 Version: 0.1.1.9002
 Authors@R:
@@ -22,8 +22,8 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
 Config/testthat/edition: 3
-BugReports: https://github.com/learnr2-tutorials/ims.tutorials/issues
-URL: https://learnr2-tutorials.github.io/ims.tutorials/, https://github.com/learnr2-tutorials/ims.tutorials
+BugReports: https://github.com/learnr2-tutorials/openintro.modern/issues
+URL: https://learnr2-tutorials.github.io/openintro.modern/, https://github.com/learnr2-tutorials/openintro.modern
 Imports:
     learnr2
 Suggests:

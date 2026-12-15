@@ -34,7 +34,7 @@ This tutorial covers [Chapter 11: Hypothesis testing with randomization](https:/
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `hypothesis-testing-randomization`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `hypothesis-testing`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Hypothesis Testing with Randomization"` and your name as the author. In a bash Terminal, render it:
 
@@ -54,7 +54,7 @@ In the R Terminal, run `show_file(".gitignore")`. CP/CR.
 #| label: introduction-1
 #| echo: false
 learnr2::question(
-  "You should be doing this tutorial in a repo named hypothesis-testing-randomization. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Hypothesis Testing with Randomization\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  "You should be doing this tutorial in a repo named hypothesis-testing. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Hypothesis Testing with Randomization\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1012,7 +1012,7 @@ learnr2::question(
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/hypothesis-testing-randomization/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/hypothesis-testing/blob/main/analysis.qmd`.
 
 ###
 
@@ -1040,7 +1040,7 @@ learnr2::question(
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/hypothesis-testing-randomization/`.
+Your answer should look like `https://your-github-username.github.io/hypothesis-testing/`.
 
 ###
 
@@ -1066,5 +1066,5 @@ learnr2::question(
 ```{r}
 #| label: your-answers-2
 #| echo: false
-learnr2::download_answers_button(filename_prefix = "hypothesis-testing-randomization")
+learnr2::download_answers_button(filename_prefix = "hypothesis-testing")
 ```

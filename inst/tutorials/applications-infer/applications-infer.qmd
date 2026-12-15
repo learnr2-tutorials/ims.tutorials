@@ -128,7 +128,7 @@ The chapter examines data from the redundant adjective study, which the authors 
 Download the file at
 
 ```default
-https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv
+https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv
 ```
 
 into your `data` directory, keeping the name `redundant_adjectives.csv`.
@@ -139,7 +139,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-4
 #| echo: false
 learnr2::question(
-  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv into your data directory, keeping the name redundant_adjectives.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/openintro.modern/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv into your data directory, keeping the name redundant_adjectives.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
