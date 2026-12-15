@@ -845,7 +845,7 @@ Notably, the deep south shows higher poverty rates, as does much of Arizona and 
 
 ### Exercise 8
 
-Improve the map. Use a color scale that runs from light to dark, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render.
+Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -853,7 +853,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: transforming-and-mapping-data-8
 #| echo: false
 learnr2::question(
-  "Improve the map. Use a color scale that runs from light to dark, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

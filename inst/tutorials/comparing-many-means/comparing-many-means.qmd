@@ -712,7 +712,7 @@ class_null |>
 
 ###
 
-Unlike a difference in means, the shuffled F statistics do not center on zero: they pile up near 1 and trail off in a long right tail. Only large values of F count against the null hypothesis, so the p-value is the area to the right of the red line.
+Unlike a difference in means, the shuffled F statistics can never be negative: they pile up just above zero and trail off in a long right tail. Only large values of F count against the null hypothesis, so the p-value is the area to the right of the red line.
 
 ### Exercise 16
 
