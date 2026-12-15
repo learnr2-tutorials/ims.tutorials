@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-1-test
+#| label: sex-discrimination-case-study-1-answer
 #| echo: true
 sex_discrimination
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-2-test
+#| label: sex-discrimination-case-study-2-answer
 #| echo: true
 levels(sex_discrimination$sex)
 levels(sex_discrimination$decision)
@@ -234,7 +234,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-3-test
+#| label: sex-discrimination-case-study-3-answer
 #| echo: true
 sex_discrimination |>
   count(sex, decision)
@@ -265,7 +265,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-4-test
+#| label: sex-discrimination-case-study-4-answer
 #| echo: true
 sex_discrimination |>
   summarize(prop_promoted = mean(decision == "promoted"),
@@ -295,7 +295,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-5-test
+#| label: sex-discrimination-case-study-5-answer
 #| echo: true
 sex_obs <- sex_discrimination |>
   specify(decision ~ sex, success = "promoted") |>
@@ -327,7 +327,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-6-test
+#| label: sex-discrimination-case-study-6-answer
 #| echo: true
 sex_obs <- sex_discrimination |>
   specify(decision ~ sex, success = "promoted") |>
@@ -366,7 +366,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-7-test
+#| label: sex-discrimination-case-study-7-answer
 #| echo: true
 sex_obs <- sex_discrimination |>
   specify(decision ~ sex, success = "promoted") |>
@@ -405,7 +405,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-8-test
+#| label: sex-discrimination-case-study-8-answer
 #| echo: true
 sex_obs <- sex_discrimination |>
   specify(decision ~ sex, success = "promoted") |>
@@ -444,7 +444,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-9-test
+#| label: sex-discrimination-case-study-9-answer
 #| echo: true
 sex_obs <- sex_discrimination |>
   specify(decision ~ sex, success = "promoted") |>
@@ -485,7 +485,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-10-test
+#| label: sex-discrimination-case-study-10-answer
 #| echo: true
 sex_obs <- sex_discrimination |>
   specify(decision ~ sex, success = "promoted") |>
@@ -528,7 +528,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-11-test
+#| label: sex-discrimination-case-study-11-answer
 #| echo: true
 #| fig-alt: "Histogram of the 1,000 shuffled differences, stat, from about -0.5 to 0.4, with a red vertical line at the observed difference, near 0.29. The histogram is centered near zero, and the line sits in its right tail with only a short bar or two beyond it."
 sex_null |>
@@ -562,7 +562,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sex-discrimination-case-study-12-test
+#| label: sex-discrimination-case-study-12-answer
 #| echo: true
 #| fig-alt: "Histogram of the number of shuffles at each difference in promotion rates, male minus female, in 1,000 shuffled experiments, with the bars at least as large as the observed gap, right of a dashed line near 29%, in blue and the rest in gray. With no effect of sex, only 2.4% of shuffles reached the observed 29.2-point gap."
 sex_null |>
@@ -643,7 +643,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-1-test
+#| label: opportunity-cost-case-study-1-answer
 #| echo: true
 opportunity_cost
 ```
@@ -671,7 +671,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-2-test
+#| label: opportunity-cost-case-study-2-answer
 #| echo: true
 opportunity_cost |>
   count(group, decision)
@@ -702,7 +702,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-3-test
+#| label: opportunity-cost-case-study-3-answer
 #| echo: true
 #| fig-alt: "Horizontal stacked bar chart of the proportion of students in each group, control and treatment, filled by decision, buy video or not buy video, with every bar filled to 1. About 45% of the treatment bar is not buy video, against about 25% of the control bar."
 opportunity_cost |>
@@ -733,7 +733,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-4-test
+#| label: opportunity-cost-case-study-4-answer
 #| echo: true
 opportunity_cost |>
   summarize(prop_not_buy = mean(decision == "not buy video"),
@@ -763,7 +763,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-5-test
+#| label: opportunity-cost-case-study-5-answer
 #| echo: true
 opp_obs <- opportunity_cost |>
   specify(decision ~ group, success = "not buy video") |>
@@ -795,7 +795,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-6-test
+#| label: opportunity-cost-case-study-6-answer
 #| echo: true
 opp_obs <- opportunity_cost |>
   specify(decision ~ group, success = "not buy video") |>
@@ -871,7 +871,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-8-test
+#| label: opportunity-cost-case-study-8-answer
 #| echo: true
 opp_null |>
   summarize(mean_stat = mean(stat),
@@ -902,7 +902,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-9-test
+#| label: opportunity-cost-case-study-9-answer
 #| echo: true
 opp_null |>
   get_p_value(obs_stat = opp_obs, direction = "greater")
@@ -931,7 +931,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-10-test
+#| label: opportunity-cost-case-study-10-answer
 #| echo: true
 bind_rows(
   `Sex discrimination` = get_p_value(sex_null, obs_stat = sex_obs, direction = "greater"),
@@ -968,7 +968,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-11-test
+#| label: opportunity-cost-case-study-11-answer
 #| echo: true
 #| fig-alt: "Histogram of the 1,000 shuffled differences, stat, from about -0.3 to 0.27, with a red vertical line at the observed difference of 0.2. The histogram is centered near zero, and only a few tiny bars reach the line or lie beyond it."
 opp_null |>
@@ -1002,7 +1002,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: opportunity-cost-case-study-12-test
+#| label: opportunity-cost-case-study-12-answer
 #| echo: true
 #| fig-alt: "Histogram of the number of shuffles at each difference in the proportion not buying the video, treatment minus control, in 1,000 shuffled experiments, with the bars at least as large as the observed gap, right of a dashed line at 20%, in blue and the rest in gray. With no effect of the reminder, only 6 of 1,000 shuffles reached the observed 20-point gap."
 opp_null |>

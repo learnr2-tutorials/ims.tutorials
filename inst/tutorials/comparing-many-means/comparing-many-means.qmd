@@ -208,7 +208,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-1-test
+#| label: batting-and-randomization-1-answer
 #| echo: true
 mlb_players_18
 ```
@@ -236,7 +236,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-2-test
+#| label: batting-and-randomization-2-answer
 #| echo: true
 mlb_players_18 |>
   count(position)
@@ -265,7 +265,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-3-test
+#| label: batting-and-randomization-3-answer
 #| echo: true
 mlb_players_18 |>
   slice_max(OBP, n = 5) |>
@@ -295,7 +295,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-4-test
+#| label: batting-and-randomization-4-answer
 #| echo: true
 mlb_players_18 |>
   filter(AB >= 100) |>
@@ -325,7 +325,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-5-test
+#| label: batting-and-randomization-5-answer
 #| echo: true
 mlb <- mlb_players_18 |>
   filter(AB >= 100, !position %in% c("P", "DH")) |>
@@ -361,7 +361,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-6-test
+#| label: batting-and-randomization-6-answer
 #| echo: true
 mlb |>
   summarize(n = n(),
@@ -395,7 +395,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-7-test
+#| label: batting-and-randomization-7-answer
 #| echo: true
 #| fig-alt: "Side-by-side box plots of OBP for each position, OF, IF, and C. The medians sit near 0.32 for OF and IF and near 0.30 for C, with similar spreads and a few outliers among the outfielders and infielders."
 mlb |>
@@ -426,7 +426,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-8-test
+#| label: batting-and-randomization-8-answer
 #| echo: true
 classdata
 ```
@@ -454,7 +454,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-9-test
+#| label: batting-and-randomization-9-answer
 #| echo: true
 classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -489,7 +489,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-10-test
+#| label: batting-and-randomization-10-answer
 #| echo: true
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -522,7 +522,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-11-test
+#| label: batting-and-randomization-11-answer
 #| echo: true
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -565,7 +565,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-12-test
+#| label: batting-and-randomization-12-answer
 #| echo: true
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -604,7 +604,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-13-test
+#| label: batting-and-randomization-13-answer
 #| echo: true
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -648,7 +648,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-14-test
+#| label: batting-and-randomization-14-answer
 #| echo: true
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -692,7 +692,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-15-test
+#| label: batting-and-randomization-15-answer
 #| echo: true
 #| fig-alt: "Histogram of the 1,000 shuffled F statistics, stat, with a red vertical line at the observed F, about 3.5. The counts are highest just above 0 and trail off in a long right tail, with only a few short bars to the right of the line."
 class_F <- classdata |>
@@ -739,7 +739,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-16-test
+#| label: batting-and-randomization-16-answer
 #| echo: true
 #| fig-alt: "Histogram of the number of shuffles at each F statistic in 1,000 shuffles of three exams, with the bars at least as large as the observed F, right of a dashed line near 3.5, in blue and the rest in gray. If the exams were equally hard, only 3.6% of shuffles would reach the observed F of 3.48."
 class_F <- classdata |>
@@ -832,7 +832,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-1-test
+#| label: mathematical-model-for-many-means-1-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -866,7 +866,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-2-test
+#| label: mathematical-model-for-many-means-2-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -906,7 +906,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-3-test
+#| label: mathematical-model-for-many-means-3-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -944,7 +944,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-4-test
+#| label: mathematical-model-for-many-means-4-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -982,7 +982,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-5-test
+#| label: mathematical-model-for-many-means-5-answer
 #| echo: true
 #| fig-alt: "Histograms of OBP, one panel per position, OF, IF, and C, stacked vertically on a shared x-axis from about 0.15 to 0.45. Each is roughly mound-shaped and centered near 0.30, with one outfielder below 0.2 as the most extreme value."
 mlb_F <- mlb |>
@@ -1018,7 +1018,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-6-test
+#| label: mathematical-model-for-many-means-6-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -1052,7 +1052,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-7-test
+#| label: mathematical-model-for-many-means-7-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -1092,7 +1092,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-8-test
+#| label: mathematical-model-for-many-means-8-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -1135,7 +1135,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-9-test
+#| label: mathematical-model-for-many-means-9-answer
 #| echo: true
 #| fig-alt: "Histogram of the 1,000 shuffled F statistics, stat, on a density scale, with a blue F distribution curve on top and a red vertical line at the observed F, about 5.1. The curve tracks the bars from the tallest bin near 0 down the long right tail, and almost nothing lies beyond the line."
 mlb_F <- mlb |>
@@ -1181,7 +1181,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-10-test
+#| label: mathematical-model-for-many-means-10-answer
 #| echo: true
 #| fig-alt: "Histogram in light gray of 1,000 shuffled F statistics for on-base percentage by position, on a density scale, with a thick blue F distribution curve on top and a dashed line at the observed F. Both put the observed F of 5.08 in the far tail: position matters (p = 0.007)."
 mlb_F <- mlb |>

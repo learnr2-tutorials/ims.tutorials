@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-1-test
+#| label: sampling-principles-and-strategies-1-answer
 #| echo: true
 mlb
 ```
@@ -238,7 +238,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-3-test
+#| label: sampling-principles-and-strategies-3-answer
 #| echo: true
 mlb |>
   count(team)
@@ -267,7 +267,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-4-test
+#| label: sampling-principles-and-strategies-4-answer
 #| echo: true
 mlb |>
   summarize(mean_salary = mean(salary))
@@ -296,7 +296,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-5-test
+#| label: sampling-principles-and-strategies-5-answer
 #| echo: true
 mlb |>
   summarize(mean_salary = mean(salary), .by = team) |>
@@ -326,7 +326,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-6-test
+#| label: sampling-principles-and-strategies-6-answer
 #| echo: true
 set.seed(42)
 mlb_srs <- mlb |>
@@ -360,7 +360,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-7-test
+#| label: sampling-principles-and-strategies-7-answer
 #| echo: true
 set.seed(42)
 mlb_srs <- mlb |>
@@ -393,7 +393,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-8-test
+#| label: sampling-principles-and-strategies-8-answer
 #| echo: true
 set.seed(42)
 mlb_srs <- mlb |>
@@ -426,7 +426,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-9-test
+#| label: sampling-principles-and-strategies-9-answer
 #| echo: true
 set.seed(42)
 mlb_strat <- mlb |>
@@ -461,7 +461,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-10-test
+#| label: sampling-principles-and-strategies-10-answer
 #| echo: true
 mlb |>
   slice_head(n = 120) |>
@@ -495,7 +495,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-11-test
+#| label: sampling-principles-and-strategies-11-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of mean_salary for each team, sorted from the New York Yankees, above 8,000, down to the Pittsburgh Pirates, below 1,500, with a vertical line at the population mean, a little above 3,000. Fewer than half the bars reach past the line, and the Yankees bar stands far beyond the rest."
 mlb |>
@@ -530,7 +530,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: sampling-principles-and-strategies-12-test
+#| label: sampling-principles-and-strategies-12-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of mean player salary by team in 2010, in millions of dollars, sorted from the New York Yankees, above $8M, down to the Pittsburgh Pirates, near $1.3M, with a dashed line at the overall mean. The Yankees paid six times what the Pirates did, so team is a natural stratum."
 mlb |>
@@ -607,7 +607,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-1-test
+#| label: experiments-and-observational-studies-1-answer
 #| echo: true
 stent30 |>
   count(group)
@@ -636,7 +636,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-2-test
+#| label: experiments-and-observational-studies-2-answer
 #| echo: true
 stent30 |>
   summarize(prop_stroke = mean(outcome == "stroke"),
@@ -666,7 +666,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-3-test
+#| label: experiments-and-observational-studies-3-answer
 #| echo: true
 stent <- bind_rows(`30 days` = stent30, `365 days` = stent365, .id = "time")
 
@@ -700,7 +700,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-4-test
+#| label: experiments-and-observational-studies-4-answer
 #| echo: true
 #| fig-alt: "Grouped bar chart of prop_stroke, the proportion of patients who had a stroke, at each time, 30 days and 365 days, with control and treatment bars side by side. The treatment bar is taller at both times, about 0.15 against 0.06 at 30 days and 0.20 against 0.12 at 365 days."
 stent |>
@@ -735,7 +735,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-5-test
+#| label: experiments-and-observational-studies-5-answer
 #| echo: true
 #| fig-alt: "Grouped bar chart of the percent of patients who had a stroke by time since enrollment in the stent experiment, with control and treatment bars side by side, labeled 5.7% and 14.7% at 30 days and 12.3% and 20.1% at 365 days. Random assignment made the groups alike, so the extra strokes point to the stent."
 stent |>
@@ -781,7 +781,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-6-test
+#| label: experiments-and-observational-studies-6-answer
 #| echo: true
 #| fig-alt: "Scatterplot of homeownership against multi_unit for each county, with faint points. Homeownership falls as multi_unit rises: most counties cluster below 25 on multi_unit and between about 65 and 90 on homeownership, with a thin tail down to about 20 to 25 at multi_unit near 90 to 100."
 county |>
@@ -812,7 +812,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-7-test
+#| label: experiments-and-observational-studies-7-answer
 #| echo: true
 county |>
   count(metro)
@@ -841,7 +841,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-8-test
+#| label: experiments-and-observational-studies-8-answer
 #| echo: true
 county |>
   drop_na(metro) |>
@@ -877,7 +877,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-9-test
+#| label: experiments-and-observational-studies-9-answer
 #| echo: true
 #| fig-alt: "Scatterplot of homeownership against multi_unit for each county, with faint points colored by metro, no or yes. Homeownership falls as multi_unit rises, and the metro points crowd the lower right while the non-metro points cluster at the upper left."
 county |>
@@ -911,7 +911,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: experiments-and-observational-studies-10-test
+#| label: experiments-and-observational-studies-10-answer
 #| echo: true
 #| fig-alt: "Scatterplot of homeownership rate (%) against housing units in multi-unit structures (%) for US counties, with faint points colored by metro area, no or yes. Metro counties have more apartments and less ownership, so density may explain the link."
 county |>

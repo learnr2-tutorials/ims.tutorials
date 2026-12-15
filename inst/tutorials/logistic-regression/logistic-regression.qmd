@@ -185,7 +185,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-1-test
+#| label: modelling-the-probability-of-an-event-1-answer
 #| echo: true
 resume
 ```
@@ -213,7 +213,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-2-test
+#| label: modelling-the-probability-of-an-event-2-answer
 #| echo: true
 resume |>
   count(received_callback)
@@ -242,7 +242,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-3-test
+#| label: modelling-the-probability-of-an-event-3-answer
 #| echo: true
 resume |>
   count(race, gender)
@@ -271,7 +271,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-4-test
+#| label: modelling-the-probability-of-an-event-4-answer
 #| echo: true
 resume |>
   summarize(n = n(),
@@ -303,7 +303,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-5-test
+#| label: modelling-the-probability-of-an-event-5-answer
 #| echo: true
 resume |>
   summarize(callback_rate = mean(received_callback),
@@ -333,7 +333,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-6-test
+#| label: modelling-the-probability-of-an-event-6-answer
 #| echo: true
 resume_data <- resume |>
   select(received_callback, job_city, college_degree, years_experience,
@@ -365,7 +365,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-7-test
+#| label: modelling-the-probability-of-an-event-7-answer
 #| echo: true
 resume_data <- resume |>
   select(received_callback, job_city, college_degree, years_experience,
@@ -401,7 +401,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-8-test
+#| label: modelling-the-probability-of-an-event-8-answer
 #| echo: true
 resume_data |>
   summarize(n = n(),
@@ -432,7 +432,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-9-test
+#| label: modelling-the-probability-of-an-event-9-answer
 #| echo: true
 resume_data |>
   summarize(n = n(),
@@ -466,7 +466,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-10-test
+#| label: modelling-the-probability-of-an-event-10-answer
 #| echo: true
 glm(received_callback ~ honors, data = resume_data, family = binomial) |>
   tidy() |>
@@ -496,7 +496,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-11-test
+#| label: modelling-the-probability-of-an-event-11-answer
 #| echo: true
 glm(received_callback ~ honors, data = resume_data, family = binomial) |>
   augment(newdata = tibble(honors = c("0", "1")),
@@ -528,7 +528,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-12-test
+#| label: modelling-the-probability-of-an-event-12-answer
 #| echo: true
 #| fig-alt: "Line chart of the logistic curve of callback rate against logit, from -5 to 6, with two red points for resumes with and without honors. The S-shaped curve is flat near 0 and 1 and steep in the middle, and both points sit on its lower left, below 0.25."
 resume_data |>
@@ -565,7 +565,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: modelling-the-probability-of-an-event-13-test
+#| label: modelling-the-probability-of-an-event-13-answer
 #| echo: true
 #| fig-alt: "Line chart of the logistic curve of callback probability against the logit of the callback probability, with dashed lines at 0% and 100% and two labeled red points, No honors: 7.6% and Honors: 16.3%, from 4,870 resumes. Listing honors moves a resume 0.87 up the logit scale, from a 7.6% to a 16.3% callback rate."
 resume_data |>
@@ -646,7 +646,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-1-test
+#| label: logistic-model-with-many-variables-1-answer
 #| echo: true
 glm(received_callback ~ job_city + college_degree + years_experience + honors +
       military + has_email_address + race + sex,
@@ -678,7 +678,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-2-test
+#| label: logistic-model-with-many-variables-2-answer
 #| echo: true
 glm(received_callback ~ job_city + college_degree + years_experience + honors +
       military + has_email_address + race + sex,
@@ -710,7 +710,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-3-test
+#| label: logistic-model-with-many-variables-3-answer
 #| echo: true
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
@@ -742,7 +742,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-4-test
+#| label: logistic-model-with-many-variables-4-answer
 #| echo: true
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
@@ -774,7 +774,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-5-test
+#| label: logistic-model-with-many-variables-5-answer
 #| echo: true
 glm(received_callback ~ race, data = resume_data, family = binomial) |>
   tidy() |>
@@ -804,7 +804,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-6-test
+#| label: logistic-model-with-many-variables-6-answer
 #| echo: true
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
@@ -839,7 +839,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-7-test
+#| label: logistic-model-with-many-variables-7-answer
 #| echo: true
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
@@ -874,7 +874,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-8-test
+#| label: logistic-model-with-many-variables-8-answer
 #| echo: true
 glm(received_callback ~ job_city + years_experience + honors +
       military + has_email_address + race + sex,
@@ -910,7 +910,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-9-test
+#| label: logistic-model-with-many-variables-9-answer
 #| echo: true
 tibble(sex = c("woman", "man"),
        share = c(0.2, 0.8)) |>
@@ -940,7 +940,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-10-test
+#| label: logistic-model-with-many-variables-10-answer
 #| echo: true
 tibble(share_women = c(0.1, 0.2, 0.3, 0.4, 0.5)) |>
   mutate(against_women = (1 - share_women) * 0.10,
@@ -973,7 +973,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-11-test
+#| label: logistic-model-with-many-variables-11-answer
 #| echo: true
 #| fig-alt: "Line chart of predicted callback probability against years of experience, 1 to 25, with one line for each race, Black and White. Both lines curve gently upward, and the White line sits above the Black line throughout, from about 0.065 against 0.043 at 1 year to about 0.10 against 0.068 at 25."
 glm(received_callback ~ job_city + years_experience + honors +
@@ -1013,7 +1013,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: logistic-model-with-many-variables-12-test
+#| label: logistic-model-with-many-variables-12-answer
 #| echo: true
 #| fig-alt: "Line chart of predicted callback probability against years of experience for men applying in Chicago, with lines colored by race implied by name, Black and White, rising from about 6.5% and 4.3% at 1 year to about 10% and 7% at 25. A White-sounding name gets about 50% more callbacks at every level of experience."
 glm(received_callback ~ job_city + years_experience + honors +

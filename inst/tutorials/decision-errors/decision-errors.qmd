@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-1-test
+#| label: two-sided-hypotheses-1-answer
 #| echo: true
 cpr
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-2-test
+#| label: two-sided-hypotheses-2-answer
 #| echo: true
 cpr |>
   count(group, outcome)
@@ -234,7 +234,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-3-test
+#| label: two-sided-hypotheses-3-answer
 #| echo: true
 cpr |>
   summarize(n = n(),
@@ -265,7 +265,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-4-test
+#| label: two-sided-hypotheses-4-answer
 #| echo: true
 cpr |>
   specify(outcome ~ group, success = "survived") |>
@@ -295,7 +295,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-5-test
+#| label: two-sided-hypotheses-5-answer
 #| echo: true
 set.seed(47)
 cpr_null <- cpr |>
@@ -330,7 +330,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-6-test
+#| label: two-sided-hypotheses-6-answer
 #| echo: true
 cpr_null |>
   count(stat)
@@ -359,7 +359,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-7-test
+#| label: two-sided-hypotheses-7-answer
 #| echo: true
 cpr_null |>
   summarize(right_tail = mean(stat >= 0.13))
@@ -388,7 +388,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-8-test
+#| label: two-sided-hypotheses-8-answer
 #| echo: true
 set.seed(47)
 cpr_null <- cpr |>
@@ -425,7 +425,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-9-test
+#| label: two-sided-hypotheses-9-answer
 #| echo: true
 cpr_null |>
   summarize(right_tail = mean(stat >= 0.13),
@@ -456,7 +456,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-10-test
+#| label: two-sided-hypotheses-10-answer
 #| echo: true
 cpr_null |>
   get_p_value(obs_stat = 0.13, direction = "two-sided")
@@ -485,7 +485,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-11-test
+#| label: two-sided-hypotheses-11-answer
 #| echo: true
 tibble(level = c(0.01, 0.05, 0.10),
        p_value = 0.27) |>
@@ -519,7 +519,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-12-test
+#| label: two-sided-hypotheses-12-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 shuffled differences in survival rate, centered at zero, with fill showing whether each bar is at least 0.13 from zero. The bars in both tails, TRUE, make up a sizable share of the shuffles, while most fall closer to zero, FALSE."
 cpr_null |>
@@ -553,7 +553,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: two-sided-hypotheses-13-test
+#| label: two-sided-hypotheses-13-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 shuffled differences in survival rate, treatment minus control, for 90 patients, with bars at least 0.13 from zero in red and bars closer to zero in gray. The two-sided p-value is 0.27: chance alone often gives a difference as large as the observed 0.13."
 cpr_null |>
@@ -631,7 +631,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-1-test
+#| label: type-i-error-rate-and-power-1-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -665,7 +665,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-2-test
+#| label: type-i-error-rate-and-power-2-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -701,7 +701,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-3-test
+#| label: type-i-error-rate-and-power-3-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -739,7 +739,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-4-test
+#| label: type-i-error-rate-and-power-4-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -779,7 +779,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-5-test
+#| label: type-i-error-rate-and-power-5-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -820,7 +820,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-6-test
+#| label: type-i-error-rate-and-power-6-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -853,7 +853,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-7-test
+#| label: type-i-error-rate-and-power-7-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -890,7 +890,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-8-test
+#| label: type-i-error-rate-and-power-8-answer
 #| echo: true
 set.seed(14)
 cpr |>
@@ -929,7 +929,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-9-test
+#| label: type-i-error-rate-and-power-9-answer
 #| echo: true
 power_at <- function(copies) {
   study <- cpr |>
@@ -981,7 +981,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-10-test
+#| label: type-i-error-rate-and-power-10-answer
 #| echo: true
 #| fig-alt: "Line chart with points of power against number of patients, from 90 to 720. Power rises steeply at first, from about 0.34 to about 0.78 at 360 patients, then flattens as it nears 1, reaching about 0.99 at 720."
 set.seed(14)
@@ -1017,7 +1017,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: type-i-error-rate-and-power-11-test
+#| label: type-i-error-rate-and-power-11-answer
 #| echo: true
 #| fig-alt: "Line chart with labeled points of power at a 0.05 discernibility level against number of patients, from 34% at 90 patients to 99% at 720, with a dashed line at the 5% discernibility level. A 90-patient study like the CPR trial detects the 13-point gain in survival only about a third of the time."
 set.seed(14)

@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-1-test
+#| label: case-study-using-stents-to-prevent-strokes-1-answer
 #| echo: true
 stent365
 ```
@@ -240,7 +240,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-3-test
+#| label: case-study-using-stents-to-prevent-strokes-3-answer
 #| echo: true
 stent365 |>
   count(group)
@@ -269,7 +269,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-4-test
+#| label: case-study-using-stents-to-prevent-strokes-4-answer
 #| echo: true
 stent365 |>
   count(group, outcome)
@@ -298,7 +298,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-5-test
+#| label: case-study-using-stents-to-prevent-strokes-5-answer
 #| echo: true
 stent365 |>
   summarize(prop_stroke = mean(outcome == "stroke"),
@@ -328,7 +328,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-6-test
+#| label: case-study-using-stents-to-prevent-strokes-6-answer
 #| echo: true
 stent <- bind_rows(`30 days` = stent30, `365 days` = stent365, .id = "time")
 
@@ -362,7 +362,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-7-test
+#| label: case-study-using-stents-to-prevent-strokes-7-answer
 #| echo: true
 #| fig-alt: "Bar chart of the proportion of patients who had a stroke, by group (control and treatment), with one panel for 30 days and one for 365 days. The treatment bar is taller in both panels, about 0.15 against 0.06 at 30 days and 0.20 against 0.12 at 365 days."
 stent |>
@@ -398,7 +398,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-8-test
+#| label: case-study-using-stents-to-prevent-strokes-8-answer
 #| echo: true
 #| fig-alt: "Bar chart of the percentage of patients who had a stroke, by group, with one panel for 30 days and one for 365 days. Patients who received a stent had more strokes, not fewer: 15% of the treatment group against 6% of the control group at 30 days, and 20% against 12% at 365 days."
 stent |>
@@ -477,7 +477,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-1-test
+#| label: data-basics-1-answer
 #| echo: true
 loan50
 ```
@@ -505,7 +505,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-2-test
+#| label: data-basics-2-answer
 #| echo: true
 names(loan50)
 ```
@@ -533,7 +533,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-3-test
+#| label: data-basics-3-answer
 #| echo: true
 loan50 |>
   select(loan_amount, interest_rate, term, grade, state, total_income, homeownership) |>
@@ -563,7 +563,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-4-test
+#| label: data-basics-4-answer
 #| echo: true
 loan50 |>
   summarize(mean_rate = mean(interest_rate),
@@ -593,7 +593,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-5-test
+#| label: data-basics-5-answer
 #| echo: true
 loan50 |>
   count(state, sort = TRUE)
@@ -622,7 +622,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-6-test
+#| label: data-basics-6-answer
 #| echo: true
 loan50 |>
   count(grade)
@@ -651,7 +651,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-7-test
+#| label: data-basics-7-answer
 #| echo: true
 levels(loan50$grade)
 ```
@@ -679,7 +679,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-8-test
+#| label: data-basics-8-answer
 #| echo: true
 loan50 |>
   count(term)
@@ -710,7 +710,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-9-test
+#| label: data-basics-9-answer
 #| echo: true
 county
 ```
@@ -738,7 +738,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-10-test
+#| label: data-basics-10-answer
 #| echo: true
 county |>
   summarize(across(everything(), \(x) sum(is.na(x)))) |>
@@ -768,7 +768,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-11-test
+#| label: data-basics-11-answer
 #| echo: true
 county |>
   count(smoking_ban)
@@ -797,7 +797,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-12-test
+#| label: data-basics-12-answer
 #| echo: true
 county |>
   count(median_edu)
@@ -826,7 +826,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-13-test
+#| label: data-basics-13-answer
 #| echo: true
 county_clean <- county |>
   select(name, state, homeownership, multi_unit, pop_change, median_hh_income) |>
@@ -860,7 +860,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-14-test
+#| label: data-basics-14-answer
 #| echo: true
 #| fig-alt: "Scatterplot of homeownership rate against the percent of housing units in multi-unit structures for 3,137 US counties. Counties with more apartments and condos have lower homeownership: most counties cluster below 25% multi-unit and near 75% homeownership, and the few counties above 75% multi-unit have homeownership below 40%."
 county_clean |>
@@ -897,7 +897,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-15-test
+#| label: data-basics-15-answer
 #| echo: true
 county_clean |>
   slice_min(homeownership, n = 3) |>
@@ -929,7 +929,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-16-test
+#| label: data-basics-16-answer
 #| echo: true
 #| fig-alt: "Scatterplot of pop_change against median_hh_income for US counties. Most counties cluster near 0 population change, and population change tends to rise with income, though many counties break the trend."
 county_clean |>
@@ -962,7 +962,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-17-test
+#| label: data-basics-17-answer
 #| echo: true
 #| fig-alt: "Scatterplot of population change in percent from 2010 to 2017 against median household income for 3,137 US counties, with a straight trend line. Counties with higher median household incomes tended to grow faster, with the line rising from below 0% at the lowest incomes to about 10% above $100,000."
 county_clean |>

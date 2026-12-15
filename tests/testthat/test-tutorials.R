@@ -81,9 +81,9 @@ test_that("tutorial images exist and are used", {
 # Rules from PROJECT-GUIDE.md that a tutorial could quietly drift away from: every
 # tutorial credits the book's license for the sentences and figures it copies
 # ("Use the book's own words"), shows the chapter's summary as plain prose
-# rather than a block quote, never caches ("Override: no caching"), and has
-# exactly one help-page exercise in Chapters 1 to 3 and none after
-# ("Override: help-page exercises are rare").
+# rather than a block quote, never caches (no tutorial has a slow chunk, so
+# the guide's caching rule asks for none), and has exactly one help-page
+# exercise in Chapters 1 to 3 and none after ("Help-page exercises").
 test_that("tutorials follow the book-text, caching, and help-page rules", {
   skip_if(length(tutorial_names()) == 0, "No tutorials yet")
 
@@ -101,6 +101,27 @@ test_that("tutorials follow the book-text, caching, and help-page rules", {
     expect_equal(sum(grepl("run \\?[A-Za-z]", lines)),
                  if (chapter <= 3) 1 else 0,
                  label = paste(name, "help-page exercises"))
+  }
+})
+
+# A file students download is served from the tutorial's own data/ directory on
+# GitHub, the copy its answer chunks read, so the URL must name that tutorial
+# and a file that is there.
+test_that("every download URL points at a file in its tutorial's data/", {
+  skip_if(length(tutorial_names()) == 0, "No tutorials yet")
+  prefix <- "https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/"
+
+  for (name in tutorial_names()) {
+    lines <- tutorial_lines(name)
+    urls <- unique(unlist(regmatches(
+      lines, gregexpr("https://[^ )`\"]*ims\\.tutorials[^ )`\"]*/data/[^ )`\"]+", lines)
+    )))
+    for (url in urls) {
+      expect_true(startsWith(url, paste0(prefix, name, "/data/")), label = url)
+      file <- system.file("tutorials", name, "data", basename(url),
+                          package = "ims.tutorials")
+      expect_true(nzchar(file), label = paste(url, "exists"))
+    }
   }
 })
 

@@ -155,7 +155,7 @@ The chapter examines data from the redundant adjective study, which the authors 
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/redundant_adjectives.csv
+https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv
 ```
 
 into your `data` directory, keeping the name `redundant_adjectives.csv`.
@@ -166,7 +166,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-5
 #| echo: false
 learnr2::question(
-  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/redundant_adjectives.csv into your data directory, keeping the name redundant_adjectives.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-infer/data/redundant_adjectives.csv into your data directory, keeping the name redundant_adjectives.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -240,7 +240,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-2-test
+#| label: a-confidence-interval-for-one-mean-2-answer
 #| echo: true
 read_csv("data/redundant_adjectives.csv", show_col_types = FALSE)
 ```
@@ -268,7 +268,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-3-test
+#| label: a-confidence-interval-for-one-mean-3-answer
 #| echo: true
 read_csv("data/redundant_adjectives.csv", show_col_types = FALSE) |>
   rename(language = Language, subject = Subject,
@@ -298,7 +298,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-4-test
+#| label: a-confidence-interval-for-one-mean-4-answer
 #| echo: true
 read_csv("data/redundant_adjectives.csv", show_col_types = FALSE) |>
   rename(language = Language, subject = Subject,
@@ -329,7 +329,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-5-test
+#| label: a-confidence-interval-for-one-mean-5-answer
 #| echo: true
 read_csv("data/redundant_adjectives.csv", show_col_types = FALSE) |>
   rename(language = Language, subject = Subject,
@@ -363,7 +363,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-6-test
+#| label: a-confidence-interval-for-one-mean-6-answer
 #| echo: true
 redundant <- read_csv("data/redundant_adjectives.csv", show_col_types = FALSE) |>
   rename(language = Language, subject = Subject,
@@ -429,7 +429,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-8-test
+#| label: a-confidence-interval-for-one-mean-8-answer
 #| echo: true
 redundant |>
   summarize(mean_redundant_perc = mean(redundant_perc),
@@ -459,7 +459,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-9-test
+#| label: a-confidence-interval-for-one-mean-9-answer
 #| echo: true
 redundant |>
   filter(language == "English", items == 4) |>
@@ -489,7 +489,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-10-test
+#| label: a-confidence-interval-for-one-mean-10-answer
 #| echo: true
 set.seed(74)
 boot_eng_4 <- redundant |>
@@ -524,7 +524,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-11-test
+#| label: a-confidence-interval-for-one-mean-11-answer
 #| echo: true
 boot_eng_4 |>
   get_confidence_interval(level = 0.95, type = "percentile")
@@ -553,7 +553,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-12-test
+#| label: a-confidence-interval-for-one-mean-12-answer
 #| echo: true
 redundant |>
   filter(language == "English", items == 4) |>
@@ -586,7 +586,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-13-test
+#| label: a-confidence-interval-for-one-mean-13-answer
 #| echo: true
 redundant |>
   filter(language == "English", items == 4) |>
@@ -618,7 +618,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-14-test
+#| label: a-confidence-interval-for-one-mean-14-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 bootstrap means of redundant adjective use among English speakers with 4-item displays, with vertical lines at the ends of the 95% percentile interval, about 19 and 56. The distribution is a single symmetric hump centered near 37."
 ci_eng_4 <- boot_eng_4 |>
@@ -655,7 +655,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: a-confidence-interval-for-one-mean-15-test
+#| label: a-confidence-interval-for-one-mean-15-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 bootstrap means of the percentage of answers with a redundant adjective among 22 English speakers with 4-item displays, with the 95% interval shaded between two vertical lines. The 95% confidence interval for the mean usage runs from 19.1% to 56.4%."
 ci_eng_4 <- boot_eng_4 |>
@@ -735,7 +735,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-1-test
+#| label: testing-paired-and-independent-means-1-answer
 #| echo: true
 redundant |>
   filter(language == "English") |>
@@ -767,7 +767,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-2-test
+#| label: testing-paired-and-independent-means-2-answer
 #| echo: true
 redundant |>
   filter(language == "English") |>
@@ -800,7 +800,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-3-test
+#| label: testing-paired-and-independent-means-3-answer
 #| echo: true
 redundant |>
   filter(language == "English") |>
@@ -833,7 +833,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-4-test
+#| label: testing-paired-and-independent-means-4-answer
 #| echo: true
 set.seed(74)
 null_eng <- redundant |>
@@ -872,7 +872,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-5-test
+#| label: testing-paired-and-independent-means-5-answer
 #| echo: true
 null_eng |>
   summarize(mean = mean(stat), min = min(stat), max = max(stat))
@@ -901,7 +901,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-6-test
+#| label: testing-paired-and-independent-means-6-answer
 #| echo: true
 null_eng |>
   summarize(p_value = mean(abs(stat) >= 43.18))
@@ -930,7 +930,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-7-test
+#| label: testing-paired-and-independent-means-7-answer
 #| echo: true
 redundant |>
   filter(language == "English") |>
@@ -963,7 +963,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-8-test
+#| label: testing-paired-and-independent-means-8-answer
 #| echo: true
 redundant |>
   filter(items == 4) |>
@@ -994,7 +994,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-9-test
+#| label: testing-paired-and-independent-means-9-answer
 #| echo: true
 set.seed(74)
 redundant |>
@@ -1029,7 +1029,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-10-test
+#| label: testing-paired-and-independent-means-10-answer
 #| echo: true
 set.seed(74)
 redundant |>
@@ -1064,7 +1064,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-11-test
+#| label: testing-paired-and-independent-means-11-answer
 #| echo: true
 bind_rows(
   "4 items" = redundant |>
@@ -1102,7 +1102,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-12-test
+#| label: testing-paired-and-independent-means-12-answer
 #| echo: true
 #| fig-alt: "Side-by-side bar chart of mean redundant adjective percentage by display size, 4 or 16 items, with fill showing language, English or Spanish. Usage is higher with 16 items in both languages, and the gap between languages is wide with 4 items, about 37 versus 3, and narrower with 16, about 80 versus 61."
 redundant |>
@@ -1137,7 +1137,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: testing-paired-and-independent-means-13-test
+#| label: testing-paired-and-independent-means-13-answer
 #| echo: true
 #| fig-alt: "Side-by-side bar chart of mean redundant adjective use by number of items in the display, with fill showing language: 37.3% English and 2.7% Spanish with 4 items, 80.5% English and 61.4% Spanish with 16. English speakers were more redundant with 4 items (p = 0.002), but the gap was not clear with 16 (p = 0.114)."
 redundant |>

@@ -24,6 +24,3 @@ size; following the chapter's code (itself based on the authors' script
 AnalyzeProduction.R), questions 1 to 10 used 4-item displays and questions 11
 to 20 used 16-item displays. The file starts with a byte-order mark and uses
 Windows line endings, as the original does.
-
-An identical copy lives in inst/extdata/redundant_adjectives.csv, the stable
-URL students download from.

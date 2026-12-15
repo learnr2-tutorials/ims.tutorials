@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-1-test
+#| label: categorical-and-many-predictors-1-answer
 #| echo: true
 loans_full_schema
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-2-test
+#| label: categorical-and-many-predictors-2-answer
 #| echo: true
 loans_full_schema |>
   count(verified_income, .drop = FALSE)
@@ -234,7 +234,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-3-test
+#| label: categorical-and-many-predictors-3-answer
 #| echo: true
 loans_full_schema |>
   count(public_record_bankrupt)
@@ -263,7 +263,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-4-test
+#| label: categorical-and-many-predictors-4-answer
 #| echo: true
 loans <- loans_full_schema |>
   rename(credit_checks = inquiries_last_12m) |>
@@ -296,7 +296,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-5-test
+#| label: categorical-and-many-predictors-5-answer
 #| echo: true
 loans <- loans_full_schema |>
   mutate(credit_util = total_credit_utilized / total_credit_limit) |>
@@ -330,7 +330,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-6-test
+#| label: categorical-and-many-predictors-6-answer
 #| echo: true
 loans <- loans_full_schema |>
   mutate(credit_util = total_credit_utilized / total_credit_limit,
@@ -366,7 +366,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-7-test
+#| label: categorical-and-many-predictors-7-answer
 #| echo: true
 loans <- loans_full_schema |>
   mutate(credit_util = total_credit_utilized / total_credit_limit,
@@ -402,7 +402,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-8-test
+#| label: categorical-and-many-predictors-8-answer
 #| echo: true
 loans |>
   summarize(mean_rate = mean(interest_rate), n = n(), .by = bankruptcy)
@@ -431,7 +431,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-9-test
+#| label: categorical-and-many-predictors-9-answer
 #| echo: true
 lm(interest_rate ~ bankruptcy, data = loans) |>
   tidy() |>
@@ -462,7 +462,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-10-test
+#| label: categorical-and-many-predictors-10-answer
 #| echo: true
 lm(interest_rate ~ verified_income, data = loans) |>
   tidy() |>
@@ -493,7 +493,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-11-test
+#| label: categorical-and-many-predictors-11-answer
 #| echo: true
 loans |>
   summarize(mean_rate = mean(interest_rate), .by = verified_income)
@@ -522,7 +522,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-12-test
+#| label: categorical-and-many-predictors-12-answer
 #| echo: true
 lm(interest_rate ~ ., data = loans) |>
   tidy() |>
@@ -553,7 +553,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-13-test
+#| label: categorical-and-many-predictors-13-answer
 #| echo: true
 lm(interest_rate ~ ., data = loans) |>
   nobs()
@@ -582,7 +582,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-14-test
+#| label: categorical-and-many-predictors-14-answer
 #| echo: true
 lm(interest_rate ~ credit_util + verified_income, data = loans) |>
   tidy() |>
@@ -615,7 +615,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-15-test
+#| label: categorical-and-many-predictors-15-answer
 #| echo: true
 #| fig-alt: "Scatterplot of interest_rate against credit_util, with faint points colored by verified_income (Not Verified, Source Verified, Verified) and the model's three fitted lines drawn on top. The three lines are parallel and rise with credit_util, with Verified highest and Not Verified lowest, and a few points lie to the right of 1."
 lm(interest_rate ~ credit_util + verified_income, data = loans) |>
@@ -650,7 +650,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-16-test
+#| label: categorical-and-many-predictors-16-answer
 #| echo: true
 #| fig-alt: "Scatterplot of interest rate (%) against credit utilization, shown as a percentage, with faint points and three parallel fitted lines colored by income verification: Not Verified, Source Verified, and Verified. At every utilization, verified borrowers are predicted to pay 3.3 points more."
 lm(interest_rate ~ credit_util + verified_income, data = loans) |>
@@ -727,7 +727,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-1-test
+#| label: adjusted-r-squared-and-model-selection-1-answer
 #| echo: true
 lm(interest_rate ~ ., data = loans) |>
   glance() |>
@@ -758,7 +758,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-2-test
+#| label: adjusted-r-squared-and-model-selection-2-answer
 #| echo: true
 lm(interest_rate ~ ., data = loans) |>
   augment() |>
@@ -793,7 +793,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-3-test
+#| label: adjusted-r-squared-and-model-selection-3-answer
 #| echo: true
 set.seed(8)
 loans |>
@@ -827,7 +827,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-4-test
+#| label: adjusted-r-squared-and-model-selection-4-answer
 #| echo: true
 tibble(dropped = c("verified_income", "debt_to_income", "credit_util",
                    "bankruptcy", "term", "credit_checks", "issue_month")) |>
@@ -863,7 +863,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-5-test
+#| label: adjusted-r-squared-and-model-selection-5-answer
 #| echo: true
 tibble(dropped = c("verified_income", "debt_to_income", "credit_util",
                    "bankruptcy", "term", "credit_checks")) |>
@@ -899,7 +899,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-6-test
+#| label: adjusted-r-squared-and-model-selection-6-answer
 #| echo: true
 lm(interest_rate ~ . - issue_month, data = loans) |>
   tidy() |>
@@ -930,7 +930,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-7-test
+#| label: adjusted-r-squared-and-model-selection-7-answer
 #| echo: true
 tibble(added = c("verified_income", "debt_to_income", "credit_util",
                  "bankruptcy", "term", "credit_checks", "issue_month")) |>
@@ -966,7 +966,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-8-test
+#| label: adjusted-r-squared-and-model-selection-8-answer
 #| echo: true
 tibble(added = c("verified_income", "debt_to_income", "credit_util",
                  "bankruptcy", "credit_checks", "issue_month")) |>
@@ -1002,7 +1002,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-9-test
+#| label: adjusted-r-squared-and-model-selection-9-answer
 #| echo: true
 predictors <- c("term", "credit_util", "verified_income", "credit_checks",
                 "debt_to_income", "bankruptcy", "issue_month")
@@ -1041,7 +1041,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-10-test
+#| label: adjusted-r-squared-and-model-selection-10-answer
 #| echo: true
 #| fig-alt: "Line plot with points of adj_r_squared at each step of forward selection, with the added predictor on the x-axis in order: term, credit_util, verified_income, credit_checks, debt_to_income, bankruptcy, and issue_month. The curve climbs steeply from about 0.13 to about 0.24 over the first three predictors and then flattens near 0.26."
 predictors <- c("term", "credit_util", "verified_income", "credit_checks",
@@ -1083,7 +1083,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-11-test
+#| label: adjusted-r-squared-and-model-selection-11-answer
 #| echo: true
 #| fig-alt: "Line plot with labeled points of adjusted R-squared as each predictor is added in forward selection, rising from 0.1286 for term to 0.2008 for credit_util and 0.2422 for verified_income, then flattening at 0.2547, 0.2592, and 0.2598 and dipping to 0.2597 for issue_month. Term and credit utilization do most of the work; adding issue month lowers adjusted R-squared."
 predictors <- c("term", "credit_util", "verified_income", "credit_checks",

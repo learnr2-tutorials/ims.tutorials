@@ -215,7 +215,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-1-test
+#| label: mathematical-approach-to-linear-models-1-answer
 #| echo: true
 mariokart
 ```
@@ -243,7 +243,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-2-test
+#| label: mathematical-approach-to-linear-models-2-answer
 #| echo: true
 mariokart |>
   filter(total_pr >= 100) |>
@@ -273,7 +273,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-3-test
+#| label: mathematical-approach-to-linear-models-3-answer
 #| echo: true
 mario <- mariokart |>
   filter(total_pr < 100) |>
@@ -308,7 +308,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-4-test
+#| label: mathematical-approach-to-linear-models-4-answer
 #| echo: true
 lm(price ~ cond_new, data = mario) |>
   tidy()
@@ -337,7 +337,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-5-test
+#| label: mathematical-approach-to-linear-models-5-answer
 #| echo: true
 mario |>
   summarize(n = n(), mean_price = mean(price), .by = cond_new)
@@ -366,7 +366,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-6-test
+#| label: mathematical-approach-to-linear-models-6-answer
 #| echo: true
 lm(price ~ cond_new + stock_photo + duration + wheels, data = mario) |>
   tidy()
@@ -395,7 +395,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-7-test
+#| label: mathematical-approach-to-linear-models-7-answer
 #| echo: true
 lm(price ~ cond_new + stock_photo + duration + wheels, data = mario) |>
   augment() |>
@@ -426,7 +426,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-8-test
+#| label: mathematical-approach-to-linear-models-8-answer
 #| echo: true
 mario |>
   summarize(n = n(), mean_wheels = mean(wheels), .by = cond_new)
@@ -455,7 +455,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-9-test
+#| label: mathematical-approach-to-linear-models-9-answer
 #| echo: true
 bind_rows(
   "One predictor" = lm(price ~ cond_new, data = mario) |>
@@ -494,7 +494,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-10-test
+#| label: mathematical-approach-to-linear-models-10-answer
 #| echo: true
 #| fig-alt: "Point-range plot of slope estimates with confidence intervals for each term, colored by model, one predictor or four predictors. The cond_new slope falls from about 11 alone to about 5 with four predictors, and the two intervals do not overlap; the duration and stock_photo intervals cross 0, while wheels sits well above it, near 7."
 bind_rows(
@@ -536,7 +536,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-approach-to-linear-models-11-test
+#| label: mathematical-approach-to-linear-models-11-answer
 #| echo: true
 #| fig-alt: "Point-range plot of the change in total price, with 95% confidence intervals, for new condition, each day of auction, stock photo, and each Wii wheel, colored by model, one predictor or four predictors, with a dashed line at $0. Holding wheels and the rest constant cuts the premium for a new game from $10.90 to $5.13, while each Wii wheel adds about $7 and the day and stock photo intervals cross $0."
 bind_rows(
@@ -627,7 +627,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-1-test
+#| label: computational-approach-and-cross-validation-1-answer
 #| echo: true
 mario |>
   specify(price ~ cond_new) |>
@@ -657,7 +657,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-2-test
+#| label: computational-approach-and-cross-validation-2-answer
 #| echo: true
 set.seed(47)
 null_slopes <- mario |>
@@ -692,7 +692,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-3-test
+#| label: computational-approach-and-cross-validation-3-answer
 #| echo: true
 set.seed(47)
 null_slopes <- mario |>
@@ -732,7 +732,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-4-test
+#| label: computational-approach-and-cross-validation-4-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 permuted slopes (stat), with count on the y-axis and a red vertical line at the observed slope of 10.9. The permuted slopes form a bell shape centered on 0, ranging from about -7 to 6, so the red line sits far to the right of every one."
 set.seed(47)
@@ -771,7 +771,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-5-test
+#| label: computational-approach-and-cross-validation-5-answer
 #| echo: true
 set.seed(47)
 boot_slopes <- mario |>
@@ -805,7 +805,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-6-test
+#| label: computational-approach-and-cross-validation-6-answer
 #| echo: true
 set.seed(47)
 boot_slopes <- mario |>
@@ -843,7 +843,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-7-test
+#| label: computational-approach-and-cross-validation-7-answer
 #| echo: true
 set.seed(47)
 boot_slopes <- mario |>
@@ -878,7 +878,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-8-test
+#| label: computational-approach-and-cross-validation-8-answer
 #| echo: true
 set.seed(47)
 boot_slopes <- mario |>
@@ -915,7 +915,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-9-test
+#| label: computational-approach-and-cross-validation-9-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 bootstrap slopes (stat), with count on the y-axis and dashed vertical lines at the 5th and 95th percentiles. The bootstrap slopes are bell-shaped and centered near 11, and the dashed lines sit near 9 and 13, far above 0."
 set.seed(47)
@@ -954,7 +954,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-10-test
+#| label: computational-approach-and-cross-validation-10-answer
 #| echo: true
 set.seed(4)
 mario_folds <- mario |>
@@ -987,7 +987,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-11-test
+#| label: computational-approach-and-cross-validation-11-answer
 #| echo: true
 set.seed(4)
 mario_folds <- mario |>
@@ -1022,7 +1022,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-12-test
+#| label: computational-approach-and-cross-validation-12-answer
 #| echo: true
 set.seed(4)
 mario_folds <- mario |>
@@ -1069,7 +1069,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-13-test
+#| label: computational-approach-and-cross-validation-13-answer
 #| echo: true
 #| fig-alt: "Scatterplot of cross-validated residuals against fitted values, colored by fold 1 to 3, with one panel for four predictors and one for one predictor and a horizontal line at 0. With one predictor the points form vertical stripes near 42 and 54 with residuals from about -14 to 22, while with four predictors the fitted values spread from about 36 to 67 and the residuals stay closer to 0."
 set.seed(4)
@@ -1120,7 +1120,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: computational-approach-and-cross-validation-14-test
+#| label: computational-approach-and-cross-validation-14-answer
 #| echo: true
 #| fig-alt: "Scatterplot of cross-validated prediction errors against predicted total price, colored by fold 1 to 3, with one panel for one predictor and one for four predictors and a horizontal line at $0. Four predictors cut the CV sum of squared errors from 7,923 to 3,482: the one-predictor errors reach $22, while the four-predictor errors stay within about $15 of zero."
 set.seed(4)

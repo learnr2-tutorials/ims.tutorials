@@ -179,7 +179,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-1-test
+#| label: bootstrap-confidence-interval-for-a-mean-1-answer
 #| echo: true
 run17
 ```
@@ -207,7 +207,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-2-test
+#| label: bootstrap-confidence-interval-for-a-mean-2-answer
 #| echo: true
 run17 |>
   count(event)
@@ -236,7 +236,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-3-test
+#| label: bootstrap-confidence-interval-for-a-mean-3-answer
 #| echo: true
 run17 |>
   summarize(runners = n(),
@@ -270,7 +270,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-4-test
+#| label: bootstrap-confidence-interval-for-a-mean-4-answer
 #| echo: true
 #| fig-alt: "Histogram of 10 Mile finishing times in minutes (net_sec/60) for all 2017 runners, in bins 5 minutes wide, with count on the y-axis. The distribution is roughly bell-shaped, peaking near 100 minutes, and the right tail stops abruptly at 140 minutes with about 240 runners in the last bar."
 run17 |>
@@ -302,7 +302,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-5-test
+#| label: bootstrap-confidence-interval-for-a-mean-5-answer
 #| echo: true
 run17 |>
   filter(event == "10 Mile") |>
@@ -334,7 +334,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-6-test
+#| label: bootstrap-confidence-interval-for-a-mean-6-answer
 #| echo: true
 set.seed(1)
 run17_sample <- run17 |>
@@ -368,7 +368,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-7-test
+#| label: bootstrap-confidence-interval-for-a-mean-7-answer
 #| echo: true
 set.seed(1)
 run17_sample <- run17 |>
@@ -407,7 +407,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-8-test
+#| label: bootstrap-confidence-interval-for-a-mean-8-answer
 #| echo: true
 set.seed(19)
 run17_sample |>
@@ -441,7 +441,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-9-test
+#| label: bootstrap-confidence-interval-for-a-mean-9-answer
 #| echo: true
 set.seed(19)
 boot_means <- run17_sample |>
@@ -477,7 +477,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-10-test
+#| label: bootstrap-confidence-interval-for-a-mean-10-answer
 #| echo: true
 boot_means |>
   summarize(se = sd(stat))
@@ -506,7 +506,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-11-test
+#| label: bootstrap-confidence-interval-for-a-mean-11-answer
 #| echo: true
 boot_means |>
   get_confidence_interval(level = 0.95, type = "percentile")
@@ -535,7 +535,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-12-test
+#| label: bootstrap-confidence-interval-for-a-mean-12-answer
 #| echo: true
 run17_sample |>
   summarize(mean_time = mean(time)) |>
@@ -567,7 +567,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-13-test
+#| label: bootstrap-confidence-interval-for-a-mean-13-answer
 #| echo: true
 set.seed(19)
 run17_sample |>
@@ -602,7 +602,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-14-test
+#| label: bootstrap-confidence-interval-for-a-mean-14-answer
 #| echo: true
 #| fig-alt: "Histogram of bootstrapped mean finishing times (stat), with count on the y-axis. The means pile up in a symmetric bell centered just below 100 minutes, ranging from about 92 to 105."
 boot_means |>
@@ -635,7 +635,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: bootstrap-confidence-interval-for-a-mean-15-test
+#| label: bootstrap-confidence-interval-for-a-mean-15-answer
 #| echo: true
 #| fig-alt: "Histogram of 10,000 bootstrapped mean finishing times for the 2017 Cherry Blossom 10 Mile, with dashed lines at the ends of the 95% interval and a red line at the true mean of all runners. The 95% interval, 95.5 to 101.9 minutes, captures the true mean of all runners, 97.8."
 boot_ci <- boot_means |>
@@ -718,7 +718,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-1-test
+#| label: mathematical-model-for-a-mean-1-answer
 #| echo: true
 run17_sample |>
   summarize(n = n(),
@@ -752,7 +752,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-2-test
+#| label: mathematical-model-for-a-mean-2-answer
 #| echo: true
 #| fig-alt: "Histogram of finishing time in minutes for the sample of 100 runners, in bins 5 minutes wide, with count on the y-axis. The times run from about 60 to about 135 minutes, roughly symmetric around 100, with no extreme outliers."
 run17_sample |>
@@ -785,7 +785,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-3-test
+#| label: mathematical-model-for-a-mean-3-answer
 #| echo: true
 #| fig-alt: "Horizontal box plot of finishing time in minutes for the sample of 100 runners. The box runs from about 88 to about 108 with the median near 99, the whiskers reach from about 59 to about 135, and no runner falls beyond the whiskers."
 run17_sample |>
@@ -820,7 +820,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-4-test
+#| label: mathematical-model-for-a-mean-4-answer
 #| echo: true
 #| fig-alt: "Line plot of four density curves from -5 to 5, colored by distribution: normal and t with 2, 8, and 99 degrees of freedom. The t curve with 2 degrees of freedom has the lowest peak and the thickest tails, the df = 8 curve sits in between, and the df = 99 curve lies almost exactly on the normal curve."
 ggplot() +
@@ -856,7 +856,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-5-test
+#| label: mathematical-model-for-a-mean-5-answer
 #| echo: true
 tibble(df = c(2, 8, 18, 99, Inf)) |>
   mutate(t_star = qt(0.975, df = df),
@@ -888,7 +888,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-6-test
+#| label: mathematical-model-for-a-mean-6-answer
 #| echo: true
 run17_sample |>
   summarize(n = n(),
@@ -923,7 +923,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-7-test
+#| label: mathematical-model-for-a-mean-7-answer
 #| echo: true
 run17_sample |>
   mutate(margin = qt(0.975, df = n() - 1) * sd(time) / sqrt(n()),
@@ -955,7 +955,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-8-test
+#| label: mathematical-model-for-a-mean-8-answer
 #| echo: true
 set.seed(19)
 null_means <- run17_sample |>
@@ -990,7 +990,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-9-test
+#| label: mathematical-model-for-a-mean-9-answer
 #| echo: true
 set.seed(19)
 null_means <- run17_sample |>
@@ -1026,7 +1026,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-10-test
+#| label: mathematical-model-for-a-mean-10-answer
 #| echo: true
 run17_sample |>
   summarize(n = n(),
@@ -1059,7 +1059,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-11-test
+#| label: mathematical-model-for-a-mean-11-answer
 #| echo: true
 run17_sample |>
   t_test(response = time, mu = 93.29)
@@ -1090,7 +1090,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-12-test
+#| label: mathematical-model-for-a-mean-12-answer
 #| echo: true
 #| fig-alt: "Density histogram of 10,000 simulated mean finishing times (stat) under the null hypothesis, with a t curve centered at 93.29 and a dashed vertical line at the sample mean near 98.8. The t curve follows the histogram closely, and the dashed line sits far out in the right tail, where almost no simulated means fall."
 se <- sd(run17_sample$time) / sqrt(nrow(run17_sample))
@@ -1127,7 +1127,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-a-mean-13-test
+#| label: mathematical-model-for-a-mean-13-answer
 #| echo: true
 #| fig-alt: "Density histogram of 10,000 simulated mean 10 Mile times of 100 runners if 2017 runners matched 2006's 93.29 minutes, with a t curve with 99 degrees of freedom and dashed lines as far from 93.29 as the observed mean in each direction. The 2017 mean of 98.8 is far in the tail: p = 0.0006 by simulation, 0.0013 by the t-test."
 se <- sd(run17_sample$time) / sqrt(nrow(run17_sample))

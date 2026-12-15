@@ -30,7 +30,6 @@ Suggests:
     broom,
     cherryblossom,
     ggridges,
-    httr2,
     infer,
     maps,
     openintro,

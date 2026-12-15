@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-1-test
+#| label: randomization-test-of-independence-1-answer
 #| echo: true
 ask
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-2-test
+#| label: randomization-test-of-independence-2-answer
 #| echo: true
 ask |>
   count(question_class, question)
@@ -234,7 +234,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-3-test
+#| label: randomization-test-of-independence-3-answer
 #| echo: true
 ask |>
   count(question_class, response)
@@ -263,7 +263,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-4-test
+#| label: randomization-test-of-independence-4-answer
 #| echo: true
 ask |>
   count(question_class, response) |>
@@ -294,7 +294,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-5-test
+#| label: randomization-test-of-independence-5-answer
 #| echo: true
 ask |>
   count(question_class, response) |>
@@ -326,7 +326,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-6-test
+#| label: randomization-test-of-independence-6-answer
 #| echo: true
 ask |>
   summarize(n = n(),
@@ -358,7 +358,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-7-test
+#| label: randomization-test-of-independence-7-answer
 #| echo: true
 ask |>
   count(question_class, response) |>
@@ -390,7 +390,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-8-test
+#| label: randomization-test-of-independence-8-answer
 #| echo: true
 ask |>
   count(question_class, response) |>
@@ -423,7 +423,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-9-test
+#| label: randomization-test-of-independence-9-answer
 #| echo: true
 ask |>
   count(question_class, response) |>
@@ -457,7 +457,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-10-test
+#| label: randomization-test-of-independence-10-answer
 #| echo: true
 ask |>
   specify(response ~ question_class) |>
@@ -487,7 +487,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-11-test
+#| label: randomization-test-of-independence-11-answer
 #| echo: true
 set.seed(4747)
 ask |>
@@ -520,7 +520,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-12-test
+#| label: randomization-test-of-independence-12-answer
 #| echo: true
 set.seed(4747)
 null_dist <- ask |>
@@ -555,7 +555,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-13-test
+#| label: randomization-test-of-independence-13-answer
 #| echo: true
 null_dist |>
   summarize(largest = max(stat),
@@ -588,7 +588,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-14-test
+#| label: randomization-test-of-independence-14-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 chi-squared statistics (stat) from shuffled responses, with count on the y-axis and a red vertical line at the observed 40.13. The shuffles pile up between 0 and 5 with a long right tail that ends near 13, far short of the red line."
 null_dist |>
@@ -622,7 +622,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-test-of-independence-15-test
+#| label: randomization-test-of-independence-15-answer
 #| echo: true
 #| fig-alt: "Histogram of chi-squared statistics from 1,000 shuffles of the responses of 219 sellers, with a red dashed line labeled Observed: 40.13. No shuffle came near the observed 40.13: the question changed what sellers disclosed."
 null_dist |>
@@ -699,7 +699,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-1-test
+#| label: mathematical-model-for-test-of-independence-1-answer
 #| echo: true
 #| fig-alt: "Line plot of chi-squared density curves from 0 to 25, colored by degrees of freedom: 2, 4, and 9. The df = 2 curve starts highest at 0 and falls steadily, while the df = 4 and df = 9 curves peak further right and lower, and the larger the degrees of freedom, the longer the right tail extends."
 expand_grid(df = c(2, 4, 9), x = seq(0, 25, by = 0.1)) |>
@@ -733,7 +733,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-2-test
+#| label: mathematical-model-for-test-of-independence-2-answer
 #| echo: true
 ask |>
   summarize(rows = n_distinct(question_class),
@@ -764,7 +764,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-3-test
+#| label: mathematical-model-for-test-of-independence-3-answer
 #| echo: true
 ask |>
   count(question_class, response) |>
@@ -798,7 +798,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-4-test
+#| label: mathematical-model-for-test-of-independence-4-answer
 #| echo: true
 tibble(chi_squared = 40.13, df = 2) |>
   mutate(p_value = pchisq(chi_squared, df = df, lower.tail = FALSE))
@@ -829,7 +829,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-5-test
+#| label: mathematical-model-for-test-of-independence-5-answer
 #| echo: true
 ask |>
   chisq_test(response ~ question_class)
@@ -858,7 +858,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-6-test
+#| label: mathematical-model-for-test-of-independence-6-answer
 #| echo: true
 diabetes2
 ```
@@ -886,7 +886,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-7-test
+#| label: mathematical-model-for-test-of-independence-7-answer
 #| echo: true
 diabetes2 |>
   count(treatment, outcome) |>
@@ -918,7 +918,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-8-test
+#| label: mathematical-model-for-test-of-independence-8-answer
 #| echo: true
 diabetes2 |>
   count(treatment, outcome) |>
@@ -950,7 +950,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-9-test
+#| label: mathematical-model-for-test-of-independence-9-answer
 #| echo: true
 set.seed(4747)
 diabetes2 |>
@@ -984,7 +984,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-10-test
+#| label: mathematical-model-for-test-of-independence-10-answer
 #| echo: true
 diabetes2 |>
   chisq_test(outcome ~ treatment)
@@ -1015,7 +1015,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-11-test
+#| label: mathematical-model-for-test-of-independence-11-answer
 #| echo: true
 #| fig-alt: "Density histogram of 1,000 chi-squared statistics (stat) from shuffled diabetes outcomes, with a chi-squared curve with 2 degrees of freedom and a red vertical line at the observed 8.16. The curve follows the histogram closely, tallest at 0 with a long right tail, and very few shuffles fall beyond the red line."
 set.seed(4747)
@@ -1055,7 +1055,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-test-of-independence-12-test
+#| label: mathematical-model-for-test-of-independence-12-answer
 #| echo: true
 #| fig-alt: "Density histogram of chi-squared statistics from 1,000 shuffles of the outcomes for 699 patients, with a chi-squared curve with 2 degrees of freedom, a red dashed line at the observed statistic, and the thin sliver of bars beyond it in blue. Simulation (p = 0.015) and the chi-squared curve (p = 0.017) agree: the treatments differ."
 set.seed(4747)

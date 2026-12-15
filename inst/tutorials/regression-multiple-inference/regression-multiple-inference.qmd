@@ -221,7 +221,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-1-test
+#| label: regression-output-and-multicollinearity-1-answer
 #| echo: true
 loans_full_schema
 ```
@@ -249,7 +249,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-2-test
+#| label: regression-output-and-multicollinearity-2-answer
 #| echo: true
 loans_full_schema |>
   arrange(desc(debt_to_income)) |>
@@ -281,7 +281,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-3-test
+#| label: regression-output-and-multicollinearity-3-answer
 #| echo: true
 loans_full_schema |>
   summarize(n = n(),
@@ -313,7 +313,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-4-test
+#| label: regression-output-and-multicollinearity-4-answer
 #| echo: true
 loans <- loans_full_schema |>
   mutate(credit_util = total_credit_utilized / total_credit_limit,
@@ -349,7 +349,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-5-test
+#| label: regression-output-and-multicollinearity-5-answer
 #| echo: true
 lm(interest_rate ~ debt_to_income + term + credit_checks, data = loans) |>
   tidy()
@@ -378,7 +378,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-6-test
+#| label: regression-output-and-multicollinearity-6-answer
 #| echo: true
 lm(interest_rate ~ debt_to_income + term + credit_checks, data = loans) |>
   tidy() |>
@@ -408,7 +408,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-7-test
+#| label: regression-output-and-multicollinearity-7-answer
 #| echo: true
 lm(interest_rate ~ debt_to_income + term + credit_checks, data = loans) |>
   glance() |>
@@ -438,7 +438,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-8-test
+#| label: regression-output-and-multicollinearity-8-answer
 #| echo: true
 lm(interest_rate ~ debt_to_income + term + credit_checks, data = loans) |>
   tidy(conf.int = TRUE)
@@ -467,7 +467,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-9-test
+#| label: regression-output-and-multicollinearity-9-answer
 #| echo: true
 lm(interest_rate ~ debt_to_income, data = loans) |>
   tidy(conf.int = TRUE)
@@ -496,7 +496,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-10-test
+#| label: regression-output-and-multicollinearity-10-answer
 #| echo: true
 loans |>
   select(debt_to_income, term, credit_checks) |>
@@ -526,7 +526,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-11-test
+#| label: regression-output-and-multicollinearity-11-answer
 #| echo: true
 bind_rows(
   alone = map(c("debt_to_income", "term", "credit_checks"),
@@ -567,7 +567,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-12-test
+#| label: regression-output-and-multicollinearity-12-answer
 #| echo: true
 #| fig-alt: "Point-range plot of slope estimates with confidence intervals for the alone and together models, with one panel each for credit_checks, debt_to_income, and term. In every panel the two intervals overlap, and the together estimate sits a little left of the alone estimate."
 bind_rows(
@@ -611,7 +611,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: regression-output-and-multicollinearity-13-test
+#| label: regression-output-and-multicollinearity-13-answer
 #| echo: true
 #| fig-alt: "Point-range plot of the change in interest rate in percentage points, with 95% confidence intervals, for each predictor as the only predictor and with the other two, with one panel each for credit checks, debt-to-income ratio, and loan term. Nearly uncorrelated predictors, so each slope barely moves when the others join: credit checks about 0.28 alone and 0.25 together, debt-to-income about 0.047 and 0.041, and loan term about 0.163 and 0.158, with overlapping intervals."
 bind_rows(
@@ -698,7 +698,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-1-test
+#| label: cross-validation-for-prediction-error-1-answer
 #| echo: true
 penguins
 ```
@@ -726,7 +726,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-2-test
+#| label: cross-validation-for-prediction-error-2-answer
 #| echo: true
 penguins |>
   filter(if_any(everything(), is.na))
@@ -755,7 +755,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-3-test
+#| label: cross-validation-for-prediction-error-3-answer
 #| echo: true
 lm(body_mass_g ~ bill_length_mm, data = penguins) |>
   tidy()
@@ -784,7 +784,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-4-test
+#| label: cross-validation-for-prediction-error-4-answer
 #| echo: true
 lm(body_mass_g ~ bill_length_mm + bill_depth_mm + flipper_length_mm + sex + species,
    data = penguins) |>
@@ -814,7 +814,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-5-test
+#| label: cross-validation-for-prediction-error-5-answer
 #| echo: true
 penguins |>
   drop_na() |>
@@ -845,7 +845,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-6-test
+#| label: cross-validation-for-prediction-error-6-answer
 #| echo: true
 set.seed(47)
 penguins_cv <- penguins |>
@@ -910,7 +910,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-8-test
+#| label: cross-validation-for-prediction-error-8-answer
 #| echo: true
 lm(body_mass_g ~ bill_length_mm, data = filter(penguins_cv, fold != 1)) |>
   tidy()
@@ -939,7 +939,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-9-test
+#| label: cross-validation-for-prediction-error-9-answer
 #| echo: true
 lm(body_mass_g ~ bill_length_mm, data = filter(penguins_cv, fold != 1)) |>
   augment(newdata = filter(penguins_cv, fold == 1)) |>
@@ -971,7 +971,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-10-test
+#| label: cross-validation-for-prediction-error-10-answer
 #| echo: true
 map(1:4, \(k) {
   lm(body_mass_g ~ bill_length_mm, data = filter(penguins_cv, fold != k)) |>
@@ -1004,7 +1004,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-11-test
+#| label: cross-validation-for-prediction-error-11-answer
 #| echo: true
 map(1:4, \(k) {
   lm(body_mass_g ~ bill_length_mm, data = filter(penguins_cv, fold != k)) |>
@@ -1037,7 +1037,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-12-test
+#| label: cross-validation-for-prediction-error-12-answer
 #| echo: true
 cv_predictions <- function(formula) {
   map(1:4, \(k) {
@@ -1083,7 +1083,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-13-test
+#| label: cross-validation-for-prediction-error-13-answer
 #| echo: true
 #| fig-alt: "Scatterplot of cross-validated residuals against fitted body mass, with one panel for the larger model and one for the smaller model and a horizontal line at 0. The larger model's residuals stay within about 1,000 of 0 in four clusters, while the smaller model's residuals fan out past 1,000 and -1,000 at fitted values above 4,000."
 cv_predictions <- function(formula) {
@@ -1131,7 +1131,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-14-test
+#| label: cross-validation-for-prediction-error-14-answer
 #| echo: true
 #| fig-alt: "Scatterplot of cross-validated prediction errors in grams against predicted body mass, colored by species (Adelie, Chinstrap, Gentoo), with one panel for the smaller bill-length-only model and one for the larger model, and dashed lines at plus and minus 500 g. More predictors cut the CV SSE from 142 to 28 million: in the smaller model Gentoo errors run high and Chinstrap errors low, past 1,000 g, while in the larger model most errors of all three species stay within 500 g."
 cv_predictions <- function(formula) {

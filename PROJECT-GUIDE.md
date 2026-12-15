@@ -84,14 +84,8 @@ a reason here.
   three-exercise cache arc. Students learned caching before these tutorials, and the
   focus here is statistics, so no tutorial caches a chunk, adds `analysis_cache` to
   `.gitignore`, or has a clean-up exercise that exists only to prepare for caching.
-- **Answer chunks are labeled `-test`, not `-answer`.** The guide (§6, *Code chunk
-  conventions*) uses `section-name-N-answer`. The suffix is cosmetic, and only a
-  question's label keys a student's saved answer, so the existing tutorials keep
-  `-test` rather than churn.
-- **Student downloads come from `inst/extdata/`.** The guide (§6, *Data handling*)
-  points download URLs at `inst/tutorials/<name>/data/`. Here each file students
-  download lives in `inst/extdata/`, so renaming a tutorial never breaks a URL, with an
-  identical copy in the tutorial's `data/` for its answer chunks to read. The download
-  URL is
-  `https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/<file>`,
-  and `tests/testthat/test-downloads.R` checks each URL and that the two copies match.
+- **`inst/extdata/` is not yet deleted** (*not yet done*). Student downloads now come
+  from each tutorial's `data/`, as the guide (§6, *Data handling*) says. The old
+  copies in `inst/extdata/` stay only because the package installed in the student
+  image still downloads from them. Delete the directory once the image ships this
+  version.

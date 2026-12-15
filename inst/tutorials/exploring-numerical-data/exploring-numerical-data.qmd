@@ -210,7 +210,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-1-test
+#| label: center-spread-and-shape-1-answer
 #| echo: true
 #| fig-alt: "Scatterplot of loan_amount against total_income for 50 loans. Most borrowers have incomes below 1e+05 dollars, and a handful have incomes above 2.5e+05, with loan amounts ranging from under 10,000 to 40,000."
 loan50 |>
@@ -243,7 +243,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-2-test
+#| label: center-spread-and-shape-2-answer
 #| echo: true
 #| fig-alt: "Dot plot of interest_rate, one dot per loan, stacked where rates coincide. Most rates fall between about 5 and 13, with the tallest stack at 10 and a few rates above 20."
 loan50 |>
@@ -274,7 +274,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-3-test
+#| label: center-spread-and-shape-3-answer
 #| echo: true
 loan50 |>
   summarize(mean_rate = mean(interest_rate))
@@ -305,7 +305,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-4-test
+#| label: center-spread-and-shape-4-answer
 #| echo: true
 #| fig-alt: "Histogram of interest_rate in bins 2.5 points wide from 5 to 27.5, with count on the y-axis. The distribution is right skewed: the 7.5 to 10 bin is tallest at 15 loans, and each of the three bins above 20 holds a single loan."
 loan50 |>
@@ -338,7 +338,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-5-test
+#| label: center-spread-and-shape-5-answer
 #| echo: true
 #| fig-alt: "Density plot of interest_rate. The curve has one prominent peak near 10, a small bump near 17, and a long right tail out past 25."
 loan50 |>
@@ -371,7 +371,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-6-test
+#| label: center-spread-and-shape-6-answer
 #| echo: true
 loan50 |>
   summarize(variance = var(interest_rate),
@@ -401,7 +401,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-7-test
+#| label: center-spread-and-shape-7-answer
 #| echo: true
 loan50 |>
   mutate(distance = abs(interest_rate - mean(interest_rate)) / sd(interest_rate)) |>
@@ -436,7 +436,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-8-test
+#| label: center-spread-and-shape-8-answer
 #| echo: true
 #| fig-alt: "Horizontal box plot of interest_rate. The box runs from about 8 to about 14 with the median near 10, the whiskers reach from about 5 to about 21, and two outlying points sit near 25 and 26."
 loan50 |>
@@ -467,7 +467,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-9-test
+#| label: center-spread-and-shape-9-answer
 #| echo: true
 loan50 |>
   summarize(median = median(interest_rate),
@@ -499,7 +499,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-10-test
+#| label: center-spread-and-shape-10-answer
 #| echo: true
 loan50 |>
   mutate(interest_rate = if_else(interest_rate == 26.3, 35, interest_rate)) |>
@@ -534,7 +534,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-11-test
+#| label: center-spread-and-shape-11-answer
 #| echo: true
 #| fig-alt: "Histogram of interest_rate in bins 2.5 points wide, with a dashed vertical line at the median and a solid vertical line at the mean. The distribution is right skewed, and the mean line sits to the right of the median line, just below 10."
 loan50 |>
@@ -569,7 +569,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: center-spread-and-shape-12-test
+#| label: center-spread-and-shape-12-answer
 #| echo: true
 #| fig-alt: "Histogram of interest rates on 50 Lending Club loans, with the number of loans on the y-axis and labeled vertical lines at the median (dashed) and the mean (solid). A right-skewed distribution: the mean (11.6%) sits above the median (9.9%)."
 loan50 |>
@@ -648,7 +648,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-1-test
+#| label: transforming-and-mapping-data-1-answer
 #| echo: true
 #| fig-alt: "Histogram of pop2017 for US counties, with count on the y-axis. The distribution is extremely right skewed: nearly all counties fall in the left-most bin, and the x-axis stretches to 1.0e+07 for a single county."
 county |>
@@ -682,7 +682,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-2-test
+#| label: transforming-and-mapping-data-2-answer
 #| echo: true
 #| fig-alt: "Histogram of pop2017 for US counties, with the x-axis on a base-10 log scale from below 1e+03 to 1e+07. On the log scale the distribution is roughly symmetric and bell-shaped, peaking between 1e+04 and 1e+05."
 county |>
@@ -717,7 +717,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-3-test
+#| label: transforming-and-mapping-data-3-answer
 #| echo: true
 #| fig-alt: "Scatterplot of pop_change against pop2010 for US counties. Almost every county is squeezed against the left edge near 0 population, while a few large counties stretch the x-axis to 1.0e+07, so no pattern is visible."
 county |>
@@ -751,7 +751,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-4-test
+#| label: transforming-and-mapping-data-4-answer
 #| echo: true
 #| fig-alt: "Scatterplot of pop_change against pop2010 for US counties, with the x-axis on a base-10 log scale. The points spread out into a cloud, and population change tends to rise with county size."
 county |>
@@ -786,7 +786,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-5-test
+#| label: transforming-and-mapping-data-5-answer
 #| echo: true
 #| fig-alt: "Scatterplot of median_hh_income against poverty for US counties, with a smooth curve through the points. The relationship is nonlinear: income falls steeply as poverty rises from 0 to about 20, then flattens out at higher poverty rates."
 county |>
@@ -819,7 +819,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-6-test
+#| label: transforming-and-mapping-data-6-answer
 #| echo: true
 county_map <- map_data("county") |>
   as_tibble() |>
@@ -856,7 +856,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-7-test
+#| label: transforming-and-mapping-data-7-answer
 #| echo: true
 #| fig-alt: "Map of the lower 48 US states with counties filled by poverty rate, from dark blue for low rates to light blue for rates near 50, and a few unmatched counties in gray. The lighter, higher-poverty counties cluster in the Deep South, Kentucky, parts of South Dakota, and Arizona and New Mexico."
 county_map |>
@@ -890,7 +890,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-8-test
+#| label: transforming-and-mapping-data-8-answer
 #| echo: true
 #| fig-alt: "Map of the lower 48 US states with counties filled by poverty rate on a scale from dark purple near 10% to yellow above 50%, and a few unmatched counties in gray. Poverty is concentrated in the Deep South, the Mississippi Delta, Appalachia, and the Southwest, with a few bright counties in South Dakota."
 county_map |>

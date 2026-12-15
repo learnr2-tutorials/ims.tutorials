@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-1-test
+#| label: randomization-and-bootstrapping-1-answer
 #| echo: true
 cpr
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-2-test
+#| label: randomization-and-bootstrapping-2-answer
 #| echo: true
 cpr |>
   count(group, outcome)
@@ -234,7 +234,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-3-test
+#| label: randomization-and-bootstrapping-3-answer
 #| echo: true
 cpr |>
   summarize(prop_survived = mean(outcome == "survived"),
@@ -264,7 +264,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-4-test
+#| label: randomization-and-bootstrapping-4-answer
 #| echo: true
 cpr_obs <- cpr |>
   specify(outcome ~ group, success = "survived") |>
@@ -296,7 +296,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-5-test
+#| label: randomization-and-bootstrapping-5-answer
 #| echo: true
 set.seed(47)
 cpr_null <- cpr |>
@@ -333,7 +333,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-6-test
+#| label: randomization-and-bootstrapping-6-answer
 #| echo: true
 cpr_null |>
   get_p_value(obs_stat = cpr_obs, direction = "greater")
@@ -362,7 +362,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-7-test
+#| label: randomization-and-bootstrapping-7-answer
 #| echo: true
 set.seed(47)
 cpr |>
@@ -396,7 +396,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-8-test
+#| label: randomization-and-bootstrapping-8-answer
 #| echo: true
 set.seed(47)
 cpr_boot <- cpr |>
@@ -432,7 +432,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-9-test
+#| label: randomization-and-bootstrapping-9-answer
 #| echo: true
 cpr_boot |>
   get_confidence_interval(level = 0.90, type = "percentile")
@@ -461,7 +461,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-10-test
+#| label: randomization-and-bootstrapping-10-answer
 #| echo: true
 cpr_boot |>
   summarize(se = sd(stat)) |>
@@ -494,7 +494,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-11-test
+#| label: randomization-and-bootstrapping-11-answer
 #| echo: true
 #| fig-alt: "Histograms of the difference in survival proportions (stat), with count on the y-axis, one panel for bootstrapped and one for shuffled differences, and a vertical line at the observed difference near 0.13. The shuffled differences center on 0, while the bootstrapped ones center on the observed 0.13."
 bind_rows(Shuffled = cpr_null, Bootstrapped = cpr_boot, .id = "simulation") |>
@@ -531,7 +531,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-12-test
+#| label: randomization-and-bootstrapping-12-answer
 #| echo: true
 #| fig-alt: "Histograms of the difference in survival rates, treatment minus control, in percentage points, with one panel for 1,000 shuffles and one for 1,000 bootstrap resamples, a dotted line at 0 and a dashed line at the observed 13 points. Chance often gives a 13-point gap; the 90% interval, -3 to 28 points, includes 0."
 bind_rows(Shuffled = cpr_null, Bootstrapped = cpr_boot, .id = "simulation") |>
@@ -610,7 +610,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-1-test
+#| label: mathematical-model-1-answer
 #| echo: true
 cpr |>
   summarize(n = n(),
@@ -642,7 +642,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-2-test
+#| label: mathematical-model-2-answer
 #| echo: true
 cpr |>
   summarize(n = n(),
@@ -675,7 +675,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-3-test
+#| label: mathematical-model-3-answer
 #| echo: true
 cpr |>
   summarize(n = n(),
@@ -711,7 +711,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-4-test
+#| label: mathematical-model-4-answer
 #| echo: true
 fish_oil_18$myocardioal_infarction
 ```
@@ -739,7 +739,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-5-test
+#| label: mathematical-model-5-answer
 #| echo: true
 fish_oil_18$myocardioal_infarction |>
   as_tibble(rownames = "group") |>
@@ -770,7 +770,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-6-test
+#| label: mathematical-model-6-answer
 #| echo: true
 fish_oil_18$myocardioal_infarction |>
   as_tibble(rownames = "group") |>
@@ -805,7 +805,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-7-test
+#| label: mathematical-model-7-answer
 #| echo: true
 mammogram
 ```
@@ -833,7 +833,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-8-test
+#| label: mathematical-model-8-answer
 #| echo: true
 mammogram |>
   summarize(n = n(),
@@ -865,7 +865,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-9-test
+#| label: mathematical-model-9-answer
 #| echo: true
 mammogram |>
   summarize(n = n(),
@@ -900,7 +900,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-10-test
+#| label: mathematical-model-10-answer
 #| echo: true
 mammo_obs <- mammogram |>
   specify(breast_cancer_death ~ treatment, success = "yes") |>
@@ -940,7 +940,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-11-test
+#| label: mathematical-model-11-answer
 #| echo: true
 mammogram |>
   summarize(n = n(),
@@ -979,7 +979,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-12-test
+#| label: mathematical-model-12-answer
 #| echo: true
 #| fig-alt: "Density histogram of 1,000 shuffled differences in breast cancer death rates (stat), with a normal curve centered at 0 and a dashed vertical line at the observed difference. The normal curve traces the shuffled differences closely, and the observed difference sits almost exactly in the middle."
 mammo_null |>
@@ -1018,7 +1018,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-13-test
+#| label: mathematical-model-13-answer
 #| echo: true
 #| fig-alt: "Density histogram of 1,000 shuffled differences in breast cancer death rates, mammogram minus control, in percentage points, with a normal curve and a dashed line at the observed difference, and the shuffles at least as extreme as the observed gap in blue. Shuffles and the normal curve agree: the observed gap is ordinary (p near 0.87), so nearly every bar is blue except a thin gray band at 0."
 mammo_null |>

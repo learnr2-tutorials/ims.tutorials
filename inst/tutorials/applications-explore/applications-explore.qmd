@@ -126,7 +126,7 @@ The book types its small datasets in by hand, inside its own code. We saved the 
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/expenses.csv
+https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/expenses.csv
 ```
 
 into your `data` directory, keeping the name `expenses.csv`.
@@ -137,7 +137,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-4
 #| echo: false
 learnr2::question(
-  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/expenses.csv into your data directory, keeping the name expenses.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/expenses.csv into your data directory, keeping the name expenses.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -158,7 +158,7 @@ The file holds the costs of a manufacturing company, split into five categories.
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires.csv
+https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/duke_hires.csv
 ```
 
 into your `data` directory, keeping the name `duke_hires.csv`.
@@ -169,7 +169,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-5
 #| echo: false
 learnr2::question(
-  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires.csv into your data directory, keeping the name duke_hires.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/duke_hires.csv into your data directory, keeping the name duke_hires.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -190,7 +190,7 @@ The file holds the number of people Duke University hired in each month from 201
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/brexit.csv
+https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/brexit.csv
 ```
 
 into your `data` directory, keeping the name `brexit.csv`.
@@ -201,7 +201,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-6
 #| echo: false
 learnr2::question(
-  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/brexit.csv into your data directory, keeping the name brexit.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://github.com/learnr2-tutorials/ims.tutorials/raw/refs/heads/main/inst/tutorials/applications-explore/data/brexit.csv into your data directory, keeping the name brexit.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -269,7 +269,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-2-test
+#| label: simplicity-color-and-story-2-answer
 #| echo: true
 read_csv("data/expenses.csv", show_col_types = FALSE)
 ```
@@ -299,7 +299,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-3-test
+#| label: simplicity-color-and-story-3-answer
 #| echo: true
 #| fig-alt: "Pie chart of percent, with one slice for each category, each in its own color: Buildings and Administration, Cutting tools, Labor, Machinery, and Workplace materials. Labor is the largest slice and Cutting tools the smallest, while the middle slices are hard to compare by eye."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
@@ -333,7 +333,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-4-test
+#| label: simplicity-color-and-story-4-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of percent by category, sorted from Labor, the longest bar at about 31, through Machinery, Buildings and Administration, and Workplace materials, down to Cutting tools at about 3."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
@@ -366,7 +366,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-5-test
+#| label: simplicity-color-and-story-5-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of percent by category, sorted from Labor, the longest bar, down to Cutting tools, the shortest, with each bar filled a different color and a legend that repeats the category names."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
@@ -399,7 +399,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-6-test
+#| label: simplicity-color-and-story-6-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of percent by category, sorted from Labor, the longest bar, down to Cutting tools, the shortest, with the Buildings and Administration bar in red, the other four in gray, and no legend."
 read_csv("data/expenses.csv", show_col_types = FALSE) |>
@@ -468,7 +468,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-8-test
+#| label: simplicity-color-and-story-8-answer
 #| echo: true
 duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
   pivot_longer(cols = !month, names_to = "year", values_to = "hires")
@@ -501,7 +501,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-9-test
+#| label: simplicity-color-and-story-9-answer
 #| echo: true
 #| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and one line per year from 2010 to 2015, each in its own color, with a legend. The six lines nearly overlap: low, about 150 to 320, through month 5, a jump in month 6, a peak between about 760 and 800 in month 7, and a fall back to about 200 by month 12."
 duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
@@ -537,7 +537,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-10-test
+#| label: simplicity-color-and-story-10-answer
 #| echo: true
 #| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and six blue lines, one per year, that nearly overlap. Hires are low through month 5, jump in month 6, peak near 800 in month 7, and fall back to about 200 by month 12."
 duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
@@ -573,7 +573,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-11-test
+#| label: simplicity-color-and-story-11-answer
 #| echo: true
 #| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and six nearly overlapping blue lines, one per year, that peak near 800 in month 7. A dashed vertical line at month 7 carries the label: Hires always peak in July, which is the start of Duke's fiscal year."
 duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
@@ -612,7 +612,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simplicity-color-and-story-12-test
+#| label: simplicity-color-and-story-12-answer
 #| echo: true
 #| fig-alt: "Line plot of Duke hires by month from Jan to Dec, with the y-axis starting at zero and six nearly overlapping blue lines, one per year from 2010 to 2015. A dashed vertical line marks the July peak near 800, labeled as the start of Duke's fiscal year. July and August bring about a third of every year's hires."
 duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
@@ -724,7 +724,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-2-test
+#| label: order-labels-purpose-and-color-2-answer
 #| echo: true
 read_csv("data/brexit.csv", show_col_types = FALSE)
 ```
@@ -752,7 +752,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-3-test
+#| label: order-labels-purpose-and-color-3-answer
 #| echo: true
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
   summarize(n = sum(n), .by = opinion)
@@ -781,7 +781,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-4-test
+#| label: order-labels-purpose-and-color-4-answer
 #| echo: true
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
   summarize(n = sum(n))
@@ -812,7 +812,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-5-test
+#| label: order-labels-purpose-and-color-5-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of the number of respondents, n, giving each opinion, in alphabetical order from Very well at the top to Don't know at the bottom. Very badly is by far the longest bar, at about 800."
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
@@ -846,7 +846,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-6-test
+#| label: order-labels-purpose-and-color-6-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of the number of respondents, n, giving each opinion, sorted from Very badly, the longest bar at about 800, through Fairly badly, Fairly well, and Don't know, down to Very well, the shortest."
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
@@ -880,7 +880,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-7-test
+#| label: order-labels-purpose-and-color-7-answer
 #| echo: true
 #| fig-alt: "Horizontal bar chart of the number of respondents, n, giving each opinion, in the survey's order from Very well at the top to Don't know at the bottom. The bars grow from Very well to Very badly, the longest at about 800, then drop for Don't know."
 read_csv("data/brexit.csv", show_col_types = FALSE) |>
@@ -914,7 +914,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-8-test
+#| label: order-labels-purpose-and-color-8-answer
 #| echo: true
 brexit <- read_csv("data/brexit.csv", show_col_types = FALSE) |>
   mutate(opinion = fct_relevel(opinion, "Very well", "Fairly well",
@@ -948,7 +948,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-9-test
+#| label: order-labels-purpose-and-color-9-answer
 #| echo: true
 #| fig-alt: "Stacked bar chart of the number of respondents, n, in each region from London to Scotland, with each bar divided into segments filled by opinion, from Very well to Don't know. Bar heights mostly reflect how many people were polled, from about 550 in Rest of South to under 150 in Scotland, and Very badly is the biggest segment in every bar."
 brexit |>
@@ -981,7 +981,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-10-test
+#| label: order-labels-purpose-and-color-10-answer
 #| echo: true
 #| fig-alt: "Horizontal stacked bar chart of the number of respondents, n, in each region, with London at the bottom and Scotland at the top, and each bar divided into segments filled by opinion. Rest of South has the longest bar and Scotland the shortest, and Very badly is the biggest segment in every region."
 brexit |>
@@ -1014,7 +1014,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-11-test
+#| label: order-labels-purpose-and-color-11-answer
 #| echo: true
 #| fig-alt: "Horizontal stacked bar chart of the proportion of each region's respondents giving each opinion, with every bar running from 0 to 1, London at the bottom and Scotland at the top, and Very well at the right end of each bar. Very badly is the biggest segment everywhere and is longest in Scotland and London."
 brexit |>
@@ -1047,7 +1047,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-12-test
+#| label: order-labels-purpose-and-color-12-answer
 #| echo: true
 #| fig-alt: "Bar charts of the number of respondents, n, giving each opinion, one panel per region from London to Scotland, with the opinions on the y-axis in the survey's order from Very well at the top to Don't know at the bottom. In every region Very badly is the longest bar."
 brexit |>
@@ -1082,7 +1082,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-13-test
+#| label: order-labels-purpose-and-color-13-answer
 #| echo: true
 #| fig-alt: "Horizontal stacked bar chart of the proportion of each region's respondents giving each opinion, with London at the bottom and Scotland at the top, and segments colored on the cividis scale from dark blue for Very well to yellow for Don't know. Very badly, in olive, is the biggest segment in every region."
 brexit |>
@@ -1116,7 +1116,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: order-labels-purpose-and-color-14-test
+#| label: order-labels-purpose-and-color-14-answer
 #| echo: true
 #| fig-alt: "Horizontal stacked bar chart of the percent of respondents in each region, from London at the bottom to Scotland at the top, giving each answer to how well the government is handling Britain's exit from the European Union, colored from dark blue for Very well at the left to yellow for Don't know at the right. Very badly was the top answer in every region, from 43% in Midlands / Wales to 63% in Scotland."
 brexit |>

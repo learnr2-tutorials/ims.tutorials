@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-1-test
+#| label: randomization-and-bootstrap-for-paired-differences-1-answer
 #| echo: true
 ucla_textbooks_f18
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-2-test
+#| label: randomization-and-bootstrap-for-paired-differences-2-answer
 #| echo: true
 ucla_textbooks_f18 |>
   select(subject, course_num, textbook_isbn, bookstore_new, amazon_new)
@@ -234,7 +234,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-3-test
+#| label: randomization-and-bootstrap-for-paired-differences-3-answer
 #| echo: true
 ucla_textbooks_f18 |>
   summarize(across(c(textbook_isbn, bookstore_new, amazon_new),
@@ -264,7 +264,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-4-test
+#| label: randomization-and-bootstrap-for-paired-differences-4-answer
 #| echo: true
 ucla_textbooks_f18 |>
   count(bookstore_missing = is.na(bookstore_new),
@@ -294,7 +294,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-5-test
+#| label: randomization-and-bootstrap-for-paired-differences-5-answer
 #| echo: true
 ucla_textbooks_f18 |>
   filter(!is.na(bookstore_new), is.na(amazon_new)) |>
@@ -324,7 +324,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-6-test
+#| label: randomization-and-bootstrap-for-paired-differences-6-answer
 #| echo: true
 textbooks <- ucla_textbooks_f18 |>
   select(subject, course_num, textbook_isbn, bookstore_new, amazon_new) |>
@@ -357,7 +357,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-7-test
+#| label: randomization-and-bootstrap-for-paired-differences-7-answer
 #| echo: true
 textbooks |>
   pivot_longer(c(bookstore_new, amazon_new, price_diff)) |>
@@ -389,7 +389,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-8-test
+#| label: randomization-and-bootstrap-for-paired-differences-8-answer
 #| echo: true
 #| fig-alt: "Scatterplot of amazon_new against bookstore_new, one point per textbook, with the line where the two prices are equal. Prices run from under 10 to about 230, and nearly every point sits close to the line, with a few books well below it, priced higher at the bookstore."
 textbooks |>
@@ -421,7 +421,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-9-test
+#| label: randomization-and-bootstrap-for-paired-differences-9-answer
 #| echo: true
 textbooks |>
   specify(response = price_diff) |>
@@ -451,7 +451,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-10-test
+#| label: randomization-and-bootstrap-for-paired-differences-10-answer
 #| echo: true
 set.seed(21)
 textbooks |>
@@ -485,7 +485,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-11-test
+#| label: randomization-and-bootstrap-for-paired-differences-11-answer
 #| echo: true
 set.seed(21)
 null_dist <- textbooks |>
@@ -522,7 +522,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-12-test
+#| label: randomization-and-bootstrap-for-paired-differences-12-answer
 #| echo: true
 set.seed(21)
 null_dist <- textbooks |>
@@ -558,7 +558,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-13-test
+#| label: randomization-and-bootstrap-for-paired-differences-13-answer
 #| echo: true
 set.seed(21)
 null_dist <- textbooks |>
@@ -599,7 +599,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-14-test
+#| label: randomization-and-bootstrap-for-paired-differences-14-answer
 #| echo: true
 set.seed(21)
 null_dist <- textbooks |>
@@ -643,7 +643,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-15-test
+#| label: randomization-and-bootstrap-for-paired-differences-15-answer
 #| echo: true
 #| fig-alt: "Histogram of mean price differences (stat) from shuffling prices within each textbook, with count on the y-axis and vertical lines at about -3.6 and 3.6. The histogram is bell-shaped and centered on 0, and only thin tails reach past the two lines."
 null_dist |>
@@ -677,7 +677,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrap-for-paired-differences-16-test
+#| label: randomization-and-bootstrap-for-paired-differences-16-answer
 #| echo: true
 #| fig-alt: "Histogram of 10,000 shuffled mean price differences, UCLA Bookstore minus Amazon, with red vertical lines at the observed difference and its negative. The shuffles center on $0, and only 2% of shuffles give a mean difference as far from $0 as the observed $3.58."
 null_dist |>
@@ -752,7 +752,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-1-test
+#| label: mathematical-model-for-the-mean-paired-difference-1-answer
 #| echo: true
 textbooks |>
   summarize(n = n(),
@@ -784,7 +784,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-2-test
+#| label: mathematical-model-for-the-mean-paired-difference-2-answer
 #| echo: true
 textbooks |>
   summarize(n = n(),
@@ -817,7 +817,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-3-test
+#| label: mathematical-model-for-the-mean-paired-difference-3-answer
 #| echo: true
 textbooks |>
   filter(n() > 1, .by = textbook_isbn) |>
@@ -849,7 +849,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-4-test
+#| label: mathematical-model-for-the-mean-paired-difference-4-answer
 #| echo: true
 #| fig-alt: "Histogram of price_diff for 68 textbooks in bins 10 wide, with count on the y-axis. The distribution is strongly right skewed: 50 books fall in the bin around 0, and a long right tail reaches past 75."
 textbooks |>
@@ -880,7 +880,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-5-test
+#| label: mathematical-model-for-the-mean-paired-difference-5-answer
 #| echo: true
 textbooks |>
   summarize(mean = mean(price_diff),
@@ -911,7 +911,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-6-test
+#| label: mathematical-model-for-the-mean-paired-difference-6-answer
 #| echo: true
 textbooks |>
   summarize(mean = mean(price_diff),
@@ -943,7 +943,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-7-test
+#| label: mathematical-model-for-the-mean-paired-difference-7-answer
 #| echo: true
 textbooks |>
   t_test(response = price_diff, mu = 0)
@@ -972,7 +972,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-8-test
+#| label: mathematical-model-for-the-mean-paired-difference-8-answer
 #| echo: true
 textbooks |>
   pivot_longer(c(bookstore_new, amazon_new),
@@ -1003,7 +1003,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-9-test
+#| label: mathematical-model-for-the-mean-paired-difference-9-answer
 #| echo: true
 tibble(level = c(0.95, 0.99)) |>
   mutate(t_star = qt(1 - (1 - level) / 2, df = 67))
@@ -1032,7 +1032,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-10-test
+#| label: mathematical-model-for-the-mean-paired-difference-10-answer
 #| echo: true
 tibble(level = c(0.95, 0.99)) |>
   mutate(t_star = qt(1 - (1 - level) / 2, df = 67),
@@ -1065,7 +1065,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-11-test
+#| label: mathematical-model-for-the-mean-paired-difference-11-answer
 #| echo: true
 #| fig-alt: "Density histogram of bootstrap mean differences (stat), with a t curve centered at 3.58 laid over it and dashed vertical lines at 0.33 and 6.83. The t curve follows the histogram closely, though the histogram leans a little to the right, and 0 sits just outside the left dashed line."
 boot_dist |>
@@ -1100,7 +1100,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-12-test
+#| label: mathematical-model-for-the-mean-paired-difference-12-answer
 #| echo: true
 #| fig-alt: "Density histogram of 10,000 bootstrap mean price differences, UCLA Bookstore minus Amazon, with a blue t curve laid over it, dashed lines at the interval ends, and a solid line at $0. Bootstrap and t-model agree: the bookstore charged $0.33 to $6.83 more on average, and $0 sits just outside the interval."
 boot_dist |>

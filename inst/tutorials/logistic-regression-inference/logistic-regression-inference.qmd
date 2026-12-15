@@ -184,7 +184,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-1-test
+#| label: model-output-and-diagnostics-1-answer
 #| echo: true
 email
 ```
@@ -212,7 +212,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-2-test
+#| label: model-output-and-diagnostics-2-answer
 #| echo: true
 email |>
   count(spam)
@@ -241,7 +241,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-3-test
+#| label: model-output-and-diagnostics-3-answer
 #| echo: true
 email |>
   summarize(first = min(time), last = max(time), n = n())
@@ -270,7 +270,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-4-test
+#| label: model-output-and-diagnostics-4-answer
 #| echo: true
 glm(spam ~ to_multiple + cc + dollar + urgent_subj,
     data = email, family = binomial) |>
@@ -301,7 +301,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-5-test
+#| label: model-output-and-diagnostics-5-answer
 #| echo: true
 glm(spam ~ to_multiple + cc + dollar + urgent_subj,
     data = email, family = binomial) |>
@@ -331,7 +331,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-6-test
+#| label: model-output-and-diagnostics-6-answer
 #| echo: true
 glm(spam ~ to_multiple + cc + dollar + urgent_subj,
     data = email, family = binomial) |>
@@ -362,7 +362,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-7-test
+#| label: model-output-and-diagnostics-7-answer
 #| echo: true
 glm(spam ~ to_multiple + cc + dollar + urgent_subj,
     data = email, family = binomial) |>
@@ -394,7 +394,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-8-test
+#| label: model-output-and-diagnostics-8-answer
 #| echo: true
 email |>
   count(urgent_subj, spam)
@@ -423,7 +423,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-9-test
+#| label: model-output-and-diagnostics-9-answer
 #| echo: true
 spam_fit <- glm(spam ~ to_multiple + cc + dollar + urgent_subj,
                 data = email, family = binomial)
@@ -456,7 +456,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-10-test
+#| label: model-output-and-diagnostics-10-answer
 #| echo: true
 spam_fit <- glm(spam ~ to_multiple + cc + dollar + urgent_subj,
                 data = email, family = binomial)
@@ -491,7 +491,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-11-test
+#| label: model-output-and-diagnostics-11-answer
 #| echo: true
 #| fig-alt: "Jittered scatterplot of whether each email was spam, 0 or 1, against its predicted probability, .fitted, from 0 to about 0.65. Most emails of both kinds sit below 0.15, in dense columns near 0.02 and 0.11, with the spam row thinner at 0.02, and only a handful of points lie above 0.5."
 spam_fit |>
@@ -523,7 +523,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-12-test
+#| label: model-output-and-diagnostics-12-answer
 #| echo: true
 spam_fit |>
   augment(type.predict = "response") |>
@@ -558,7 +558,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-13-test
+#| label: model-output-and-diagnostics-13-answer
 #| echo: true
 spam_fit |>
   augment(type.predict = "response") |>
@@ -598,7 +598,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-14-test
+#| label: model-output-and-diagnostics-14-answer
 #| echo: true
 #| fig-alt: "Scatterplot of the observed proportion of spam against the average predicted probability for six buckets of emails, with vertical error bars for the confidence intervals and a dashed line where observed equals predicted. The points hug the line, though two dip below it, at predictions near 0.03 and 0.07, and the highest bucket, near 0.16, has the widest interval."
 spam_fit |>
@@ -642,7 +642,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: model-output-and-diagnostics-15-test
+#| label: model-output-and-diagnostics-15-answer
 #| echo: true
 #| fig-alt: "Scatterplot of the observed proportion of spam against the average predicted probability for six buckets of emails, both as percentages over the same range, with point size showing the number of emails, vertical bars for 95% confidence intervals, and a dashed line where observed equals predicted. Observed spam rates track the predictions, except between 2% and 8%."
 spam_fit |>
@@ -729,7 +729,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-1-test
+#| label: cross-validation-for-prediction-error-1-answer
 #| echo: true
 glm(spam ~ to_multiple, data = email, family = binomial) |>
   tidy()
@@ -758,7 +758,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-2-test
+#| label: cross-validation-for-prediction-error-2-answer
 #| echo: true
 set.seed(470)
 email_folds <- email |>
@@ -819,7 +819,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-4-test
+#| label: cross-validation-for-prediction-error-4-answer
 #| echo: true
 glm(spam ~ to_multiple,
     data = filter(email_folds, fold != 1), family = binomial) |>
@@ -850,7 +850,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-5-test
+#| label: cross-validation-for-prediction-error-5-answer
 #| echo: true
 glm(spam ~ to_multiple,
     data = filter(email_folds, fold != 1), family = binomial) |>
@@ -882,7 +882,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-6-test
+#| label: cross-validation-for-prediction-error-6-answer
 #| echo: true
 glm(spam ~ to_multiple,
     data = filter(email_folds, fold != 1), family = binomial) |>
@@ -917,7 +917,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-7-test
+#| label: cross-validation-for-prediction-error-7-answer
 #| echo: true
 map(1:4, \(k)
   glm(spam ~ to_multiple,
@@ -951,7 +951,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-8-test
+#| label: cross-validation-for-prediction-error-8-answer
 #| echo: true
 map(1:4, \(k)
   glm(spam ~ to_multiple,
@@ -990,7 +990,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-9-test
+#| label: cross-validation-for-prediction-error-9-answer
 #| echo: true
 email_folds |>
   summarize(accuracy = mean(spam == "0"))
@@ -1019,7 +1019,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-10-test
+#| label: cross-validation-for-prediction-error-10-answer
 #| echo: true
 glm(spam ~ to_multiple + attach + winner + format + re_subj +
       exclaim_mess + number,
@@ -1050,7 +1050,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-11-test
+#| label: cross-validation-for-prediction-error-11-answer
 #| echo: true
 map(1:4, \(k)
   glm(spam ~ to_multiple + attach + winner + format + re_subj +
@@ -1092,7 +1092,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-12-test
+#| label: cross-validation-for-prediction-error-12-answer
 #| echo: true
 cv_predict <- function(formula) {
   map(1:4, \(k)
@@ -1139,7 +1139,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-13-test
+#| label: cross-validation-for-prediction-error-13-answer
 #| echo: true
 #| fig-alt: "Dot plot of rate for each of four folds by model, larger or smaller, colored by measure, notspamTP or spamTP. The smaller model sits near 1 on spamTP and below 0.2 on notspamTP, while the larger model brings the two measures together between about 0.6 and 0.85."
 cv_predict <- function(formula) {
@@ -1188,7 +1188,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: cross-validation-for-prediction-error-14-test
+#| label: cross-validation-for-prediction-error-14-answer
 #| echo: true
 #| fig-alt: "Dot plot of the proportion predicted correctly in each of four folds for the smaller model with 1 predictor and the larger model with 7, colored by measure, spam caught or real email let through, with faint lines joining each fold across the two models. The larger model catches less spam (69% vs. 97%) but lets through far more real email (79% vs. 17%)."
 cv_predict <- function(formula) {

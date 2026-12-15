@@ -217,7 +217,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-1-test
+#| label: randomization-and-bootstrapping-for-the-slope-1-answer
 #| echo: true
 births14
 ```
@@ -245,7 +245,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-2-test
+#| label: randomization-and-bootstrapping-for-the-slope-2-answer
 #| echo: true
 births14 |>
   summarize(across(everything(), \(x) sum(is.na(x))))
@@ -274,7 +274,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-3-test
+#| label: randomization-and-bootstrapping-for-the-slope-3-answer
 #| echo: true
 births14 |>
   drop_na() |>
@@ -304,7 +304,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-4-test
+#| label: randomization-and-bootstrapping-for-the-slope-4-answer
 #| echo: true
 set.seed(47)
 births14_100 <- births14 |>
@@ -341,7 +341,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-5-test
+#| label: randomization-and-bootstrapping-for-the-slope-5-answer
 #| echo: true
 #| fig-alt: "Scatterplot of baby weight in pounds against weeks of gestation for 100 births, with a least squares line. Most births cluster between 36 and 42 weeks, a few very early births sit alone at the lower left, including a 2-pound baby at 25 weeks, and the line rises with weeks."
 births14_100 |>
@@ -373,7 +373,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-6-test
+#| label: randomization-and-bootstrapping-for-the-slope-6-answer
 #| echo: true
 lm(weight ~ weeks, data = births14_100) |>
   tidy() |>
@@ -403,7 +403,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-7-test
+#| label: randomization-and-bootstrapping-for-the-slope-7-answer
 #| echo: true
 set.seed(24)
 births14_100 |>
@@ -436,7 +436,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-8-test
+#| label: randomization-and-bootstrapping-for-the-slope-8-answer
 #| echo: true
 set.seed(24)
 weeks_null <- births14_100 |>
@@ -472,7 +472,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-9-test
+#| label: randomization-and-bootstrapping-for-the-slope-9-answer
 #| echo: true
 set.seed(24)
 weeks_null <- births14_100 |>
@@ -509,7 +509,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-10-test
+#| label: randomization-and-bootstrapping-for-the-slope-10-answer
 #| echo: true
 lm(weight ~ mage, data = births14_100) |>
   tidy() |>
@@ -539,7 +539,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-11-test
+#| label: randomization-and-bootstrapping-for-the-slope-11-answer
 #| echo: true
 set.seed(24)
 mage_boot <- births14_100 |>
@@ -573,7 +573,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-12-test
+#| label: randomization-and-bootstrapping-for-the-slope-12-answer
 #| echo: true
 set.seed(24)
 mage_boot <- births14_100 |>
@@ -610,7 +610,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-13-test
+#| label: randomization-and-bootstrapping-for-the-slope-13-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 bootstrapped slopes for baby weight on mother's age, with dashed vertical lines at the ends of the 95% percentile interval. The slopes form a hill centered near 0.04, and the left dashed line sits just below zero."
 set.seed(24)
@@ -654,7 +654,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: randomization-and-bootstrapping-for-the-slope-14-test
+#| label: randomization-and-bootstrapping-for-the-slope-14-answer
 #| echo: true
 #| fig-alt: "Histogram of 1,000 bootstrapped slopes, in pounds of birth weight per year of mother's age, from 100 births, with dashed lines at the ends of the 95% interval and a red line at zero. The 95% interval, -0.004 to 0.073 pounds per year, includes zero: the slope might be null."
 set.seed(24)
@@ -738,7 +738,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-1-test
+#| label: the-mathematical-model-and-its-conditions-1-answer
 #| echo: true
 midterms_house
 ```
@@ -766,7 +766,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-2-test
+#| label: the-mathematical-model-and-its-conditions-2-answer
 #| echo: true
 midterms_house |>
   filter(unemp > 15)
@@ -795,7 +795,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-3-test
+#| label: the-mathematical-model-and-its-conditions-3-answer
 #| echo: true
 lm(house_change ~ unemp,
    data = filter(midterms_house, !year %in% c(1935, 1939))) |>
@@ -825,7 +825,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-4-test
+#| label: the-mathematical-model-and-its-conditions-4-answer
 #| echo: true
 lm(house_change ~ unemp,
    data = filter(midterms_house, !year %in% c(1935, 1939))) |>
@@ -857,7 +857,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-5-test
+#| label: the-mathematical-model-and-its-conditions-5-answer
 #| echo: true
 lm(house_change ~ unemp,
    data = filter(midterms_house, !year %in% c(1935, 1939))) |>
@@ -890,7 +890,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-6-test
+#| label: the-mathematical-model-and-its-conditions-6-answer
 #| echo: true
 set.seed(24)
 midterms_house |>
@@ -927,7 +927,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-7-test
+#| label: the-mathematical-model-and-its-conditions-7-answer
 #| echo: true
 #| fig-alt: "Line chart with points of residuals from regressing House seat change on unemployment, plotted against election year from about 1900 to 2018, with a dashed line at zero. The residuals swing above and below zero every election or few, with no steady drift over time."
 midterms_house |>
@@ -962,7 +962,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-8-test
+#| label: the-mathematical-model-and-its-conditions-8-answer
 #| echo: true
 lm(gift_aid ~ family_income, data = elmhurst) |>
   tidy()
@@ -991,7 +991,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-9-test
+#| label: the-mathematical-model-and-its-conditions-9-answer
 #| echo: true
 lm(gift_aid ~ family_income, data = elmhurst) |>
   tidy() |>
@@ -1024,7 +1024,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-10-test
+#| label: the-mathematical-model-and-its-conditions-10-answer
 #| echo: true
 set.seed(24)
 elmhurst |>
@@ -1059,7 +1059,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-11-test
+#| label: the-mathematical-model-and-its-conditions-11-answer
 #| echo: true
 #| fig-alt: "Histogram of residuals from predicting gift aid by family income. The residuals run from about -10 to 12, centered near zero and roughly symmetric, though lumpy."
 lm(gift_aid ~ family_income, data = elmhurst) |>
@@ -1093,7 +1093,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-12-test
+#| label: the-mathematical-model-and-its-conditions-12-answer
 #| echo: true
 #| fig-alt: "Residual plot of residuals from predicting gift aid against family income, with a dashed line at zero. The points scatter evenly above and below zero across all incomes, with no curve and no obvious outliers."
 lm(gift_aid ~ family_income, data = elmhurst) |>
@@ -1130,7 +1130,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: the-mathematical-model-and-its-conditions-13-test
+#| label: the-mathematical-model-and-its-conditions-13-answer
 #| echo: true
 #| fig-alt: "Residual plot of residual gift aid in thousands of dollars against family income in thousands of dollars for 50 Elmhurst College students, with a dashed line at zero. No curve, no outliers, and an even spread: the conditions for the t-test look reasonable."
 lm(gift_aid ~ family_income, data = elmhurst) |>

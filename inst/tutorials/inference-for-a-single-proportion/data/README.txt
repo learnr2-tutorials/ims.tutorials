@@ -24,6 +24,3 @@ payday_credit_check.csv
   borrower (1-826), support (yes/no). The chapter does not say whether these
   are the same 826 borrowers as payday_regulation.csv, so the two files are
   kept separate and not linked by borrower.
-
-Identical copies live in inst/extdata/, the stable URLs students download from:
-https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/<file>

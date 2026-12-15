@@ -177,7 +177,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-1-test
+#| label: variability-within-data-1-answer
 #| echo: true
 malaria
 ```
@@ -205,7 +205,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-2-test
+#| label: variability-within-data-2-answer
 #| echo: true
 malaria |>
   count(treatment)
@@ -236,7 +236,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-3-test
+#| label: variability-within-data-3-answer
 #| echo: true
 malaria |>
   count(treatment, outcome)
@@ -265,7 +265,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-4-test
+#| label: variability-within-data-4-answer
 #| echo: true
 malaria |>
   count(treatment, outcome, .drop = FALSE)
@@ -294,7 +294,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-5-test
+#| label: variability-within-data-5-answer
 #| echo: true
 malaria |>
   count(treatment, outcome, .drop = FALSE) |>
@@ -324,7 +324,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-6-test
+#| label: variability-within-data-6-answer
 #| echo: true
 malaria |>
   summarize(n = n(),
@@ -355,7 +355,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-7-test
+#| label: variability-within-data-7-answer
 #| echo: true
 malaria |>
   specify(response = outcome, explanatory = treatment, success = "infection") |>
@@ -387,7 +387,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-8-test
+#| label: variability-within-data-8-answer
 #| echo: true
 #| fig-alt: "Stacked bar chart of the proportion of volunteers with each outcome, infection or no infection, for the placebo and vaccine treatment groups, with both bars the same height. The placebo bar is all infection, while about two thirds of the vaccine bar is no infection."
 malaria |>
@@ -420,7 +420,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: variability-within-data-9-test
+#| label: variability-within-data-9-answer
 #| echo: true
 #| fig-alt: "Stacked bar chart of the percent of volunteers with each outcome, infection or no infection, in the placebo and vaccine groups of the PfSPZ malaria vaccine trial. 36% of vaccinated volunteers showed signs of infection, against all six given the placebo."
 malaria |>
@@ -495,7 +495,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-1-test
+#| label: simulating-the-study-1-answer
 #| echo: true
 set.seed(15)
 malaria |>
@@ -528,7 +528,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-2-test
+#| label: simulating-the-study-2-answer
 #| echo: true
 set.seed(15)
 malaria |>
@@ -561,7 +561,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-3-test
+#| label: simulating-the-study-3-answer
 #| echo: true
 set.seed(19)
 malaria |>
@@ -595,7 +595,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-4-test
+#| label: simulating-the-study-4-answer
 #| echo: true
 set.seed(19)
 malaria |>
@@ -629,7 +629,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-5-test
+#| label: simulating-the-study-5-answer
 #| echo: true
 set.seed(15)
 null_dist <- malaria |>
@@ -664,7 +664,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-6-test
+#| label: simulating-the-study-6-answer
 #| echo: true
 null_dist |>
   summarize(mean_diff = mean(stat))
@@ -693,7 +693,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-7-test
+#| label: simulating-the-study-7-answer
 #| echo: true
 obs_diff <- malaria |>
   specify(response = outcome, explanatory = treatment, success = "infection") |>
@@ -726,7 +726,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-8-test
+#| label: simulating-the-study-8-answer
 #| echo: true
 tibble(all_assignments = choose(20, 6),
        all_placebo_infected = choose(11, 6),
@@ -756,7 +756,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-9-test
+#| label: simulating-the-study-9-answer
 #| echo: true
 set.seed(15)
 malaria |>
@@ -791,7 +791,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-10-test
+#| label: simulating-the-study-10-answer
 #| echo: true
 #| fig-alt: "Bar chart of the count of shuffles at each value of stat, the difference in infection rates, with six bars from about -0.55 to about 0.64, filled by whether stat is at least 0.64. The counts peak just below 0, and only the short bar at the far right is in the TRUE color."
 null_dist |>
@@ -824,7 +824,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: simulating-the-study-11-test
+#| label: simulating-the-study-11-answer
 #| echo: true
 #| fig-alt: "Bar chart of the number of shuffles at each difference in infection rates, placebo minus vaccine, when the vaccine does nothing, with the ordinary bars in gray and the short bar at the far right in red. Only 12 of 1,000 shuffles matched the observed difference of 64.3 percentage points."
 null_dist |>
