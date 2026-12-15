@@ -34,7 +34,7 @@ This tutorial covers [Chapter 21: Inference for comparing paired means](https://
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-comparing-paired-means`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `comparing-paired-means`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Comparing Paired Means"` and your name as the author. In a bash Terminal, render it:
 
@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named comparing-paired-means. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Comparing Paired Means\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ One of the important conditions in doing a two-sample analysis is that the two g
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ To analyze paired data, it is often useful to look at the difference in outcomes
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ Two sets of observations are *paired* if each observation in one set has a speci
 
 Add a chunk that prints `ucla_textbooks_f18`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints ucla_textbooks_f18. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 201 rows is one UCLA course from Fall 2018, sampled by the authors, 
 
 Replace the code in that chunk so that it shows only five columns: `subject`, `course_num`, `textbook_isbn`, `bookstore_new`, and `amazon_new`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows only five columns: subject, course_num, textbook_isbn, bookstore_new, and amazon_new. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -183,10 +219,16 @@ ucla_textbooks_f18 |>
 
 Replace the code in that chunk so that it counts the missing values in `textbook_isbn`, `bookstore_new`, and `amazon_new`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the missing values in textbook_isbn, bookstore_new, and amazon_new. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -207,10 +249,16 @@ ucla_textbooks_f18 |>
 
 Replace the code in that chunk so that it counts the courses by whether `bookstore_new` is missing and whether `amazon_new` is missing. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the courses by whether bookstore_new is missing and whether amazon_new is missing. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -231,10 +279,16 @@ ucla_textbooks_f18 |>
 
 Replace the code in that chunk so that it shows the `notes` for the 21 courses that have a bookstore price but no Amazon price. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the notes for the 21 courses that have a bookstore price but no Amazon price. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -255,10 +309,16 @@ Most of the notes say that Amazon did not sell a new copy, often because the cou
 
 Replace the code in that chunk so that it creates `textbooks`: the five columns from before, only the courses with both a bookstore price and an Amazon price, and a new column, `price_diff`, equal to the bookstore price minus the Amazon price. Print `textbooks`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates textbooks: the five columns from before, only the courses with both a bookstore price and an Amazon price, and a new column, price_diff, equal to the bookstore price minus the Amazon price. Print textbooks. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -282,10 +342,16 @@ Always subtract using a consistent order: here Amazon prices are always subtract
 
 Delete the line that prints `textbooks`. Start a new chunk that calculates the mean and the standard deviation of `bookstore_new`, of `amazon_new`, and of `price_diff`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Delete the line that prints textbooks. Start a new chunk that calculates the mean and the standard deviation of bookstore_new, of amazon_new, and of price_diff. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -306,10 +372,16 @@ Prices vary from book to book with a standard deviation of about \$55, but the d
 
 Replace the code in that chunk with a scatterplot of the Amazon price against the bookstore price, one point per book, with a line where the two prices are equal. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a scatterplot of the Amazon price against the bookstore price, one point per book, with a line where the two prices are equal. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -331,10 +403,16 @@ The books run from about \$7 to \$229, yet nearly every point sits close to the 
 
 Replace the code in that chunk so that it calculates the observed statistic, the mean of `price_diff`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the observed statistic, the mean of price_diff. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -355,10 +433,16 @@ On average, the UCLA Bookstore charged \$3.58 more than Amazon for the same new 
 
 Under the null hypothesis, it does not matter which store a price came from. Replace the code in that chunk so that it sets a random seed and then makes one shuffle of the data under that null hypothesis, randomly swapping, or not, the two prices within each book. Print the shuffled differences. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Under the null hypothesis, it does not matter which store a price came from. Replace the code in that chunk so that it sets a random seed and then makes one shuffle of the data under that null hypothesis, randomly swapping, or not, the two prices within each book. Print the shuffled differences. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -383,10 +467,16 @@ Swapping a book's two prices flips the sign of its difference, so the first book
 
 Replace the code in that chunk so that it sets a random seed, then creates `null_dist`: the means of 10,000 such shuffles, each swapping the two prices within each book at random. Print `null_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it sets a random seed, then creates null_dist: the means of 10,000 such shuffles, each swapping the two prices within each book at random. Print null_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -414,10 +504,16 @@ If the null hypothesis is true, it will not matter which brand is put on which t
 
 Replace the line that prints `null_dist` with code that calculates the p-value: the proportion of the shuffled means at least as far from zero, in either direction, as the observed mean difference. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints null_dist with code that calculates the p-value: the proportion of the shuffled means at least as far from zero, in either direction, as the observed mean difference. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -444,10 +540,16 @@ Our p-value is 0.021, and yours will differ slightly with a different seed. The 
 
 Replace the p-value code with code that creates `boot_dist`: the means of 10,000 bootstrap resamples of the 68 price differences. Then calculate a 99% bootstrap percentile confidence interval from `boot_dist`. Keep the seed and `null_dist` above it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the p-value code with code that creates boot_dist: the means of 10,000 bootstrap resamples of the 68 price differences. Then calculate a 99% bootstrap percentile confidence interval from boot_dist. Keep the seed and null_dist above it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -479,10 +581,16 @@ Our interval runs from \$0.05 to \$8.28, and the chapter's, from 1,000 resamples
 
 Replace the percentile interval with a 99% bootstrap SE interval: the observed mean difference plus and minus 2.58 standard errors, where the standard error is the standard deviation of `boot_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the percentile interval with a 99% bootstrap SE interval: the observed mean difference plus and minus 2.58 standard errors, where the standard error is the standard deviation of boot_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -515,10 +623,16 @@ Our SE interval runs from -\$0.62 to \$7.78, close to the chapter's (-\$0.65, \$
 
 Start a new chunk with a histogram of the 10,000 shuffled means in `null_dist`, with bars 0.25 wide. Add vertical lines at the observed mean difference and at its negative. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a histogram of the 10,000 shuffled means in null_dist, with bars 0.25 wide. Add vertical lines at the observed mean difference and at its negative. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -538,12 +652,18 @@ As expected (because the differences were generated under the null hypothesis), 
 
 ### Exercise 16
 
-Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-16
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -557,6 +677,7 @@ null_dist |>
   geom_vline(xintercept = c(-1, 1) * mean(textbooks$price_diff),
              color = "firebrick", linewidth = 1) +
   scale_x_continuous(labels = scales::label_dollar()) +
+  theme_minimal() +
   labs(title = "Shuffling Prices Within Each Textbook",
        subtitle = "Only 2% of shuffles give a mean difference as far from $0 as the observed $3.58",
        x = "Mean Price Difference, UCLA Bookstore - Amazon",
@@ -570,12 +691,22 @@ Because the observed statistic is far from the natural variability of the random
 
 ### Exercise 17
 
-Commit `analysis.qmd` with the message `"Test the mean paired difference by simulation"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test the mean paired difference by simulation
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: randomization-and-bootstrap-for-paired-differences-17
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test the mean paired difference by simulation In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -597,10 +728,16 @@ Thinking about the differences as a single observation on an observational unit 
 
 Start a new chunk that calculates, for `price_diff`, the number of pairs, the mean, the standard deviation, and the standard error: the standard deviation divided by the square root of the number of pairs. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates, for price_diff, the number of pairs, the mean, the standard deviation, and the standard error: the standard deviation divided by the square root of the number of pairs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -623,10 +760,16 @@ These are the chapter's numbers: 68 pairs, a mean of \$3.58, a standard deviatio
 
 Add a column with the bootstrap's estimate of the same standard error: the standard deviation of the means in `boot_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the bootstrap's estimate of the same standard error: the standard deviation of the means in boot_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -650,10 +793,16 @@ The formula and our 10,000 bootstrap resamples agree, both at \$1.63, and the ch
 
 The t-model's first condition is independently sampled pairs. Replace the code in that chunk so that it shows the rows of `textbooks` whose `textbook_isbn` appears more than once. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The t-model's first condition is independently sampled pairs. Replace the code in that chunk so that it shows the rows of textbooks whose textbook_isbn appears more than once. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -674,10 +823,16 @@ Nine books appear twice, each used by two cross-listed courses or by two courses
 
 The second condition is large samples and no extreme outliers. Replace the code in that chunk with a histogram of `price_diff`, with bars \$10 wide. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The second condition is large samples and no extreme outliers. Replace the code in that chunk with a histogram of price_diff, with bars \\$10 wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -698,10 +853,16 @@ Most differences are within \$5 of zero, but a long right tail reaches \$75.20, 
 
 Replace the code in that chunk so that it calculates the T score: the mean difference minus the null value of 0, divided by the standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the T score: the mean difference minus the null value of 0, divided by the standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -723,10 +884,16 @@ The *T score* is a ratio of how the sample mean difference varies from zero as c
 
 Add a column with the p-value: twice the area beyond that T score in one tail of a t-distribution with 67 degrees of freedom. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the p-value: twice the area beyond that T score in one tail of a t-distribution with 67 degrees of freedom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -749,10 +916,16 @@ When the null hypothesis is true and the conditions are met, T has a t-distribut
 
 Replace the code in that chunk with a one-sample t-test of `price_diff` against a null value of 0, done by a single function built for it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a one-sample t-test of price_diff against a null value of 0, done by a single function built for it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -772,10 +945,16 @@ The test gives the same T score, 2.20, the same 67 degrees of freedom, and the s
 
 To see what the pairing buys, ignore it. Replace the code in that chunk so that it reshapes `textbooks` so that each price is its own row, labeled by store, and then runs a two-sample t-test comparing the bookstore prices with the Amazon prices as if they came from two independent groups. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "To see what the pairing buys, ignore it. Replace the code in that chunk so that it reshapes textbooks so that each price is its own row, labeled by store, and then runs a two-sample t-test comparing the bookstore prices with the Amazon prices as if they came from two independent groups. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -797,10 +976,16 @@ The estimate is the same \$3.58, but the p-value jumps to 0.707, because the \$5
 
 Replace the code in that chunk so that it finds $t^\star$ for a 95% and for a 99% confidence interval: the cutoffs on a t-distribution with 67 degrees of freedom that leave 2.5% and 0.5% in each tail. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it finds $t^\\star$ for a 95% and for a 99% confidence interval: the cutoffs on a t-distribution with 67 degrees of freedom that leave 2.5% and 0.5% in each tail. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -820,10 +1005,16 @@ The cutoffs are 2.00 and 2.65, a little wider than the normal model's 1.96 and 2
 
 Add columns for the lower and upper ends of each confidence interval: the chapter's point estimate, 3.58, plus and minus $t^\star$ times the chapter's standard error, 1.63. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add columns for the lower and upper ends of each confidence interval: the chapter's point estimate, 3.58, plus and minus $t^\\star$ times the chapter's standard error, 1.63. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -845,10 +1036,16 @@ We are 95% confident that the UCLA Bookstore is, on average, between \$0.32 and 
 
 Replace the code in that chunk with a histogram of the bootstrapped means in `boot_dist`, with bars 0.25 wide and density on the y-axis. Lay over it the t-model for the mean difference: a t-distribution with 67 degrees of freedom, centered at 3.58 and scaled by the standard error, 1.63. Add dashed vertical lines at the 95% interval, 0.33 and 6.83. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the bootstrapped means in boot_dist, with bars 0.25 wide and density on the y-axis. Lay over it the t-model for the mean difference: a t-distribution with 67 degrees of freedom, centered at 3.58 and scaled by the standard error, 1.63. Add dashed vertical lines at the 95% interval, 0.33 and 6.83. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -869,12 +1066,18 @@ The t curve follows the bootstrap histogram closely, though the histogram leans 
 
 ### Exercise 12
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -891,6 +1094,7 @@ boot_dist |>
   geom_vline(xintercept = c(0.33, 6.83), linetype = "dashed") +
   geom_vline(xintercept = 0) +
   scale_x_continuous(labels = scales::label_dollar()) +
+  theme_minimal() +
   labs(title = "UCLA Bookstore Versus Amazon, New Textbooks",
        subtitle = "Bootstrap and t-model agree: the bookstore charged $0.33 to $6.83 more on average",
        x = "Mean Price Difference, UCLA Bookstore - Amazon",
@@ -904,12 +1108,22 @@ The confidence intervals seem to indicate that the UCLA bookstore price is, on a
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Model the mean paired difference with the t-distribution"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model the mean paired difference with the t-distribution
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-the-mean-paired-difference-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model the mean paired difference with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -938,15 +1152,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-comparing-paired-means/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/comparing-paired-means/blob/main/analysis.qmd`.
 
 ###
 
@@ -960,15 +1180,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-comparing-paired-means/`.
+Your answer should look like `https://your-github-username.github.io/comparing-paired-means/`.
 
 ###
 

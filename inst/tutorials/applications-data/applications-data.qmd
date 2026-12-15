@@ -47,10 +47,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named applications-data. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Applications: Data\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -67,18 +73,24 @@ The goal of the case study is to walk you through what a data scientist does whe
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -88,19 +100,25 @@ The **tidyverse** includes **ggplot2**, which draws every plot in the book, incl
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -114,10 +132,16 @@ The Paralympic Games began as a way to support soldiers who had been wounded in 
 
 Add a chunk that prints `paralympic_1500`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints paralympic_1500. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -136,10 +160,16 @@ Each row represents a 1500m gold medal race and each column represents a variabl
 
 Replace the code in that chunk so that it prints the last five rows of `paralympic_1500`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints the last five rows of paralympic_1500. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -157,10 +187,16 @@ When you encounter a new dataset, taking a peek at the last few rows should be i
 
 ### Exercise 3
 
+In the R Terminal, run `?paralympic_1500`. Copy and paste the Description and the first line of the Format section.
+
 ```{r}
 #| label: case-study-olympic-1500m-3
 #| echo: false
-learnr2::question("In the R Terminal, run ?paralympic_1500. Copy and paste the Description and the first line of the Format section.", type = "reflection")
+learnr2::question(
+  "In the R Terminal, run ?paralympic_1500. Copy and paste the Description and the first line of the Format section.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -188,10 +224,16 @@ The help page says 83 rows and 10 variables, but the data frame has 82 and 9. So
 
 Replace the code in that chunk so that it counts the races in each combination of `division` and `type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the races in each combination of division and type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -211,10 +253,16 @@ The Men's Olympic race accounts for 29 of the 82 rows, and no other combination 
 
 Replace the code in that chunk so that it shows the first year each combination of `division` and `type` appears in the data. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the first year each combination of division and type appears in the data. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -234,10 +282,16 @@ The Men's Olympic 1500m dates from 1896, the Women's from 1972, and every Paraly
 
 Replace the code in that chunk so that it counts the gold medals won by each `country_of_athlete`, from most to fewest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the gold medals won by each country_of_athlete, from most to fewest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -257,10 +311,16 @@ Great Britain has 11 gold medals and Kenya 10, and many countries have exactly o
 
 Replace the code in that chunk so that it counts how many times each `country_of_games` has hosted, counting each year once, from most to fewest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts how many times each country_of_games has hosted, counting each year once, from most to fewest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -281,10 +341,16 @@ A single Games can contribute up to eight rows, one per division and race type, 
 
 Replace the code in that chunk so that it calculates the mean, minimum, and maximum of `time_min` for each combination of `division` and `type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean, minimum, and maximum of time_min for each combination of division and type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -307,10 +373,16 @@ The slowest Men's Olympic time, 4.55 minutes, is from 1896, while every T11 race
 
 Replace the code in that chunk so that it shows the type and first few values of every variable. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the type and first few values of every variable. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -330,10 +402,16 @@ The `time` variable is trickier to classify -- we can think of it as numerical, 
 
 Replace the code in that chunk with a scatterplot of `time_min` against `year` for Men's races after 1950, with points colored by `type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a scatterplot of time_min against year for Men's races after 1950, with points colored by type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -355,10 +433,16 @@ In each given year, the Olympic runner is substantially faster than the Paralymp
 
 Replace the code in that chunk so that it shows the Men's races in 2016, with `type`, `name`, `time`, and `time_min`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-olympic-1500m-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the Men's races in 2016, with type, name, time, and time_min. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -377,12 +461,18 @@ In the Rio de Janeiro 2016 Games, the T13 gold medal athlete ran faster (3:48.29
 
 ### Exercise 12
 
-Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Render.
+Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: case-study-olympic-1500m-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -395,6 +485,7 @@ paralympic_1500 |>
   ggplot(aes(x = year, y = time_min, color = type)) +
   geom_vline(xintercept = 2016, linetype = "dashed", color = "darkgrey") +
   geom_point(size = 2) +
+  theme_minimal() +
   labs(title = "Men's 1500m Gold Medal Times, 1952 to 2020",
        subtitle = "Olympic winners are faster every year except 2016, when the T13 winner beat them",
        x = "Year",
@@ -409,12 +500,22 @@ Some internet sleuthing tells you that the *top four* T13 finishers all finished
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Explore 1500m gold medal races"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Explore 1500m gold medal races
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: case-study-olympic-1500m-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Explore 1500m gold medal races In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -436,10 +537,16 @@ Simpson's paradox is a description of three (or more) variables. The paradox hap
 
 Start a new chunk that keeps only the Men's races after 1950 whose `type` is Olympic or T11, stores them as `men_1500`, and prints the result. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simpsons-paradox-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that keeps only the Men's races after 1950 whose type is Olympic or T11, stores them as men_1500, and prints the result. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -461,10 +568,16 @@ The book compares Olympic and T11 runners, the two extremes of visual impairment
 
 Start a new chunk with a scatterplot of `time_min` against `year` for `men_1500`, with a single straight trend line fit to all the points. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simpsons-paradox-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a scatterplot of time_min against year for men_1500, with a single straight trend line fit to all the points. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -486,10 +599,16 @@ The line of best fit shows a *positive* relationship between race time and year.
 
 Color the points by `type` and fit a separate trend line to each type. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simpsons-paradox-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Color the points by type and fit a separate trend line to each type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -511,10 +630,16 @@ Within each type of race, the relationship between 1500m race time and year is n
 
 Replace the code in that chunk so that it calculates, for each `type` in `men_1500`, the number of races, the first year, and the mean `time_min`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simpsons-paradox-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each type in men_1500, the number of races, the first year, and the mean time_min. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -535,12 +660,18 @@ Often the paradox happens because the third variable (here, race type) is imbala
 
 ### Exercise 5
 
-Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Render.
+Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: simpsons-paradox-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -552,6 +683,7 @@ men_1500 |>
   ggplot(aes(x = year, y = time_min, color = type)) +
   geom_point(size = 2) +
   geom_smooth(method = "lm", formula = y ~ x, se = FALSE) +
+  theme_minimal() +
   labs(title = "Men's Olympic and T11 Paralympic 1500m Gold Medal Times",
        subtitle = "Winners of both races have gotten faster, though the pooled trend points the other way",
        x = "Year",
@@ -568,10 +700,16 @@ men_1500 |>
 
 The book asks whether the paradox also holds in the Women's division. Start a new chunk with a scatterplot of `time_min` against `year` for Women's Olympic and T11 races, colored by `type`, with a separate trend line for each type. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simpsons-paradox-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The book asks whether the paradox also holds in the Women's division. Start a new chunk with a scatterplot of time_min against year for Women's Olympic and T11 races, colored by type, with a separate trend line for each type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -594,10 +732,16 @@ The Women's Olympic line is nearly flat, while T11 times have fallen by more tha
 
 Replace the code in that chunk so that it calculates, for Women's Olympic and T11 races, the number of races, the first year, and the mean `time_min` for each `type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simpsons-paradox-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for Women's Olympic and T11 races, the number of races, the first year, and the mean time_min for each type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -619,12 +763,22 @@ T11 is again later and slower, by about a minute, yet the pooled Women's trend s
 
 ### Exercise 8
 
-Commit `analysis.qmd` with the message `"Show Simpson's paradox in 1500m times"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Show Simpson's paradox in 1500m times
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: simpsons-paradox-8
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Show Simpson's paradox in 1500m times In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -651,10 +805,16 @@ Many sentences in this tutorial come from the chapter, used under the book's [CC
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -673,10 +833,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

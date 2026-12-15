@@ -49,10 +49,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named exploring-categorical-data. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Exploring Categorical Data\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -69,18 +75,24 @@ This chapter focuses on exploring categorical data using summary statistics and 
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -90,19 +102,25 @@ The **tidyverse** includes **forcats**, for working with *factors*, R's type for
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -112,20 +130,26 @@ library(openintro)
 
 Add **[usdata](https://openintrostat.github.io/usdata/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add usdata to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(usdata)
-````
+```
 
 ###
 
@@ -135,21 +159,27 @@ library(usdata)
 
 Add **[ggridges](https://wilkelab.org/ggridges/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add ggridges to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(usdata)
 library(ggridges)
-````
+```
 
 ###
 
@@ -163,10 +193,16 @@ We will examine the relationship between `homeownership`, which for the `loans` 
 
 Add a chunk that prints `loans_full_schema`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints loans_full_schema. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -185,10 +221,16 @@ This larger dataset contains information on 10,000 loans made through Lending Cl
 
 Replace the code in that chunk so that it counts the loans with each value of `homeownership`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the loans with each value of homeownership. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -208,10 +250,16 @@ Loans from Lending Club are typically for small items or for cash, not for homes
 
 Replace the code in that chunk so that it counts the loans with each value of `application_type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the loans with each value of application_type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -231,10 +279,16 @@ loans_full_schema |>
 
 Start a new chunk that creates `loans` from `loans_full_schema`, with `homeownership` converted to lowercase and its levels ordered rent, mortgage, own. Print `loans`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that creates loans from loans_full_schema, with homeownership converted to lowercase and its levels ordered rent, mortgage, own. Print loans. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -257,10 +311,16 @@ We will refer to this modified dataset as `loans`. Recoding a categorical variab
 
 Start a new chunk that counts the loans in each combination of `application_type` and `homeownership`, then spreads the result into a table with one row per `application_type` and one column per level of `homeownership`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that counts the loans in each combination of application_type and homeownership, then spreads the result into a table with one row per application_type and one column per level of homeownership. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -281,10 +341,16 @@ A table that summarizes data for two categorical variables in this way is called
 
 Replace the code in that chunk with a bar plot of the number of loans at each level of `homeownership`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a bar plot of the number of loans at each level of homeownership. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -305,10 +371,16 @@ A *bar plot* is a common way to display a single categorical variable. The bars 
 
 Change the bar plot so that it shows the proportion of loans at each level of `homeownership` rather than the count. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the bar plot so that it shows the proportion of loans at each level of homeownership rather than the count. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -331,10 +403,16 @@ Nearly half of borrowers, 47.9%, have a mortgage, while 38.6% rent and 13.5% own
 
 Replace the code in that chunk with a stacked bar plot: the count of loans at each level of `homeownership`, with each bar filled by `application_type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a stacked bar plot: the count of loans at each level of homeownership, with each bar filled by application_type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -355,10 +433,16 @@ This plot most clearly displays that loan applicants most commonly live in mortg
 
 Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each `application_type` within each level of `homeownership`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each application_type within each level of homeownership. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -379,10 +463,16 @@ This is a *standardized bar plot*, also known as a *filled bar plot*. Since the 
 
 Change the plot so that the two application types sit side by side within each level of `homeownership` instead of on top of each other. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the plot so that the two application types sit side by side within each level of homeownership instead of on top of each other. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -403,10 +493,16 @@ This *dodged bar plot* most clearly displays that within each level of homeowner
 
 Replace the plot with a table of row proportions: for each `application_type`, the proportion of its loans at each level of `homeownership`, spread into one column per level. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the plot with a table of row proportions: for each application_type, the proportion of its loans at each level of homeownership, spread into one column per level. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -429,10 +525,16 @@ The value 3496 at the intersection of individual and rent is replaced by 3496 / 
 
 Change the table to column proportions: for each level of `homeownership`, the proportion of its loans with each `application_type`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the table to column proportions: for each level of homeownership, the proportion of its loans with each application_type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -455,10 +557,16 @@ Here the value 0.906 indicates that 90.6% of renters applied as individuals for 
 
 Replace the code in that chunk so that it uses `email` to calculate, for each email `format`, the proportion of messages that are `spam`. Label the formats `"text"` and `"HTML"`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: contingency-tables-and-bar-plots-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses email to calculate, for each email format, the proportion of messages that are spam. Label the formats \"text\" and \"HTML\". Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -477,12 +585,18 @@ A higher fraction of plain text emails are spam (209/1195 = 17.5%) than compared
 
 ### Exercise 14
 
-Replace the code in that chunk with the standardized bar plot of `application_type` within `homeownership` again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Render.
+Replace the code in that chunk with the standardized bar plot of `application_type` within `homeownership` again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the standardized bar plot of application_type within homeownership again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -494,6 +608,7 @@ loans |>
   ggplot(aes(x = homeownership, fill = application_type)) +
   geom_bar(position = "fill") +
   scale_y_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Application Type by Homeownership for Lending Club Loans",
        subtitle = "Joint applications are twice as common among borrowers with a mortgage as among renters",
        x = "Homeownership",
@@ -508,12 +623,22 @@ The major downside of the standardized version is that we lose all sense of how 
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Summarize homeownership and application type"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Summarize homeownership and application type
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: contingency-tables-and-bar-plots-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Summarize homeownership and application type In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -535,10 +660,16 @@ We will revisit the `county` dataset and compare the median household income for
 
 Start a new chunk that drops the counties with a missing `pop_change` or `median_hh_income`, adds a variable `change` equal to `"gain"` when `pop_change` is positive and `"no gain"` otherwise, stores the result as `county_change`, and counts the counties in each `change` group. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that drops the counties with a missing pop_change or median_hh_income, adds a variable change equal to \"gain\" when pop_change is positive and \"no gain\" otherwise, stores the result as county_change, and counts the counties in each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -562,10 +693,16 @@ Of the 3,139 counties with 2017 population data, in 1,541 the population increas
 
 Replace the count with a calculation of the median `median_hh_income` for each `change` group. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the count with a calculation of the median median_hh_income for each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -590,10 +727,16 @@ Growing counties have a median household income of $52,080, against $44,842 for 
 
 Replace the summary with a histogram of `median_hh_income` from `county_change`, filled by `change`, with the two groups overlapping and semi-transparent. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary with a histogram of median_hh_income from county_change, filled by change, with the two groups overlapping and semi-transparent. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -618,10 +761,16 @@ Color can be used to split histograms for numerical variables by levels of a cat
 
 Replace the histogram with side-by-side box plots of `median_hh_income`, one for each `change` group. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the histogram with side-by-side box plots of median_hh_income, one for each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -646,10 +795,16 @@ The side-by-side box plots are especially useful for comparing centers and sprea
 
 Replace the box plots with a ridge plot: a density curve of `median_hh_income` for each `change` group, stacked on the same scale. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the box plots with a ridge plot: a density curve of median_hh_income for each change group, stacked on the same scale. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -674,10 +829,16 @@ The ridge plot gives us a better sense of the shape, and especially modality, of
 
 Replace the ridge plot with a count of counties in each combination of `change` and `metro`, dropping counties with unknown `metro`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the ridge plot with a count of counties in each combination of change and metro, dropping counties with unknown metro. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -702,10 +863,16 @@ Most metro counties grew, 829 of 1,165, while most non-metro counties did not, 1
 
 Replace the count with histograms of `median_hh_income`, one panel for each combination of `change` and `metro`, laid out with `change` in rows and `metro` in columns. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: comparing-numerical-data-across-groups-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the count with histograms of median_hh_income, one panel for each combination of change and metro, laid out with change in rows and metro in columns. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -730,12 +897,18 @@ In *faceting*, we split (facet) the graphical display of the data across plottin
 
 ### Exercise 8
 
-Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Render.
+Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -753,6 +926,7 @@ county_change |>
   geom_histogram(binwidth = 5000) +
   facet_grid(change ~ metro, labeller = label_both) +
   scale_x_continuous(labels = scales::label_dollar(scale = 1 / 1000, suffix = "K")) +
+  theme_minimal() +
   labs(title = "Median Household Income in US Counties, by Growth and Metro Status",
        subtitle = "Metro counties earn more whether or not they grew, and growing counties earn more either way",
        x = "Median Household Income",
@@ -766,12 +940,22 @@ The medians run from $43,674 for non-metro counties that did not grow to $57,302
 
 ### Exercise 9
 
-Commit `analysis.qmd` with the message `"Compare county incomes across groups"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Compare county incomes across groups
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-9
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Compare county incomes across groups In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -800,10 +984,16 @@ Many sentences in this tutorial come from the chapter, used under the book's [CC
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -822,10 +1012,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

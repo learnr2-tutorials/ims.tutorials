@@ -41,7 +41,7 @@ This tutorial covers [Chapter 26: Inference for logistic regression](https://ope
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-logistic-regression`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `logistic-regression-inference`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Logistic Regression"` and your name as the author. In a bash Terminal, render it:
 
@@ -55,10 +55,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named logistic-regression-inference. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Logistic Regression\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -75,18 +81,24 @@ We wrap up the book by considering inferential methods applied to a logistic reg
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -96,19 +108,25 @@ As with multiple linear regression, the inference aspect for logistic regression
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -118,20 +136,26 @@ library(openintro)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(broom)
-````
+```
 
 ###
 
@@ -145,10 +169,16 @@ Which of the variables describing each email are important for predicting the st
 
 Add a chunk that prints `email`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints email. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -167,10 +197,16 @@ Each of the 3,921 rows is one incoming email, described by 21 variables, from `s
 
 Replace the code in that chunk so that it counts the emails by `spam`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the emails by spam. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -190,10 +226,16 @@ Only 367 of the 3,921 emails, about 9%, are spam. It is imperative that the resp
 
 Replace the code in that chunk so that it shows the time of the earliest email, the time of the latest, and the number of emails. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the time of the earliest email, the time of the latest, and the number of emails. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -213,10 +255,16 @@ The emails, all from David Diez's Gmail account, run from January 1 to March 31,
 
 Replace the code in that chunk with a logistic regression of `spam` on `to_multiple`, `cc`, `dollar`, and `urgent_subj`, using `email`. Show only the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a logistic regression of spam on to_multiple, cc, dollar, and urgent_subj, using email. Show only the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -238,10 +286,16 @@ Rounded, these are the chapter's estimated equation: -2.05 - 1.91 × `to_multipl
 
 Change the code so that it shows every column of the model's output, not just the term and the estimate. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it shows every column of the model's output, not just the term and the estimate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -262,10 +316,16 @@ Each row tests whether its coefficient is zero, and with *multiple predictors*, 
 
 Change the code so that it keeps only the predictors, not the intercept, whose p-value is below 0.05. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it keeps only the predictors, not the intercept, whose p-value is below 0.05. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -287,10 +347,16 @@ glm(spam ~ to_multiple + cc + dollar + urgent_subj,
 
 Add a column that divides each estimate by its standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column that divides each estimate by its standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -313,10 +379,16 @@ The new column matches `statistic` exactly: the z statistic counts how many stan
 
 Replace the code in that chunk so that it counts the emails by both `urgent_subj` and `spam`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the emails by both urgent_subj and spam. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -336,10 +408,16 @@ Only 7 emails have "urgent" in the subject, 4 of them spam, so the largest coeff
 
 Replace the code in that chunk so that it saves the four-predictor model as `spam_fit`, then uses `spam_fit` to show each email's `spam` value next to its predicted probability of being spam. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it saves the four-predictor model as spam_fit, then uses spam_fit to show each email's spam value next to its predicted probability of being spam. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -363,10 +441,16 @@ Seven of the first ten emails get the same prediction, 0.114. To assess the qual
 
 Change the code so that it counts how many emails get each predicted probability, from most common to least. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it counts how many emails get each predicted probability, from most common to least. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -390,10 +474,16 @@ The 3,921 emails get only 107 distinct predictions, and 2,260 of them, 58%, shar
 
 Start a new chunk that plots, for every email, its predicted probability of being spam on the x-axis against whether it actually was spam on the y-axis. Jitter the points so that emails with the same values do not sit on top of each other. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that plots, for every email, its predicted probability of being spam on the x-axis against whether it actually was spam on the y-axis. Jitter the points so that emails with the same values do not sit on top of each other. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -415,10 +505,16 @@ The predictions do not perfectly classify the emails, but the not spam emails ge
 
 Replace the code in that chunk so that it groups the emails into buckets by predicted probability, with breaks at 0.02, 0.05, 0.08, 0.10, and 0.12. For each bucket, show the number of emails, the average predicted probability, and the observed proportion that are spam, ordered from the lowest prediction to the highest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it groups the emails into buckets by predicted probability, with breaks at 0.02, 0.05, 0.08, 0.10, and 0.12. For each bucket, show the number of emails, the average predicted probability, and the observed proportion that are spam, ordered from the lowest prediction to the highest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -444,10 +540,16 @@ In the biggest bucket, 2,756 emails predicted at 11.3% spam turned out 11.2% spa
 
 Add the lower and upper ends of a 95% confidence interval for the observed proportion in each bucket, using its standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add the lower and upper ends of a 95% confidence interval for the observed proportion in each bucket, using its standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -476,10 +578,16 @@ We can use the confidence intervals to roughly gauge whether anything might be a
 
 Change the code so that, instead of the table, it plots each bucket's observed proportion against its average predicted probability, with the confidence interval as an error bar, and a dashed line where observed equals predicted. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: model-output-and-diagnostics-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that, instead of the table, it plots each bucket's observed proportion against its average predicted probability, with the confidence interval as an error bar, and a dashed line where observed equals predicted. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -509,12 +617,18 @@ If the model does a good job describing the data, the plotted points should fall
 
 ### Exercise 15
 
-Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Render.
+Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: model-output-and-diagnostics-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -539,6 +653,7 @@ spam_fit |>
   scale_x_continuous(labels = scales::label_percent()) +
   scale_y_continuous(labels = scales::label_percent()) +
   coord_equal(xlim = c(0, 0.35), ylim = c(0, 0.35)) +
+  theme_minimal() +
   labs(title = "Predicted and Observed Spam Rates",
        subtitle = "Observed spam rates track the predictions, except between 2% and 8%",
        x = "Average Predicted Probability of Spam",
@@ -553,12 +668,22 @@ The dashed line is within the confidence bound of the 95% confidence intervals f
 
 ### Exercise 16
 
-Commit `analysis.qmd` with the message `"Model spam with four predictors"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model spam with four predictors
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: model-output-and-diagnostics-16
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model spam with four predictors In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -580,10 +705,16 @@ The p-value is a probability measure under a setting of no relationship. It does
 
 Start a new chunk with a logistic regression of `spam` on `to_multiple` alone, using `email`. Show every column of the output. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a logistic regression of spam on to_multiple alone, using email. Show every column of the output. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -603,10 +734,16 @@ This is the chapter's smaller model, -2.12 - 1.81 × `to_multiple`, fit to all 3
 
 Replace the code in that chunk so that it creates `email_folds`: `email` with a new column, `fold`, that assigns each email at random to one of four folds of equal size, splitting the spam evenly among them. Set the seed to 470 first. Then count the emails by `fold` and `spam`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates email_folds: email with a new column, fold, that assigns each email at random to one of four folds of equal size, splitting the spam evenly among them. Set the seed to 470 first. Then count the emails by fold and spam. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -630,19 +767,25 @@ Using *k*-fold cross-validation, we can build *k* different models which are use
 
 Delete the lines that count, so that the chunk only creates `email_folds`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Delete the lines that count, so that the chunk only creates email_folds. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 set.seed(470)
 email_folds <- email |>
   mutate(fold = sample(rep(1:4, length.out = n())), .by = spam)
-````
+```
 
 ###
 
@@ -652,10 +795,16 @@ Splitting the spam evenly keeps each fold close to the inbox's 9% spam, so no ho
 
 Start a new chunk with the smaller model, `spam` on `to_multiple`, fit only to the emails that are not in fold 1. Show the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with the smaller model, spam on to_multiple, fit only to the emails that are not in fold 1. Show the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -677,10 +826,16 @@ Without fold 1, the slope is -1.62 instead of -1.81, and the intercept stays at 
 
 Change the code so that it uses that model to predict the probability of spam for each email in fold 1, then counts the fold 1 emails by `to_multiple` and predicted probability. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it uses that model to predict the probability of spam for each email in fold 1, then counts the fold 1 emails by to_multiple and predicted probability. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -703,10 +858,16 @@ With one two-level predictor, the model can only give two answers: 10.7% for the
 
 Change the code so that it labels each fold 1 email as predicted spam when its predicted probability is above 10%, then counts the emails by `spam` and by that prediction. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it labels each fold 1 email as predicted spam when its predicted probability is above 10%, then counts the emails by spam and by that prediction. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -732,10 +893,16 @@ The model catches 91 of the 92 spam emails but correctly passes only 145 of the 
 
 Change the code so that it does this for all four folds: for each fold, fit the smaller model to the other three folds and predict the emails in that fold. Count the predicted emails by `fold`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it does this for all four folds: for each fold, fit the smaller model to the other three folds and predict the emails in that fold. Count the predicted emails by fold. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -760,10 +927,16 @@ All 3,921 emails now have a prediction, each from a model that never saw that em
 
 Change the code so that, after labeling each email as predicted spam when its predicted probability is above 10%, it shows for each fold: the number of emails, the `accuracy` (the proportion predicted correctly), `notspamTP` (the proportion of real emails predicted not spam), and `spamTP` (the proportion of spam emails predicted spam). Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that, after labeling each email as predicted spam when its predicted probability is above 10%, it shows for each fold: the number of emails, the accuracy (the proportion predicted correctly), notspamTP (the proportion of real emails predicted not spam), and spamTP (the proportion of spam emails predicted spam). Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -793,10 +966,16 @@ In every fold, `spamTP` is 0.93 or higher, but `notspamTP` is below 0.19 and ove
 
 Replace the code in that chunk so that it calculates, using `email_folds`, the accuracy of a "model" that predicts every email is not spam. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, using email_folds, the accuracy of a \"model\" that predicts every email is not spam. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -816,10 +995,16 @@ Calling everything real email is right 90.6% of the time, far better than the sm
 
 Replace the code in that chunk with the chapter's larger model: a logistic regression of `spam` on `to_multiple`, `attach`, `winner`, `format`, `re_subj`, `exclaim_mess`, and `number`, fit to all of `email`. Show every column of the output. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the chapter's larger model: a logistic regression of spam on to_multiple, attach, winner, format, re_subj, exclaim_mess, and number, fit to all of email. Show every column of the output. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -841,10 +1026,16 @@ The estimates match the chapter's equation, from -2.56 on `to_multiple1` to -0.4
 
 Change the code so that it cross-validates the larger model on the four folds, with the same 10% cutoff, and shows the same per-fold summary as before: the number of emails, `accuracy`, `notspamTP`, and `spamTP`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it cross-validates the larger model on the four folds, with the same 10% cutoff, and shows the same per-fold summary as before: the number of emails, accuracy, notspamTP, and spamTP. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -877,10 +1068,16 @@ The larger model was able to capture more nuance in the emails, which led to bet
 
 Change the code so that one table holds the per-fold summary for both models, with a `model` column that reads `smaller` or `larger`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that one table holds the per-fold summary for both models, with a model column that reads smaller or larger. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -916,10 +1113,16 @@ The larger model's accuracy runs from 0.76 to 0.82, against 0.23 to 0.26 for the
 
 Change the code so that, instead of the table, it plots `spamTP` and `notspamTP` for each fold, with the model on the x-axis and a different color for each of the two measures. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that, instead of the table, it plots spamTP and notspamTP for each fold, with the model on the x-axis and a different color for each of the two measures. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -954,12 +1157,18 @@ The two colors cross: the smaller model sits high on `spamTP` and low on `notspa
 
 ### Exercise 14
 
-Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Render.
+Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -995,6 +1204,7 @@ bind_rows(smaller = cv_predict(spam ~ to_multiple),
   geom_line(aes(group = interaction(measure, fold)), alpha = 0.3) +
   geom_point(size = 3) +
   scale_y_continuous(labels = scales::label_percent(), limits = c(0, 1)) +
+  theme_minimal() +
   labs(title = "Cross-Validated Spam Predictions from Two Logistic Models",
        subtitle = "The larger model catches less spam (69% vs. 97%)\nbut lets through far more real email (79% vs. 17%)",
        x = NULL,
@@ -1010,12 +1220,22 @@ It is not true that adding variables will always lead to better predictions, as 
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Cross-validate two spam models"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Cross-validate two spam models
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Cross-validate two spam models In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -1046,15 +1266,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-logistic-regression/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/logistic-regression-inference/blob/main/analysis.qmd`.
 
 ###
 
@@ -1068,15 +1294,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-logistic-regression/`.
+Your answer should look like `https://your-github-username.github.io/logistic-regression-inference/`.
 
 ###
 

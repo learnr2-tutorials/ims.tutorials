@@ -34,7 +34,7 @@ This tutorial covers [Chapter 11: Hypothesis testing with randomization](https:/
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `hypothesis-testing-with-randomization`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `hypothesis-testing-randomization`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Hypothesis Testing with Randomization"` and your name as the author. In a bash Terminal, render it:
 
@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named hypothesis-testing-randomization. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Hypothesis Testing with Randomization\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ Statistical inference is primarily concerned with understanding and quantifying 
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The book offers three different approaches for quantifying the variability inher
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ This section considers a study investigating sex discrimination in the 1970s, wh
 
 Add a chunk that prints `sex_discrimination`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints sex_discrimination. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 48 rows is one personnel file, judged by one bank supervisor: `sex` 
 
 Replace the code in that chunk so that it prints the levels of `sex` and the levels of `decision`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints the levels of sex and the levels of decision. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -183,10 +219,16 @@ The help page lists `female` before `male` and `not promoted` before `promoted`,
 
 Replace the code in that chunk so that it counts the files by both `sex` and `decision`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the files by both sex and decision. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -208,10 +250,16 @@ Supervisors promoted 21 of the 24 male files and 14 of the 24 female files, the 
 
 Replace the code in that chunk so that it calculates the proportion of files promoted for each `sex`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the proportion of files promoted for each sex. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -232,10 +280,16 @@ Male files were promoted 87.5% of the time and female files 58.3%. Still, it is 
 
 Replace the code in that chunk so that it uses **infer** to calculate the difference in the proportion promoted, male minus female, with `promoted` as the outcome of interest. Store the result as `sex_obs` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the difference in the proportion promoted, male minus female, with promoted as the outcome of interest. Store the result as sex_obs and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -258,10 +312,16 @@ The gap is 0.292, or 29.2 percentage points, and this observed difference is wha
 
 If sex made no difference, the 35 promotions could have landed on any 35 files. Below `sex_obs`, replace the line that prints it with code that shuffles the decisions across the 48 files once, as if sex and decision were independent, and counts the shuffled files by `sex` and `decision`. Set a seed of 9 first, so that your shuffle can match ours. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "If sex made no difference, the 35 promotions could have landed on any 35 files. Below sex_obs, replace the line that prints it with code that shuffles the decisions across the 48 files once, as if sex and decision were independent, and counts the shuffled files by sex and decision. Set a seed of 9 first, so that your shuffle can match ours. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -291,10 +351,16 @@ Our shuffle promoted 17 male files and 18 female files, and the totals are still
 
 Change the shuffle so that, instead of counting, it calculates the difference in the proportion promoted, male minus female, for the shuffled files. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the shuffle so that, instead of counting, it calculates the difference in the proportion promoted, male minus female, for the shuffled files. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -324,10 +390,16 @@ Our shuffle gives -0.042, and the chapter's first shuffle, below, gave 0.042, ag
 
 Change the code so that it shuffles the files 100 times, calculating the difference for each shuffle, and stores the 100 differences as `sex_null`. Set the seed to 37, the one the chapter used, and print `sex_null`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it shuffles the files 100 times, calculating the difference for each shuffle, and stores the 100 differences as sex_null. Set the seed to 37, the one the chapter used, and print sex_null. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -357,10 +429,16 @@ Each row is one sham experiment, with differences like -0.042, 0.042, and -0.125
 
 Replace the line that prints `sex_null` with code that counts how many of the 100 shuffled differences are at least as large as `sex_obs`, and what proportion of the 100 that is. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints sex_null with code that counts how many of the 100 shuffled differences are at least as large as sex_obs, and what proportion of the 100 that is. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -392,10 +470,16 @@ Two of our 100 shuffles reached 0.292, as in the chapter, which used the same se
 
 Change the number of shuffles from 100 to 1,000. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the number of shuffles from 100 to 1,000. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -427,10 +511,16 @@ Now 24 of 1,000 shuffles reach 0.292, a proportion of 0.024, close to the chapte
 
 Start a new chunk with a histogram of the 1,000 shuffled differences in `sex_null`, with a vertical line at the observed difference in `sex_obs`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sex-discrimination-case-study-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a histogram of the 1,000 shuffled differences in sex_null, with a vertical line at the observed difference in sex_obs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -450,12 +540,18 @@ The histogram is centered near zero, and the observed 0.292 sits in its right ta
 
 ### Exercise 12
 
-Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Render.
+Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: sex-discrimination-case-study-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the histogram. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of supervisors, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -473,6 +569,7 @@ sex_null |>
   scale_fill_manual(values = c("At least as large as observed" = "steelblue",
                                "Smaller than observed" = "gray70")) +
   scale_x_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Promotion Gaps in 1,000 Shuffled Experiments",
        subtitle = "With no effect of sex, only 2.4% of shuffles reached the observed 29.2-point gap",
        x = "Difference in Promotion Rates, Male Minus Female",
@@ -488,12 +585,22 @@ When we conduct formal studies, we reject a null position (the idea that the dat
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Test the sex discrimination study"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test the sex discrimination study
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: sex-discrimination-case-study-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test the sex discrimination study In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -515,10 +622,16 @@ Money not spent now can be spent later. This section explores whether reminding 
 
 Start a new chunk that prints `opportunity_cost`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints opportunity_cost. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -537,10 +650,16 @@ Each of the 150 rows is one student at a university in the southwestern United S
 
 Replace the code in that chunk so that it counts the students by both `group` and `decision`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the students by both group and decision. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -560,10 +679,16 @@ opportunity_cost |>
 
 Replace the code in that chunk with a horizontal bar chart that shows, for each `group`, the proportion of students who made each `decision`, with every bar filled to 100%. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a horizontal bar chart that shows, for each group, the proportion of students who made each decision, with every bar filled to 100%. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -584,10 +709,16 @@ Filling each bar to 100% compares the groups as proportions rather than counts. 
 
 Replace the code in that chunk so that it calculates the proportion of students in each `group` who chose not to buy the video. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the proportion of students in each group who chose not to buy the video. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -608,10 +739,16 @@ opportunity_cost |>
 
 Replace the code in that chunk so that it uses **infer** to calculate the difference in the proportion who chose not to buy, treatment minus control. Store the result as `opp_obs` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the difference in the proportion who chose not to buy, treatment minus control. Store the result as opp_obs and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -634,10 +771,16 @@ Without an explicit `order`, **infer** would subtract control minus treatment, r
 
 Below `opp_obs`, replace the line that prints it with code that shuffles the decisions across the 150 students 1,000 times, calculates the difference, treatment minus control, for each shuffle, and stores the 1,000 differences as `opp_null`. Set the seed to 25, the one the chapter used, and print `opp_null`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Below opp_obs, replace the line that prints it with code that shuffles the decisions across the 150 students 1,000 times, calculates the difference, treatment minus control, for each shuffle, and stores the 1,000 differences as opp_null. Set the seed to 25, the one the chapter used, and print opp_null. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -669,15 +812,21 @@ Our first three shuffles give 0.040, 0.120, and -0.013, the same three the chapt
 
 Delete the line that prints `opp_null`, so that the chunk only creates `opp_obs` and `opp_null`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Delete the line that prints opp_null, so that the chunk only creates opp_obs and opp_null. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 opp_obs <- opportunity_cost |>
   specify(decision ~ group, success = "not buy video") |>
   calculate(stat = "diff in props", order = c("treatment", "control"))
@@ -688,7 +837,7 @@ opp_null <- opportunity_cost |>
   hypothesize(null = "independence") |>
   generate(reps = 1000, type = "permute") |>
   calculate(stat = "diff in props", order = c("treatment", "control"))
-````
+```
 
 ###
 
@@ -698,10 +847,16 @@ The primary goal in this data analysis is to understand what sort of differences
 
 Start a new chunk that calculates the mean of the 1,000 differences in `opp_null`, how many of them are at least as large as `opp_obs`, and what proportion of the 1,000 that is. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates the mean of the 1,000 differences in opp_null, how many of them are at least as large as opp_obs, and what proportion of the 1,000 that is. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -723,10 +878,16 @@ The differences average 0.005, near zero, and only 6 of 1,000 reach the observed
 
 Replace the code in that chunk so that it uses **infer** to calculate the p-value: the proportion of shuffled differences in `opp_null` at least as large as `opp_obs`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the p-value: the proportion of shuffled differences in opp_null at least as large as opp_obs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -746,10 +907,16 @@ The *p-value* is the probability of observing data at least as favorable to the 
 
 Replace the code in that chunk with a small table that has one row for each study, sex discrimination and opportunity cost, showing its p-value and whether that p-value is below each of the thresholds 0.01, 0.05, and 0.10. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a small table that has one row for each study, sex discrimination and opportunity cost, showing its p-value and whether that p-value is below each of the thresholds 0.01, 0.05, and 0.10. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -775,10 +942,16 @@ We say that the data provide *statistically discernible* evidence against the nu
 
 Replace the table with a histogram of the 1,000 shuffled differences in `opp_null`, with a vertical line at the observed difference in `opp_obs`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: opportunity-cost-case-study-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the table with a histogram of the 1,000 shuffled differences in opp_null, with a vertical line at the observed difference in opp_obs. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -798,12 +971,18 @@ Under the null hypothesis (no treatment effect), we would observe a difference o
 
 ### Exercise 12
 
-Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Render.
+Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: opportunity-cost-case-study-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the histogram as you did the first one. Color the bars at or beyond the observed difference differently from the rest, make the vertical line dashed, show the x-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -821,6 +1000,7 @@ opp_null |>
   scale_fill_manual(values = c("At least as large as observed" = "steelblue",
                                "Smaller than observed" = "gray70")) +
   scale_x_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Gaps in Not Buying the Video in 1,000 Shuffled Experiments",
        subtitle = "With no effect of the reminder, only 6 of 1,000 shuffles reached the observed 20-point gap",
        x = "Difference in Proportion Not Buying, Treatment Minus Control",
@@ -836,12 +1016,22 @@ We are able to make a causal statement for this study since the study is an expe
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Test the opportunity cost study"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test the opportunity cost study
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: opportunity-cost-case-study-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test the opportunity cost study In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -876,15 +1066,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/hypothesis-testing-with-randomization/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/hypothesis-testing-randomization/blob/main/analysis.qmd`.
 
 ###
 
@@ -898,15 +1094,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/hypothesis-testing-with-randomization/`.
+Your answer should look like `https://your-github-username.github.io/hypothesis-testing-randomization/`.
 
 ###
 

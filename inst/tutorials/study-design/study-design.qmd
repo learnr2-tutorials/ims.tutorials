@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named study-design. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Study Design\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ Before digging into the details of working with data, we stop to think about how
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The **tidyverse** includes **dplyr**, which draws random samples from a data fra
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[usdata](https://openintrostat.github.io/usdata/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add usdata to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(usdata)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ The first step in conducting research is to identify topics or questions that ar
 
 Add a chunk that prints `mlb`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints mlb. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -158,10 +188,16 @@ Each of the 828 rows is one player on a 2010 Major League roster. Collecting dat
 
 ### Exercise 2
 
+In the R Terminal, run `?mlb`. Copy and paste the Description, the entry for salary, and the Source.
+
 ```{r}
 #| label: sampling-principles-and-strategies-2
 #| echo: false
-learnr2::question("In the R Terminal, run ?mlb. Copy and paste the Description, the entry for salary, and the Source.", type = "reflection")
+learnr2::question(
+  "In the R Terminal, run ?mlb. Copy and paste the Description, the entry for salary, and the Source.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -187,10 +223,16 @@ Salaries are in thousands of dollars, so a value of `8500` means $8.5 million. T
 
 Replace the code in that chunk so that it counts the players on each `team`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the players on each team. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -210,10 +252,16 @@ Each player is a member of one of the league's 30 teams, which have 25 to 31 pla
 
 Replace the code in that chunk so that it calculates the mean `salary` of all 828 players. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean salary of all 828 players. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -233,10 +281,16 @@ The mean salary of the whole population, about $3.28 million, is a *population p
 
 Replace the code in that chunk so that it calculates the mean `salary` for each `team`, from highest to lowest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean salary for each team, from highest to lowest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -257,10 +311,16 @@ The Yankees averaged $8.25 million per player and the Pirates $1.29 million. Som
 
 Start a new chunk that draws a simple random sample of 120 players from `mlb`, stores it as `mlb_srs`, and prints it. Set the random seed to 42 first, so that the same sample is drawn every time you render. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that draws a simple random sample of 120 players from mlb, stores it as mlb_srs, and prints it. Set the random seed to 42 first, so that the same sample is drawn every time you render. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -285,10 +345,16 @@ The most basic random sample is called a *simple random sample* and is equivalen
 
 Replace the line that prints `mlb_srs` with one that calculates its mean `salary`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints mlb_srs with one that calculates its mean salary. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -312,10 +378,16 @@ Our sample mean, about $3.29 million, is a *sample statistic*, a number calculat
 
 Replace the summary with a count of how many sampled players come from each `team`, from most to fewest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary with a count of how many sampled players come from each team, from most to fewest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -339,10 +411,16 @@ In our simple random sample, the Mariners contributed one player and the Nationa
 
 Start a new chunk that draws a stratified sample, 4 players from each `team`, stores it as `mlb_strat`, and calculates its mean `salary`. Set the random seed to 42 first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that draws a stratified sample, 4 players from each team, stores it as mlb_strat, and calculates its mean salary. Set the random seed to 42 first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -368,10 +446,16 @@ mlb_strat |>
 
 Replace the code in that chunk so that it calculates the mean `salary` of the first 120 rows of `mlb`, a sample of whoever happens to be at the top of the table. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean salary of the first 120 rows of mlb, a sample of whoever happens to be at the top of the table. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -394,10 +478,16 @@ The table is sorted by team, so the first 120 rows hold only Arizona, Atlanta, B
 
 Replace the code in that chunk with a bar chart of the mean `salary` for each `team`, with teams sorted by mean salary, and a vertical line at the mean salary of the whole population. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: sampling-principles-and-strategies-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a bar chart of the mean salary for each team, with teams sorted by mean salary, and a vertical line at the mean salary of the whole population. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -418,12 +508,18 @@ Only 13 of the 30 teams are above the population mean, because a few expensive r
 
 ### Exercise 12
 
-Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Render.
+Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: sampling-principles-and-strategies-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -437,6 +533,7 @@ mlb |>
   geom_col() +
   geom_vline(xintercept = mean(mlb$salary), linetype = "dashed") +
   scale_x_continuous(labels = scales::label_dollar(scale = 1 / 1000, suffix = "M")) +
+  theme_minimal() +
   labs(title = "Mean Player Salary by Team, 2010",
        subtitle = "The Yankees paid six times what the Pirates did, so team is a natural stratum",
        x = "Mean Salary",
@@ -450,12 +547,22 @@ Stratified sampling is especially useful when the cases in each stratum are very
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Sample baseball salaries"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Sample baseball salaries
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: sampling-principles-and-strategies-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Sample baseball salaries In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -479,10 +586,16 @@ Studies where the researchers assign treatments to cases are called *experiments
 
 Start a new chunk that counts the patients in each `group` of `stent30`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that counts the patients in each group of stent30. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -502,10 +615,16 @@ The researchers randomly assigned 224 patients to the treatment group and 227 to
 
 Replace the code in that chunk so that it calculates, for each `group`, the proportion of patients who had a stroke. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each group, the proportion of patients who had a stroke. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -526,10 +645,16 @@ Within 30 days, 14.7% of the treatment group had a stroke, against 5.7% of the c
 
 The study also recorded outcomes a year after enrollment, in `stent365`. Replace the code in that chunk so that it stacks `stent30` and `stent365` into one tibble named `stent`, with a `time` column recording `"30 days"` or `"365 days"`, and then calculates the proportion who had a stroke for each combination of `time` and `group`, as you did in Hello Data. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The study also recorded outcomes a year after enrollment, in stent365. Replace the code in that chunk so that it stacks stent30 and stent365 into one tibble named stent, with a time column recording \"30 days\" or \"365 days\", and then calculates the proportion who had a stroke for each combination of time and group, as you did in Hello Data. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -552,10 +677,16 @@ The only way to blind this study would have been a *sham surgery*, where the pat
 
 Replace the summary in that chunk with a bar chart of the proportion of patients who had a stroke at each `time`, with the two groups' bars side by side. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary in that chunk with a bar chart of the proportion of patients who had a stroke at each time, with the two groups' bars side by side. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -576,12 +707,18 @@ The treatment bar is taller at both times, and more than 200 patients stand behi
 
 ### Exercise 5
 
-Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Render.
+Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: experiments-and-observational-studies-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -598,6 +735,7 @@ stent |>
             position = position_dodge(width = 0.9), vjust = -0.5) +
   scale_y_continuous(labels = scales::label_percent(),
                      expand = expansion(mult = c(0, 0.1))) +
+  theme_minimal() +
   labs(title = "Stroke Rates in the Stent Experiment",
        subtitle = "Random assignment made the groups alike, so the extra strokes point to the stent",
        x = "Time Since Enrollment",
@@ -614,10 +752,16 @@ Making causal conclusions based on experiments is often reasonable, since we can
 
 Start a new chunk with a scatterplot of `homeownership` against `multi_unit`, using `county`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a scatterplot of homeownership against multi_unit, using county. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -638,10 +782,16 @@ Nobody assigned counties their share of apartments, so this is observational dat
 
 Replace the code in that chunk so that it counts the counties with each value of `metro`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the counties with each value of metro. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -661,10 +811,16 @@ county |>
 
 Replace the code in that chunk so that it calculates the mean `homeownership` and the mean `multi_unit` for each value of `metro`, ignoring missing values. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean homeownership and the mean multi_unit for each value of metro, ignoring missing values. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -689,10 +845,16 @@ Metro counties have more multi-unit housing and lower homeownership, so `metro` 
 
 Replace the code in that chunk with the scatterplot of `homeownership` against `multi_unit` again, this time with points colored by `metro` and counties with unknown `metro` dropped. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: experiments-and-observational-studies-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the scatterplot of homeownership against multi_unit again, this time with points colored by metro and counties with unknown metro dropped. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -712,12 +874,18 @@ The metro counties crowd the lower right. Because a confounding variable is asso
 
 ### Exercise 10
 
-Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Render.
+Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: experiments-and-observational-studies-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -729,6 +897,7 @@ county |>
   drop_na(metro) |>
   ggplot(aes(x = multi_unit, y = homeownership, color = metro)) +
   geom_point(alpha = 0.3) +
+  theme_minimal() +
   labs(title = "Homeownership and Multi-Unit Housing in US Counties",
        subtitle = "Metro counties have more apartments and less ownership, so density may explain the link",
        x = "Housing Units in Multi-Unit Structures (%)",
@@ -743,12 +912,22 @@ One method to justify making causal conclusions from observational studies is to
 
 ### Exercise 11
 
-Commit `analysis.qmd` with the message `"Compare an experiment with an observational study"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Compare an experiment with an observational study
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: experiments-and-observational-studies-11
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Compare an experiment with an observational study In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -779,10 +958,16 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -801,10 +986,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

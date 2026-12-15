@@ -34,7 +34,7 @@ This tutorial covers [Chapter 7: Linear regression with a single predictor](http
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `linear-regression-with-a-single-predictor`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `linear-regression-single`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Linear Regression with a Single Predictor"` and your name as the author. In a bash Terminal, render it:
 
@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named linear-regression-single. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Linear Regression with a Single Predictor\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ Linear regression is a very powerful statistical technique. Linear models can be
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ library(tidyverse)
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(broom)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ When considering linear regression, it's helpful to think deeply about the line 
 
 Add a chunk that prints `possum`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints possum. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 104 rows is one possum, with eight measurements. This section models
 
 Replace the code in that chunk with a scatterplot of `head_l` against `total_l`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a scatterplot of head_l against total_l. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -186,10 +222,16 @@ The head and total length variables are associated: possums with an above averag
 
 Add the least squares line to the scatterplot, without a shaded band around it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add the least squares line to the scatterplot, without a shaded band around it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -213,10 +255,16 @@ possum |>
 
 Color the points by `sex`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Color the points by sex. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -238,10 +286,16 @@ The chapter says male possums seem to be larger in terms of total length and hea
 
 Replace the code in that chunk so that it calculates the mean `head_l` and the mean `total_l` for each `sex`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean head_l and the mean total_l for each sex. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -263,10 +317,16 @@ Males do have longer heads, 92.9 mm against 92.1 mm, but females are longer over
 
 Replace the code in that chunk so that it calculates the correlation between `total_l` and `head_l`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the correlation between total_l and head_l. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -288,10 +348,16 @@ possum |>
 
 Change the calculation so that it uses total length in inches, not centimeters. There are 2.54 centimeters in an inch. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the calculation so that it uses total length in inches, not centimeters. There are 2.54 centimeters in an inch. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -312,10 +378,16 @@ Still 0.691. The correlation value has no units and will not be affected by a li
 
 Start a new chunk that fits a linear model predicting `head_l` from `total_l`, stores it as `possum_fit`, and shows only the term names and the estimates of its coefficients. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that fits a linear model predicting head_l from total_l, stores it as possum_fit, and shows only the term names and the estimates of its coefficients. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -338,10 +410,16 @@ The least squares line is $\hat{y} = 42.7 + 0.573x$, with `total_l` as the *pred
 
 Replace the coefficient table with the predicted head length of a possum whose total length is 80 cm. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the coefficient table with the predicted head length of a possum whose total length is 80 cm. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -363,10 +441,16 @@ Our line predicts 88.5 mm, and the book's line by eye gives 88.2 mm. The estimat
 
 Replace the prediction with a table showing, for every possum, its `head_l`, its `total_l`, its fitted value, and its residual. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the prediction with a table showing, for every possum, its head_l, its total_l, its fitted value, and its residual. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -389,10 +473,16 @@ possum_fit |>
 
 Start a new chunk with a residual plot for `possum_fit`: each possum's residual against its fitted value, with a dashed horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a residual plot for possum_fit: each possum's residual against its fitted value, with a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -417,10 +507,16 @@ Creating a residual plot is sort of like tipping the scatterplot over so the reg
 
 Replace the residual plot with a scatterplot of `head_l` against `total_l`, with the fitted values from `possum_fit` drawn as a line. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the residual plot with a scatterplot of head_l against total_l, with the fitted values from possum_fit drawn as a line. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -441,12 +537,18 @@ Every fitted value lies on one straight line, and each point's vertical distance
 
 ### Exercise 13
 
-Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Render.
+Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the scatterplot. Color the points by sex, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of possums and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -460,6 +562,7 @@ possum_fit |>
   geom_point(aes(color = sex)) +
   geom_line(aes(y = .fitted)) +
   scale_color_discrete(labels = c("Female", "Male")) +
+  theme_minimal() +
   labs(title = "Head Length and Total Length of Brushtail Possums",
        subtitle = "Each extra 10 cm of body goes with about 5.7 mm more head, on average",
        x = "Total Length (cm)",
@@ -474,12 +577,22 @@ The slope of 0.573 mm per cm becomes 5.7 mm per 10 cm, a unit a reader can pictu
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Fit a line to possum lengths"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Fit a line to possum lengths
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: fitting-a-line-residuals-and-correlation-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Fit a line to possum lengths In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -503,10 +616,16 @@ Fitting linear models by eye is open to criticism since it is based on an indivi
 
 Start a new chunk with a scatterplot of `gift_aid` against `family_income`, using `elmhurst`, with the least squares line and no shaded band. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a scatterplot of gift_aid against family_income, using elmhurst, with the least squares line and no shaded band. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -528,10 +647,16 @@ The line follows a negative trend in the data: students who have higher family i
 
 Replace the code in that chunk so that it calculates the mean and standard deviation of both `family_income` and `gift_aid`, and the correlation between them. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean and standard deviation of both family_income and gift_aid, and the correlation between them. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -555,10 +680,16 @@ These five numbers are enough to find the line. The slope is $b_1 = (s_y / s_x) 
 
 Replace the code in that chunk so that it fits a linear model predicting `gift_aid` from `family_income` and shows only the term names and the estimates of its coefficients. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it fits a linear model predicting gift_aid from family_income and shows only the term names and the estimates of its coefficients. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -579,10 +710,16 @@ The slope describes the estimated difference in the predicted average outcome of
 
 Replace the coefficient table with the model's predicted gift aid for a family income of \$0 and for a family income of \$1 million. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the coefficient table with the model's predicted gift aid for a family income of \\$0 and for a family income of \\$1 million. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -602,10 +739,16 @@ The intercept, \$24,300 for a family with no income, makes sense because one stu
 
 Replace the predictions with the variance of `gift_aid` and the variance of the model's residuals. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the predictions with the variance of gift_aid and the variance of the model's residuals. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -627,10 +770,16 @@ Knowing family income shrinks the variance from 29.8 to 22.4, a reduction of (29
 
 Replace the variances with the model's $R^2$. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the variances with the model's $R^2$. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -651,10 +800,16 @@ $R^2$ corresponds exactly to the squared value of the correlation: $(-0.499)^2 =
 
 Replace the code in that chunk with a histogram of `total_pr` from `mariokart`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of total_pr from mariokart. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -675,10 +830,16 @@ Nearly every auction sold for under \$80, but two sit far off to the right, stre
 
 Replace the histogram with the auctions whose `total_pr` is above \$100, showing their `cond`, `total_pr`, and `title`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the histogram with the auctions whose total_pr is above \\$100, showing their cond, total_pr, and title. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -699,10 +860,16 @@ The \$327 auction was a whole Wii console bundled with Guitar Hero 5, and the \$
 
 Replace the code in that chunk so that it fits a linear model predicting `total_pr` from `cond`, using only the auctions under \$100, and shows only the term names and the estimates. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it fits a linear model predicting total_pr from cond, using only the auctions under \\$100, and shows only the term names and the estimates. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -725,10 +892,16 @@ The estimated intercept is the value of the outcome variable for the first categ
 
 Change the model so that `used` is the first category of `cond`, as in the book. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the model so that used is the first category of cond, as in the book. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -752,10 +925,16 @@ Now `condnew` is an *indicator variable*, which takes value 1 when the game is n
 
 Fit the same model to all 143 auctions, including the two bundles. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Fit the same model to all 143 auctions, including the two bundles. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -780,10 +959,16 @@ Two auctions out of 143 cut the gap between new and used from \$10.90 to \$6.62.
 
 Replace the coefficient table with a table showing the $R^2$ of both models: one fit to all auctions and one fit to the auctions under \$100. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the coefficient table with a table showing the $R^2$ of both models: one fit to all auctions and one fit to the auctions under \\$100. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -809,10 +994,16 @@ With the two bundles, condition explains 1.6% of the variation in price, and wit
 
 Replace the table with a scatterplot of `total_pr` against an indicator equal to 1 for new games and 0 for used ones, for the auctions under \$100. Jitter the points a little horizontally, and add the least squares line. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: least-squares-regression-and-outliers-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the table with a scatterplot of total_pr against an indicator equal to 1 for new games and 0 for used ones, for the auctions under \\$100. Jitter the points a little horizontally, and add the least squares line. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -834,12 +1025,18 @@ To incorporate the game condition variable into a regression equation, we must c
 
 ### Exercise 14
 
-Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Render.
+Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: least-squares-regression-and-outliers-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the scatterplot. Label the x-axis ticks with the condition names, show prices in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -856,6 +1053,7 @@ mariokart |>
   scale_x_continuous(breaks = c(0, 1),
                      labels = c("Used (0)", "New (1)")) +
   scale_y_continuous(labels = scales::label_dollar()) +
+  theme_minimal() +
   labs(title = "Mario Kart Wii Prices on eBay by Condition",
        subtitle = "New copies sold for about $10.90 more than used ones",
        x = "Condition",
@@ -869,12 +1067,22 @@ The slope of this line is the \$10.90 difference between conditions, and its int
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Fit least squares lines and check outliers"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Fit least squares lines and check outliers
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: least-squares-regression-and-outliers-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Fit least squares lines and check outliers In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -905,15 +1113,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/linear-regression-with-a-single-predictor/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/linear-regression-single/blob/main/analysis.qmd`.
 
 ###
 
@@ -927,15 +1141,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/linear-regression-with-a-single-predictor/`.
+Your answer should look like `https://your-github-username.github.io/linear-regression-single/`.
 
 ###
 

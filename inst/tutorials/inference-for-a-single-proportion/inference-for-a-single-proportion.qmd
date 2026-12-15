@@ -47,10 +47,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named inference-for-a-single-proportion. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for a Single Proportion\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -67,18 +73,24 @@ There is only one variable being measured in a study which focuses on one propor
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -88,19 +100,25 @@ The **tidyverse** includes **[readr](https://readr.tidyverse.org/)**, which read
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(infer)
-````
+```
 
 ###
 
@@ -110,10 +128,16 @@ Simulations are typically programmed into a computer, which is much more efficie
 
 The chapter gives its data only as counts, so you will download files we built from those counts. Create a `data` directory at the top level of the `inference-for-a-single-proportion` repo.
 
+In the bash Terminal, run `ls`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question("In the bash Terminal, run ls. CP/CR.", type = "reflection")
+learnr2::question(
+  "The chapter gives its data only as counts, so you will download files we built from those counts. Create a data directory at the top level of the inference-for-a-single-proportion repo. In the bash Terminal, run ls. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -136,10 +160,16 @@ https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extd
 
 into your `data` directory, keeping the name `medical_consultant.csv`.
 
+In the bash Terminal, run `ls data`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question("In the bash Terminal, run ls data. CP/CR.", type = "reflection")
+learnr2::question(
+  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/medical_consultant.csv into your data directory, keeping the name medical_consultant.csv. In the bash Terminal, run ls data. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -163,10 +193,16 @@ https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extd
 
 into your `data` directory, keeping their names.
 
+In the bash Terminal, run `ls data`. CP/CR.
+
 ```{r}
 #| label: introduction-6
 #| echo: false
-learnr2::question("In the bash Terminal, run ls data. CP/CR.", type = "reflection")
+learnr2::question(
+  "Download the two files at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/payday_regulation.csv https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/payday_credit_check.csv into your data directory, keeping their names. In the bash Terminal, run ls data. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -185,10 +221,16 @@ Because the nature of the research question at hand focuses on only a single var
 
 ### Exercise 1
 
+In the bash Terminal, run `head data/medical_consultant.csv`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-1
 #| echo: false
-learnr2::question("In the bash Terminal, run head data/medical_consultant.csv. CP/CR.", type = "reflection")
+learnr2::question(
+  "In the bash Terminal, run head data/medical_consultant.csv. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -214,10 +256,16 @@ The consultant's claim is that there is a causal connection, but the data are ob
 
 Add a chunk that reads `data/medical_consultant.csv` and prints it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that reads data/medical_consultant.csv and prints it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -236,10 +284,16 @@ Each of the 62 rows is one liver donor surgery the consultant facilitated. While
 
 Replace the code in that chunk so that it counts the surgeries by `complication`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the surgeries by complication. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -259,10 +313,16 @@ For each observational unit, the single variable is measured as either a success
 
 Replace the code in that chunk so that it calculates the proportion of surgeries with a complication. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the proportion of surgeries with a complication. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -282,10 +342,16 @@ The sample proportion, 3/62 = 0.0484, is half the US rate. The null hypothesis i
 
 Replace the code in that chunk so that it simulates one study under the null hypothesis: 62 clients, each with a 10% chance of a complication. Calculate the proportion of simulated clients with a complication. Set a seed first, so that every render gives the same simulation. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it simulates one study under the null hypothesis: 62 clients, each with a 10% chance of a complication. Calculate the proportion of simulated clients with a complication. Set a seed first, so that every render gives the same simulation. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -309,10 +375,16 @@ Sampling a marble from the bag (with 10% red marbles) is one way of simulating w
 
 Replace the code in that chunk so that it creates `null_dist`, the proportions with a complication from 10,000 simulated studies under the same null hypothesis, with a seed set first. Print `null_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates null_dist, the proportions with a complication from 10,000 simulated studies under the same null hypothesis, with a seed set first. Print null_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -338,10 +410,16 @@ Each row is one simulated study of 62 clients in a world where the true rate is 
 
 Replace the line that prints `null_dist` with a count of how many simulated studies produced each value of the proportion. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints null_dist with a count of how many simulated studies produced each value of the proportion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -361,10 +439,16 @@ The 10,000 studies produced only 18 different proportions, because a study of 62
 
 Start a new chunk that uses `null_dist` to calculate how many of the simulated proportions are at or below the observed 3/62, and what proportion of the 10,000 that is. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses null_dist to calculate how many of the simulated proportions are at or below the observed 3/62, and what proportion of the 10,000 that is. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -385,10 +469,16 @@ Supposing the null hypothesis is true, we can compute the p-value by identifying
 
 Replace the code in that chunk so that it calculates the same p-value with **infer**'s own tool for the job. The alternative hypothesis is that the consultant's rate is less than 10%. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the same p-value with infer's own tool for the job. The alternative hypothesis is that the consultant's rate is less than 10%. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -408,10 +498,16 @@ Our p-value is 0.125 and the chapter's is 0.117. Neither is exact because the si
 
 Replace the code in that chunk with a histogram of `null_dist`, with one bar for each possible proportion and a dashed line at the observed 3/62. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-test-for-a-proportion-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of null_dist, with one bar for each possible proportion and a dashed line at the observed 3/62. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -431,12 +527,18 @@ The distribution is lopsided: it stops at zero on the left but stretches to 0.27
 
 ### Exercise 11
 
-Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Render.
+Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: bootstrap-test-for-a-proportion-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Shade the bars at or below the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of surgeries, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -450,6 +552,7 @@ null_dist |>
   geom_vline(xintercept = 3 / 62, linetype = "dashed") +
   scale_fill_manual(values = c("gray70", "steelblue"), guide = "none") +
   scale_x_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Complication Rates If the Consultant Matched the US Rate of 10%",
        subtitle = "12.5% of simulated studies had 3 or fewer complications, so her record could easily be chance",
        x = "Simulated Complication Rate",
@@ -463,12 +566,22 @@ There is not enough evidence to reject the null hypothesis in favor of the alter
 
 ### Exercise 12
 
-Commit `analysis.qmd` and the `data` directory with the message `"Simulate the consultant's null distribution"` and push.
+Commit `analysis.qmd` and the `data` directory with the message below, and push.
+
+```default
+Simulate the consultant's null distribution
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: bootstrap-test-for-a-proportion-12
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd and the data directory with the message below, and push. Simulate the consultant's null distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -490,10 +603,16 @@ When the observations are independent and the sample size is sufficiently large,
 
 Start a new chunk that reads `data/medical_consultant.csv` and calculates the number of surgeries, along with the number of complications and of surgeries without one that we would expect if the null rate of 10% were true. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that reads data/medical_consultant.csv and calculates the number of surgeries, along with the number of complications and of surgeries without one that we would expect if the null rate of 10% were true. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -515,10 +634,16 @@ The *success-failure condition* says we should expect to see at least 10 success
 
 Add the p-value the normal model would give anyway: the standard error of the proportion using the null value of 10%, the Z score of the observed proportion, and the area of the standard normal curve below that Z score. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add the p-value the normal model would give anyway: the standard error of the proportion using the null value of 10%, the Z score of the observed proportion, and the area of the standard normal curve below that Z score. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -540,10 +665,16 @@ The normal model's p-value, 0.088, is well below the 0.125 from simulation, maki
 
 ### Exercise 3
 
+In the bash Terminal, run `head data/payday_regulation.csv`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-3
 #| echo: false
-learnr2::question("In the bash Terminal, run head data/payday_regulation.csv. CP/CR.", type = "reflection")
+learnr2::question(
+  "In the bash Terminal, run head data/payday_regulation.csv. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -569,10 +700,16 @@ The chapter says only that 70% of the 826 responses supported new regulations on
 
 Replace the code in that chunk so that it reads `data/payday_regulation.csv` and counts the borrowers by `support`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it reads data/payday_regulation.csv and counts the borrowers by support. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -592,10 +729,16 @@ The independence condition is a more nuanced requirement. For example, there exi
 
 The chapter reports that 70% of the borrowers supported regulation. Replace the code in that chunk so that it calculates the number of borrowers, the number who support regulation, and 70% of the number of borrowers. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter reports that 70% of the borrowers supported regulation. Replace the code in that chunk so that it calculates the number of borrowers, the number who support regulation, and 70% of the number of borrowers. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -617,10 +760,16 @@ Seventy percent of 826 is 578.2, so the published 70% was rounded from 578 suppo
 
 Replace the code in that chunk so that it calculates the number of borrowers, the proportion who support regulation, and the number of supporters and of non-supporters we would expect if the true proportion were the sample proportion. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of borrowers, the proportion who support regulation, and the number of supporters and of non-supporters we would expect if the true proportion were the sample proportion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -643,10 +792,16 @@ For confidence intervals, the sample proportion is used to check the success-fai
 
 Before using the formula, simulate. Replace the code in that chunk with a 95% bootstrap percentile confidence interval for the proportion of borrowers who support regulation, from 10,000 bootstrap samples, with a seed set first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Before using the formula, simulate. Replace the code in that chunk with a 95% bootstrap percentile confidence interval for the proportion of borrowers who support regulation, from 10,000 bootstrap samples, with a seed set first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -670,10 +825,16 @@ Our bootstrap interval runs from 0.667 to 0.731. A confidence interval provides 
 
 Replace the code in that chunk so that it calculates the number of borrowers, the proportion who support regulation, and the standard error of that proportion from the formula, using the sample proportion. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of borrowers, the proportion who support regulation, and the standard error of that proportion from the formula, using the sample proportion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -695,10 +856,16 @@ The formula gives 0.0159, the chapter's 0.016, and the standard deviation of our
 
 Add the lower and upper ends of a 95% confidence interval: the sample proportion plus and minus 1.96 standard errors. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add the lower and upper ends of a 95% confidence interval: the sample proportion plus and minus 1.96 standard errors. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -722,10 +889,16 @@ The formula's interval, 0.668 to 0.731, matches the bootstrap's 0.667 to 0.731. 
 
 Replace the code in that chunk with a table of three confidence intervals, at the 90%, 95%, and 99% levels. For each level, show the z-star value from the normal distribution, the margin of error, and the lower and upper ends. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a table of three confidence intervals, at the 90%, 95%, and 99% levels. For each level, show the z-star value from the normal distribution, the margin of error, and the lower and upper ends. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -753,10 +926,16 @@ The margin of error grows from 0.026 at 90% to 0.041 at 99%, as z-star grows fro
 
 ### Exercise 11
 
+In the bash Terminal, run `head data/payday_credit_check.csv`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-11
 #| echo: false
-learnr2::question("In the bash Terminal, run head data/payday_credit_check.csv. CP/CR.", type = "reflection")
+learnr2::question(
+  "In the bash Terminal, run head data/payday_credit_check.csv. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -782,10 +961,16 @@ One possible regulation for payday lenders is that they would be required to do 
 
 Replace the code in that chunk so that it reads `data/payday_credit_check.csv` and calculates the number of borrowers, the proportion who support the credit-check regulation, and the number of supporters and of non-supporters we would expect if the null value of 50% were true. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it reads data/payday_credit_check.csv and calculates the number of borrowers, the proportion who support the credit-check regulation, and the number of supporters and of non-supporters we would expect if the null value of 50% were true. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -808,10 +993,16 @@ The question is whether a majority supports the regulation, so the null value is
 
 Simulate first. Replace the code in that chunk with the p-value from 10,000 studies simulated under the null hypothesis that 50% of borrowers support the regulation, with a seed set first. The alternative is that more than 50% do. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Simulate first. Replace the code in that chunk with the p-value from 10,000 studies simulated under the null hypothesis that 50% of borrowers support the regulation, with a seed set first. The alternative is that more than 50% do. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -836,10 +1027,16 @@ In our simulation, 29.8% of polls from an evenly split population showed at leas
 
 Now the formula. Replace the code in that chunk so that it calculates the number of borrowers, the sample proportion, the standard error using the null value of 50%, the Z score of the sample proportion, and the area of the standard normal curve above that Z score. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Now the formula. Replace the code in that chunk so that it calculates the number of borrowers, the sample proportion, the standard error using the null value of 50%, the Z score of the sample proportion, and the area of the standard normal curve above that Z score. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -865,10 +1062,16 @@ When the null hypothesis is true and the conditions are met, Z has a standard no
 
 Replace the code in that chunk with a histogram of the 10,000 simulated proportions from Exercise 13, on a density scale, with the normal curve that the null hypothesis implies drawn over it and a dashed line at the observed proportion. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-proportion-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the 10,000 simulated proportions from Exercise 13, on a density scale, with the normal curve that the null hypothesis implies drawn over it and a dashed line at the observed proportion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -894,12 +1097,18 @@ The normal curve traces the simulated histogram almost exactly, unlike the consu
 
 ### Exercise 16
 
-Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Render.
+Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-a-proportion-16
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Shade the bars at or above the observed proportion in a different color, show the x-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of borrowers, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -922,6 +1131,7 @@ read_csv("data/payday_credit_check.csv", show_col_types = FALSE) |>
   geom_vline(xintercept = 421 / 826, linetype = "dashed") +
   scale_fill_manual(values = c("gray70", "steelblue"), guide = "none") +
   scale_x_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Support for a Credit-Check Rule If Borrowers Were Evenly Split",
        subtitle = "Simulation and normal model agree on a p-value near 0.3: no clear majority support",
        x = "Simulated Proportion Supporting the Regulation",
@@ -935,12 +1145,22 @@ The poll does not provide convincing evidence that a majority of payday loan bor
 
 ### Exercise 17
 
-Commit `analysis.qmd` with the message `"Test payday loan support with the normal model"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test payday loan support with the normal model
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-a-proportion-17
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test payday loan support with the normal model In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -969,10 +1189,16 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -991,10 +1217,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

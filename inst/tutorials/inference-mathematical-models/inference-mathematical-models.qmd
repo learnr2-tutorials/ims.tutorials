@@ -34,7 +34,7 @@ This tutorial covers [Chapter 13: Inference with mathematical models](https://op
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-with-mathematical-models`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `inference-mathematical-models`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference with Mathematical Models"` and your name as the author. In a bash Terminal, render it:
 
@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named inference-mathematical-models. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference with Mathematical Models\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ In many cases (indeed, with sample proportions), the variability of the statisti
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The **tidyverse** draws every plot in this tutorial, and the normal probabilitie
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ The bell-shaped curve similarity is not a coincidence, but rather, is guaranteed
 
 Add a chunk that prints `opportunity_cost`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints opportunity_cost. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 150 rows is one student, with the `group` the student was randomly a
 
 Replace the code in that chunk so that it counts the students by `group` and `decision`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the students by group and decision. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -183,10 +219,16 @@ Each group has 75 students, and all four counts, from 19 to 56, are well above 1
 
 Replace the code in that chunk so that it calculates, for each `group`, the proportion of students who did not buy the video. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each group, the proportion of students who did not buy the video. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -206,10 +248,16 @@ opportunity_cost |>
 
 Replace the code in that chunk so that it calculates a single number: the proportion of the treatment group who *bought* the video minus the proportion of the control group who bought it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates a single number: the proportion of the treatment group who bought the video minus the proportion of the control group who bought it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -230,10 +278,16 @@ Counting buyers instead of non-buyers flips the sign, from 0.20 to -0.20. The ch
 
 Replace the code in that chunk so that it sets a random seed, then creates `null_dist`: 10,000 differences in the proportion who did not buy the video, treatment minus control, each from a random permutation of the `group` labels under the null hypothesis that the reminder made no difference. Print `null_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it sets a random seed, then creates null_dist: 10,000 differences in the proportion who did not buy the video, treatment minus control, each from a random permutation of the group labels under the null hypothesis that the reminder made no difference. Print null_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -259,10 +313,16 @@ A *sampling distribution* is the distribution of all possible values of a *sampl
 
 Start a new chunk with a histogram of the simulated differences in `null_dist`. Make each bar 2/75 wide. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a histogram of the simulated differences in null_dist. Make each bar 2/75 wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -285,10 +345,16 @@ The histogram is symmetric, bell-shaped, and centered at zero. If we look at a p
 
 Replace the code in that chunk so that it calculates the mean and the standard deviation of the simulated differences. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean and the standard deviation of the simulated differences. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -308,10 +374,16 @@ Point estimates vary from sample to sample, and we quantify this variability wit
 
 Now check the simulation against a formula. Replace the code in that chunk so that it calculates `p`, the proportion of all 150 students who did not buy the video, and then the standard error: the square root of p(1 − p)(1/75 + 1/75). Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Now check the simulation against a formula. Replace the code in that chunk so that it calculates p, the proportion of all 150 students who did not buy the video, and then the standard error: the square root of p(1 − p)(1/75 + 1/75). Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -332,10 +404,16 @@ The formula gives 0.0781, matching the simulation's 0.0780. The chapter takes $S
 
 The chapter practices normal probabilities on SAT scores, which follow a normal model with mean 1500 and standard deviation 300. Replace the code in that chunk with a small table of two SAT scores, Nel's 1800 and Edward's 1400, that calculates each score's Z score and its percentile under that normal model. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter practices normal probabilities on SAT scores, which follow a normal model with mean 1500 and standard deviation 300. Replace the code in that chunk with a small table of two SAT scores, Nel's 1800 and Edward's 1400, that calculates each score's Z score and its percentile under that normal model. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -358,10 +436,16 @@ The *Z score* of an observation is defined as the number of standard deviations 
 
 Back to `null_dist`. Replace the code in that chunk so that it calculates the proportion of the simulated differences that fall within 1, 2, and 3 standard errors of zero, using the chapter's SE of 0.078. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Back to null_dist. Replace the code in that chunk so that it calculates the proportion of the simulated differences that fall within 1, 2, and 3 standard errors of zero, using the chapter's SE of 0.078. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -383,10 +467,16 @@ null_dist |>
 
 Replace the code in that chunk so that it calculates the same three proportions from the normal model instead: the area under a standard normal curve between -1 and 1, between -2 and 2, and between -3 and 3. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the same three proportions from the normal model instead: the area under a standard normal curve between -1 and 1, between -2 and 2, and between -3 and 3. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -408,10 +498,16 @@ The normal model gives 68.3%, 95.4%, and 99.7%, close to the simulation's 70.1%,
 
 Replace the code in that chunk with the histogram of `null_dist` from before, with bars 2/75 wide, but with density instead of counts on the y-axis. Lay over it a normal curve with mean 0 and standard deviation 0.078. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the histogram of null_dist from before, with bars 2/75 wide, but with density instead of counts on the y-axis. Lay over it a normal curve with mean 0 and standard deviation 0.078. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -433,12 +529,18 @@ The curve and the bars agree almost everywhere. While the mean (center) and stan
 
 ### Exercise 13
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of simulations and students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -452,6 +554,7 @@ null_dist |>
                  fill = "gray75", color = "white") +
   geom_function(fun = dnorm, args = list(mean = 0, sd = 0.078),
                 color = "steelblue", linewidth = 1.2) +
+  theme_minimal() +
   labs(title = "Permuted Differences and the Normal Model",
        subtitle = "A normal curve with mean 0 and SE 0.078 matches the simulated null distribution",
        x = "Difference in Proportion Not Buying the Video (Treatment - Control)",
@@ -465,12 +568,22 @@ Distributions of many variables are nearly normal, but none are exactly normal. 
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Compare a null distribution to the normal model"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Compare a null distribution to the normal model
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: central-limit-theorem-and-the-normal-distribution-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Compare a null distribution to the normal model In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -492,10 +605,16 @@ The approach for using the normal model in the context of inference is very simi
 
 Start a new chunk that calculates the observed difference in the proportion who did not buy the video, treatment minus control, and its Z score: the difference minus the null value of 0, divided by the SE of 0.078. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates the observed difference in the proportion who did not buy the video, treatment minus control, and its Z score: the difference minus the null value of 0, divided by the SE of 0.078. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -517,10 +636,16 @@ The observed difference sits 2.56 standard errors above the null value, the chap
 
 Add a column with the p-value from the normal model: the area under a standard normal curve to the right of that Z score. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the p-value from the normal model: the area under a standard normal curve to the right of that Z score. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -545,10 +670,16 @@ Most statistical software, as well as normal probability tables in most books, g
 
 Replace the code in that chunk so that it calculates the simulation's p-value instead: the proportion of the differences in `null_dist` that are at least as large as the observed 0.20. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the simulation's p-value instead: the proportion of the differences in null_dist that are at least as large as the observed 0.20. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -568,10 +699,16 @@ Our simulation gives 0.007 and the chapter's gave 0.006, both close to the norma
 
 Replace the code in that chunk so that it finds the two Z values that cut off the middle 95% of a standard normal curve: the 2.5th and the 97.5th percentiles. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it finds the two Z values that cut off the middle 95% of a standard normal curve: the 2.5th and the 97.5th percentiles. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -591,10 +728,16 @@ The cutoffs are -1.96 and 1.96, and the area between these two Z scores is $0.97
 
 Replace the code in that chunk so that it calculates a 95% confidence interval for the opportunity cost difference: the point estimate, 0.20, plus and minus 1.96 times the SE, 0.078. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates a 95% confidence interval for the opportunity cost difference: the point estimate, 0.20, plus and minus 1.96 times the SE, 0.078. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -615,10 +758,16 @@ We are 95% confident that the video purchase rate resulting from the treatment i
 
 Replace the code in that chunk so that it prints `stent30`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints stent30. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -637,10 +786,16 @@ Each of the 451 rows is one patient, with the `group` the patient was assigned t
 
 Replace the code in that chunk so that it calculates, for each `group`, the number of patients, the number who had a stroke, the number who did not, and the proportion who had a stroke. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each group, the number of patients, the number who had a stroke, the number who did not, and the proportion who had a stroke. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -664,10 +819,16 @@ stent30 |>
 
 Replace the code in that chunk so that it calculates the difference in the proportion who had a stroke, treatment minus control. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the difference in the proportion who had a stroke, treatment minus control. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -688,10 +849,16 @@ These results are surprising. The point estimate suggests that patients who rece
 
 Replace the code in that chunk so that it sets a random seed, then creates `boot_dist`: 10,000 bootstrap differences in the proportion who had a stroke, treatment minus control. Show the standard deviation of those differences. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it sets a random seed, then creates boot_dist: 10,000 bootstrap differences in the proportion who had a stroke, treatment minus control. Show the standard deviation of those differences. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -717,21 +884,27 @@ The bootstrap SE is 0.0284, close to the chapter's $SE = 0.028$.
 
 Delete the lines that show the standard deviation, so that the chunk only sets the seed and creates `boot_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Delete the lines that show the standard deviation, so that the chunk only sets the seed and creates boot_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 set.seed(13)
 boot_dist <- stent30 |>
   specify(outcome ~ group, success = "stroke") |>
   generate(reps = 10000, type = "bootstrap") |>
   calculate(stat = "diff in props", order = c("treatment", "control"))
-````
+```
 
 ###
 
@@ -741,10 +914,16 @@ A point estimate is our best guess for the value of the parameter, so it makes s
 
 Start a new chunk that calculates a 95% confidence interval from the normal model: the point estimate, 33/224 − 13/227, plus and minus 1.96 times the standard deviation of `boot_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates a 95% confidence interval from the normal model: the point estimate, 33/224 − 13/227, plus and minus 1.96 times the standard deviation of boot_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -767,10 +946,16 @@ Our interval runs from 0.034 to 0.146, and the chapter's, with SE = 0.028, from 
 
 Replace the code in that chunk so that it calculates a 95% confidence interval without the normal model: the middle 95% of the differences in `boot_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates a 95% confidence interval without the normal model: the middle 95% of the differences in boot_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -790,10 +975,16 @@ The percentile interval, 0.034 to 0.147, nearly matches the normal one, because 
 
 Replace the code in that chunk with a histogram of `boot_dist`, with bars 0.01 wide and density on the y-axis. Lay over it a normal curve with the chapter's point estimate, 0.090, as its mean and the chapter's SE, 0.028, as its standard deviation, and add dashed vertical lines at the chapter's interval, 0.035 and 0.145. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of boot_dist, with bars 0.01 wide and density on the y-axis. Lay over it a normal curve with the chapter's point estimate, 0.090, as its mean and the chapter's SE, 0.028, as its standard deviation, and add dashed vertical lines at the chapter's interval, 0.035 and 0.145. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -814,12 +1005,18 @@ Zero lies well to the left of the dashed lines. Since the interval does not cont
 
 ### Exercise 14
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -836,6 +1033,7 @@ boot_dist |>
   geom_vline(xintercept = c(0.035, 0.145), linetype = "dashed") +
   geom_vline(xintercept = 0) +
   scale_x_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Stents and 30-Day Stroke Risk",
        subtitle = "Bootstrap and normal model agree: stents raised stroke risk 3.5 to 14.5 points",
        x = "Difference in Stroke Rate (Treatment - Control)",
@@ -851,12 +1049,22 @@ About 1-in-20 properly constructed 95% confidence intervals will fail to capture
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Use the normal model for a test and an interval"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Use the normal model for a test and an interval
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: the-normal-model-for-tests-and-intervals-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Use the normal model for a test and an interval In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -892,15 +1100,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-with-mathematical-models/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/inference-mathematical-models/blob/main/analysis.qmd`.
 
 ###
 
@@ -914,15 +1128,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-with-mathematical-models/`.
+Your answer should look like `https://your-github-username.github.io/inference-mathematical-models/`.
 
 ###
 

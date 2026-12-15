@@ -48,7 +48,7 @@ This tutorial covers [Chapter 25: Inference for linear regression with multiple 
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-linear-regression-with-multiple-predictors`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `regression-multiple-inference`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Linear Regression with Multiple Predictors"` and your name as the author. In a bash Terminal, render it:
 
@@ -62,10 +62,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named regression-multiple-inference. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Linear Regression with Multiple Predictors\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -82,18 +88,24 @@ Here, we discuss whether each of the variables individually is a statistically d
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -103,19 +115,25 @@ Both the derivations from the mathematical model and the randomization model are
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -125,20 +143,26 @@ The `loans_full_schema` data can be found in the **openintro** R package. You fi
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(broom)
-````
+```
 
 ###
 
@@ -148,21 +172,27 @@ library(broom)
 
 Add **[palmerpenguins](https://allisonhorst.github.io/palmerpenguins/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add palmerpenguins to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(broom)
 library(palmerpenguins)
-````
+```
 
 ###
 
@@ -176,10 +206,16 @@ Now, our goal is to create a model where `interest_rate` can be predicted using 
 
 Add a chunk that prints `loans_full_schema`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints loans_full_schema. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -198,10 +234,16 @@ loans_full_schema
 
 Replace the code in that chunk so that it shows the six loans with the highest `debt_to_income`, keeping only `debt_to_income`, `annual_income`, `application_type`, `annual_income_joint`, and `debt_to_income_joint`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the six loans with the highest debt_to_income, keeping only debt_to_income, annual_income, application_type, annual_income_joint, and debt_to_income_joint. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -224,10 +266,16 @@ The top borrower's debt is 469% of an annual income of $3,300, but the couple's 
 
 Replace the code in that chunk so that, for each `application_type`, it shows the number of loans, the number missing `debt_to_income`, and the number with `debt_to_income` above 100. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, for each application_type, it shows the number of loans, the number missing debt_to_income, and the number with debt_to_income above 100. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -250,10 +298,16 @@ All 24 missing values and all 33 ratios above 100 belong to the 1,495 joint appl
 
 Start a new chunk that creates the chapter's `loans` from `loans_full_schema`, as you did in the Linear Regression with Multiple Predictors tutorial. Add `credit_util`, the total credit utilized divided by the total credit limit, and `bankruptcy`, a factor that is 1 if `public_record_bankrupt` is at least 1 and 0 otherwise. Drop the unused level of `verified_income`, and rename `inquiries_last_12m` to `credit_checks`. Keep `interest_rate`, `verified_income`, `debt_to_income`, `credit_util`, `bankruptcy`, `term`, `credit_checks`, and `issue_month`, in that order. Print `loans`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that creates the chapter's loans from loans_full_schema, as you did in the Linear Regression with Multiple Predictors tutorial. Add credit_util, the total credit utilized divided by the total credit limit, and bankruptcy, a factor that is 1 if public_record_bankrupt is at least 1 and 0 otherwise. Drop the unused level of verified_income, and rename inquiries_last_12m to credit_checks. Keep interest_rate, verified_income, debt_to_income, credit_util, bankruptcy, term, credit_checks, and issue_month, in that order. Print loans. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -280,10 +334,16 @@ We will refer to this modified dataset as `loans`. If your columns or their type
 
 Start a new chunk that fits a linear model of `interest_rate` on `debt_to_income`, `term`, and `credit_checks`, using `loans`, and shows the full table of coefficients: estimate, standard error, test statistic, and p-value. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that fits a linear model of interest_rate on debt_to_income, term, and credit_checks, using loans, and shows the full table of coefficients: estimate, standard error, test statistic, and p-value. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -303,10 +363,16 @@ These are the chapter's estimates: 4.31 + 0.041 × `debt_to_income` + 0.16 × `t
 
 Add a column to that table that divides each estimate by its standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column to that table that divides each estimate by its standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -327,10 +393,16 @@ The new column matches `statistic`: it is the T score, the estimate's distance f
 
 Replace the code in that chunk so that, for the same model, it shows only the number of observations and the residual degrees of freedom. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, for the same model, it shows only the number of observations and the residual degrees of freedom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -351,10 +423,16 @@ The model used 9,976 loans, not 10,000: the 24 joint applications missing `debt_
 
 Replace the code in that chunk so that it shows the full table of coefficients again, now with a 95% confidence interval for each. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the full table of coefficients again, now with a 95% confidence interval for each. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -374,10 +452,16 @@ The interval for `debt_to_income`, 0.0348 to 0.0468, is narrow and far from zero
 
 Replace the model in that chunk with one that has `debt_to_income` as its only predictor. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the model in that chunk with one that has debt_to_income as its only predictor. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -397,10 +481,16 @@ Alone, the slope is 0.0472, and next to `term` and `credit_checks`, it was 0.040
 
 Replace the code in that chunk with the correlations among `debt_to_income`, `term`, and `credit_checks`, using only the loans with no missing values. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the correlations among debt_to_income, term, and credit_checks, using only the loans with no missing values. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -421,10 +511,16 @@ In practice, there will almost always be some degree of correlation between the 
 
 Replace the code in that chunk with one table that compares each predictor's slope in two kinds of model: alone, as the only predictor of `interest_rate`, and together, in the model with all three. Show the model, the term, the estimate, the 95% confidence interval, and the p-value, without the intercepts. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with one table that compares each predictor's slope in two kinds of model: alone, as the only predictor of interest_rate, and together, in the model with all three. Show the model, the term, the estimate, the 95% confidence interval, and the p-value, without the intercepts. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -454,10 +550,16 @@ bind_rows(
 
 Replace the table with a plot of the same results: for each predictor, its estimate as a point and its confidence interval as a line, with one row for the alone model and one for the together model. Give each predictor its own panel with its own x-axis. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: regression-output-and-multicollinearity-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the table with a plot of the same results: for each predictor, its estimate as a point and its confidence interval as a line, with one row for the alone model and one for the together model. Give each predictor its own panel with its own x-axis. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -487,12 +589,18 @@ In each panel the two intervals overlap, and the together estimate sits a little
 
 ### Exercise 13
 
-Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Render.
+Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: regression-output-and-multicollinearity-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Stack the three panels in one column, label each predictor with a readable name, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -518,6 +626,7 @@ bind_rows(
   ggplot(aes(x = estimate, y = model)) +
   geom_pointrange(aes(xmin = conf.low, xmax = conf.high)) +
   facet_wrap(~ term, scales = "free_x", ncol = 1) +
+  theme_minimal() +
   labs(title = "Interest Rate Slopes, Alone and Together",
        subtitle = "Nearly uncorrelated predictors, so each slope barely moves when the others join",
        x = "Change in Interest Rate (percentage points), with 95% Confidence Interval",
@@ -531,12 +640,22 @@ If the predictor variables have some degree of correlation, it can be quite diff
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Read regression output for loans"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Read regression output for loans
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: regression-output-and-multicollinearity-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Read regression output for loans In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -558,10 +677,16 @@ Cross-validation is a computational technique which removes some observations be
 
 Start a new chunk that prints `penguins`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints penguins. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -580,10 +705,16 @@ The observations of three different penguin species include measurements on body
 
 Replace the code in that chunk so that it shows every penguin with at least one missing value. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows every penguin with at least one missing value. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -603,10 +734,16 @@ Eleven penguins have a missing value: two have no measurements at all, and nine 
 
 Replace the code in that chunk with a linear model of `body_mass_g` with `bill_length_mm` as its only predictor, using `penguins`, and show the full table of coefficients. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a linear model of body_mass_g with bill_length_mm as its only predictor, using penguins, and show the full table of coefficients. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -626,10 +763,16 @@ We refer to the model given with only `bill_length_mm` as the *smaller* model. F
 
 Replace the model in that chunk with one that predicts `body_mass_g` from `bill_length_mm`, `bill_depth_mm`, `flipper_length_mm`, `sex`, and `species`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the model in that chunk with one that predicts body_mass_g from bill_length_mm, bill_depth_mm, flipper_length_mm, sex, and species. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -650,10 +793,16 @@ This is the chapter's *larger* model, and every p-value is below 0.02. The `bill
 
 Replace the code in that chunk with the correlations among `bill_length_mm`, `bill_depth_mm`, `flipper_length_mm`, and `body_mass_g`, using only penguins with no missing values. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with the correlations among bill_length_mm, bill_depth_mm, flipper_length_mm, and body_mass_g, using only penguins with no missing values. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -675,10 +824,16 @@ Two of the predictors, bill length and flipper length, have a correlation of 0.6
 
 Start a new chunk that creates `penguins_cv`: `penguins` without any rows that have missing values, plus a column `fold` that randomly assigns each penguin to one of four groups of nearly equal size. Set the random seed to 47 first. Then count the penguins in each fold. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that creates penguins_cv: penguins without any rows that have missing values, plus a column fold that randomly assigns each penguin to one of four groups of nearly equal size. Set the random seed to 47 first. Then count the penguins in each fold. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -705,20 +860,26 @@ The 333 penguins split 84, 83, 83, 83. We use a 4-fold cross-validation (meaning
 
 Delete the count, so that the chunk only creates `penguins_cv`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Delete the count, so that the chunk only creates penguins_cv. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 set.seed(47)
 penguins_cv <- penguins |>
   drop_na() |>
   mutate(fold = sample(rep(1:4, length.out = n())))
-````
+```
 
 ###
 
@@ -728,10 +889,16 @@ By removing some observations, we provide ourselves with an independent evaluati
 
 Start a new chunk that fits the smaller model, `body_mass_g` on `bill_length_mm`, to the penguins in folds 2, 3, and 4 of `penguins_cv`, and shows the full table of coefficients. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that fits the smaller model, body_mass_g on bill_length_mm, to the penguins in folds 2, 3, and 4 of penguins_cv, and shows the full table of coefficients. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -751,10 +918,16 @@ Fit to three quarters of the penguins, the model is 699.36 + 79.88 × `bill_leng
 
 Replace the code in that chunk so that it uses that model to predict the body mass of the penguins in fold 1, which the model never saw. Show `fold`, `bill_length_mm`, `body_mass_g`, the prediction, and the prediction error, the observed mass minus the predicted mass. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses that model to predict the body mass of the penguins in fold 1, which the model never saw. Show fold, bill_length_mm, body_mass_g, the prediction, and the prediction error, the observed mass minus the predicted mass. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -777,10 +950,16 @@ The predicted error (also previously called the *residual*) is the difference be
 
 Replace the code in that chunk so that it repeats the process for every fold: for each of the four folds, fit the smaller model to the other three and predict the penguins in the held-out fold. Combine the four sets of predictions into one table, with the same columns. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it repeats the process for every fold: for each of the four folds, fit the smaller model to the other three and predict the penguins in the held-out fold. Combine the four sets of predictions into one table, with the same columns. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -804,10 +983,16 @@ All 333 penguins now have exactly one prediction, made by a model that never saw
 
 Replace the code in that chunk so that it calculates the **cross-validation SSE**, the sum of the squared prediction errors, for the smaller model. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the cross-validation SSE, the sum of the squared prediction errors, for the smaller model. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -831,10 +1016,16 @@ The cross-validation SSE is the sum of squared cross-validation prediction error
 
 Replace the code in that chunk so that it calculates the cross-validation SSE for both models, the smaller one and the larger one with `bill_length_mm`, `bill_depth_mm`, `flipper_length_mm`, `sex`, and `species`, with one row for each model. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the cross-validation SSE for both models, the smaller one and the larger one with bill_length_mm, bill_depth_mm, flipper_length_mm, sex, and species, with one row for each model. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -869,10 +1060,16 @@ The larger model's CV SSE, 28,112,842, is about a fifth of the smaller model's, 
 
 Replace the code in that chunk with a scatterplot of the prediction errors against the predicted body mass, with one panel for each model and a horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: cross-validation-for-prediction-error-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a scatterplot of the prediction errors against the predicted body mass, with one panel for each model and a horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -906,12 +1103,18 @@ bind_rows(
 
 ### Exercise 14
 
-Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by `species`, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Render.
+Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by `species`, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Order the panels with the smaller model first and give them readable names, add dashed lines at ±500 grams, color the points by species, put commas in the x-axis labels, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of penguins and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -941,6 +1144,7 @@ bind_rows(
   geom_point(alpha = 0.7) +
   facet_wrap(~ model) +
   scale_x_continuous(breaks = c(3500, 4500, 5500), labels = scales::label_comma()) +
+  theme_minimal() +
   labs(title = "Cross-Validated Prediction Errors for Penguin Body Mass",
        subtitle = "More predictors cut the CV SSE from 142 to 28 million; most errors stay within 500 g",
        x = "Predicted Body Mass (g)",
@@ -956,12 +1160,22 @@ Cross-validation is a computational approach to model building and model validat
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Compare penguin models with cross-validation"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Compare penguin models with cross-validation
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: cross-validation-for-prediction-error-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Compare penguin models with cross-validation In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -990,15 +1204,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-linear-regression-with-multiple-predictors/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/regression-multiple-inference/blob/main/analysis.qmd`.
 
 ###
 
@@ -1012,15 +1232,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-linear-regression-with-multiple-predictors/`.
+Your answer should look like `https://your-github-username.github.io/regression-multiple-inference/`.
 
 ###
 

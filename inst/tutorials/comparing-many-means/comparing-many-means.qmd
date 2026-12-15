@@ -35,7 +35,7 @@ This tutorial covers [Chapter 22: Inference for comparing many means](https://op
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-comparing-many-means`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `comparing-many-means`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Comparing Many Means"` and your name as the author. In a bash Terminal, render it:
 
@@ -49,10 +49,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named comparing-many-means. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Comparing Many Means\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -69,18 +75,24 @@ Sometimes we want to compare means across many groups. But if we have many group
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -90,19 +102,25 @@ Instead of many pairwise tests, we should apply a holistic test to check whether
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -112,20 +130,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -135,21 +159,27 @@ library(infer)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
 library(broom)
-````
+```
 
 ###
 
@@ -163,10 +193,16 @@ We would like to discern whether there are real differences between the batting 
 
 Add a chunk that prints `mlb_players_18`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints mlb_players_18. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -185,10 +221,16 @@ Each of the 1,270 rows is one player's 2018 season, and every `name` starts with
 
 Replace the code in that chunk so that it counts the players at each `position`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the players at each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -208,10 +250,16 @@ mlb_players_18 |>
 
 Replace the code in that chunk so that it shows the five players with the highest `OBP`, along with their `position` and `AB`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the five players with the highest OBP, along with their position and AB. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -232,10 +280,16 @@ The best on-base percentages in baseball belong to pitchers, each with an `OBP` 
 
 Replace the code in that chunk so that it keeps only the players with at least 100 at bats and counts them at each `position`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it keeps only the players with at least 100 at bats and counts them at each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -256,10 +310,16 @@ mlb_players_18 |>
 
 Replace the code in that chunk so that it keeps players with at least 100 at bats, drops pitchers and designated hitters, and combines the remaining positions into three groups: outfield (`LF`, `CF`, `RF`) as `OF`, infield (`1B`, `2B`, `3B`, `SS`) as `IF`, and catcher, `C`, in the order `OF`, `IF`, `C`. Store the result as `mlb`, and then count the players at each `position` of `mlb`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it keeps players with at least 100 at bats, drops pitchers and designated hitters, and combines the remaining positions into three groups: outfield (LF, CF, RF) as OF, infield (1B, 2B, 3B, SS) as IF, and catcher, C, in the order OF, IF, C. Store the result as mlb, and then count the players at each position of mlb. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -286,10 +346,16 @@ mlb |>
 
 Start a new chunk that calculates, for each `position` in `mlb`, the number of players and the mean and standard deviation of `OBP`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates, for each position in mlb, the number of players and the mean and standard deviation of OBP. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -312,10 +378,16 @@ Outfielders average 0.320, the chapter's point estimate of their mean, and the t
 
 Replace the code in that chunk with side-by-side box plots of `OBP` for each `position`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with side-by-side box plots of OBP for each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -336,10 +408,16 @@ The largest difference between the sample means is between the catcher and the o
 
 The chapter builds its randomization test on a second dataset. Start a new chunk that prints `classdata`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter builds its randomization test on a second dataset. Start a new chunk that prints classdata. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -358,10 +436,16 @@ Each of the 164 rows is one student, with a score, `m1`, and a `lecture` of `a`,
 
 Replace the code in that chunk so that it adds a variable `exam`, the `lecture` letter in upper case, and calculates, for each `exam`, the number of students and the mean, standard deviation, minimum, and maximum of `m1`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it adds a variable exam, the lecture letter in upper case, and calculates, for each exam, the number of students and the mean, standard deviation, minimum, and maximum of m1. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -387,10 +471,16 @@ Exam C averages 78.9, against 75.1 for A and 72.0 for B, and all three standard 
 
 Replace the code in that chunk so that it uses **infer** to calculate the F statistic for `m1` across the three values of `exam`. Store the result as `class_F` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the F statistic for m1 across the three values of exam. Store the result as class_F and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -414,10 +504,16 @@ The observed F is 3.48, the chapter's value. The *F statistic* is a ratio of how
 
 Below `class_F`, replace the line that prints it with code that shuffles the exams across the 164 scores once, as if the exam made no difference, and calculates the number of students and the mean score for each shuffled `exam`. Set a seed of 47 first, the one the chapter used. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Below class_F, replace the line that prints it with code that shuffles the exams across the 164 scores once, as if the exam made no difference, and calculates the number of students and the mean score for each shuffled exam. Set a seed of 47 first, the one the chapter used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -451,10 +547,16 @@ The shuffle keeps 58, 55, and 51 students per exam, but the means become 76.4, 7
 
 Change the shuffle so that, instead of the group means, it calculates the F statistic for the shuffled exams. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the shuffle so that, instead of the group means, it calculates the F statistic for the shuffled exams. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -484,10 +586,16 @@ Our shuffled F is 0.451, far below the observed 3.48, and yours will differ if y
 
 Change the code so that it shuffles the exams 1,000 times, calculating the F statistic for each shuffle, and stores the 1,000 values as `class_null`. Keep the seed of 47. Below that, calculate the minimum, mean, and maximum of the 1,000 F statistics. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it shuffles the exams 1,000 times, calculating the F statistic for each shuffle, and stores the 1,000 values as class_null. Keep the seed of 47. Below that, calculate the minimum, mean, and maximum of the 1,000 F statistics. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -522,10 +630,16 @@ The shuffled F statistics average 1.01 and never fall below zero, since F is a r
 
 Replace the summary at the bottom of that chunk with code that uses **infer** to calculate the p-value: the proportion of the 1,000 shuffled F statistics in `class_null` at least as large as `class_F`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary at the bottom of that chunk with code that uses infer to calculate the p-value: the proportion of the 1,000 shuffled F statistics in class_null at least as large as class_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -558,10 +672,16 @@ The p-value of the test is 0.036. At a discernibility level of 0.05, the p-value
 
 Replace the p-value with a histogram of the 1,000 shuffled F statistics in `class_null`, with a vertical line at the observed F in `class_F`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: batting-and-randomization-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the p-value with a histogram of the 1,000 shuffled F statistics in class_null, with a vertical line at the observed F in class_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -594,12 +714,18 @@ Unlike a difference in means, the shuffled F statistics do not center on zero: t
 
 ### Exercise 16
 
-Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Render.
+Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: batting-and-randomization-16
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -629,6 +755,7 @@ class_null |>
   geom_vline(xintercept = class_F$stat, linetype = "dashed") +
   scale_fill_manual(values = c("At least as large as observed" = "steelblue",
                                "Smaller than observed" = "gray70")) +
+  theme_minimal() +
   labs(title = "F Statistics in 1,000 Shuffles of Three Exams",
        subtitle = "If the exams were equally hard, only 3.6% of shuffles would reach the observed F of 3.48",
        x = "F Statistic",
@@ -644,12 +771,22 @@ When the null hypothesis is true, random variability that exists in nature somet
 
 ### Exercise 17
 
-Commit `analysis.qmd` with the message `"Test three exams by randomization"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test three exams by randomization
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: batting-and-randomization-17
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test three exams by randomization In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -671,10 +808,16 @@ As seen with many of the tests and statistics from previous sections, the random
 
 Start a new chunk that uses **infer** to calculate the F statistic for `OBP` across the three values of `position` in `mlb`. Store the result as `mlb_F` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses infer to calculate the F statistic for OBP across the three values of position in mlb. Store the result as mlb_F and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -699,10 +842,16 @@ F is MSG divided by MSE. The **mean square between groups** (MSG) adds up, over 
 
 Below `mlb_F`, replace the line that prints it with code that calculates MSG, MSE, and their ratio from the size, mean, and standard deviation of `OBP` for each `position`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "F is MSG divided by MSE. The mean square between groups (MSG) adds up, over the groups, each group's size times the squared distance between its mean and the overall mean, and divides by the number of groups minus 1. The mean square error (MSE) adds up, over the groups, each group's size minus 1 times its variance, and divides by the number of players minus the number of groups. Below mlb_F, replace the line that prints it with code that calculates MSG, MSE, and their ratio from the size, mean, and standard deviation of OBP for each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -733,10 +882,16 @@ If the null hypothesis is true and the conditions are met, F follows an **F dist
 
 Replace the MSG and MSE calculation with code that uses **infer** to calculate the p-value of `mlb_F` from that F distribution, not from shuffles. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "If the null hypothesis is true and the conditions are met, F follows an F distribution with two degrees of freedom: the number of groups minus 1, here 2, and the number of players minus the number of groups, here 426. Replace the MSG and MSE calculation with code that uses infer to calculate the p-value of mlb_F from that F distribution, not from shuffles. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -765,10 +920,16 @@ The p-value, 0.0066, is the small tail area above 5.08 of an F distribution with
 
 Replace the p-value with an ANOVA table for `OBP` by `position`, as a tidy tibble. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the p-value with an ANOVA table for OBP by position, as a tidy tibble. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -795,10 +956,16 @@ There are three conditions we must check for an ANOVA analysis: all observations
 
 Replace the ANOVA table with a histogram of `OBP` for each `position`, one panel per position, stacked vertically. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "There are three conditions we must check for an ANOVA analysis: all observations must be independent, the data in each group must be nearly normal (or each group must have reasonably large sample sizes), and the variance within each group must be approximately equal. Replace the ANOVA table with a histogram of OBP for each position, one panel per position, stacked vertically. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -824,10 +991,16 @@ All three histograms are roughly bell-shaped. Since each of the groups we are co
 
 Replace the histograms with code that calculates the standard deviation of `OBP` for each `position`, and then the ratio of the largest standard deviation to the smallest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the histograms with code that calculates the standard deviation of OBP for each position, and then the ratio of the largest standard deviation to the smallest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -852,10 +1025,16 @@ The largest standard deviation is only 1.12 times the smallest. The constant var
 
 Check the F distribution against a simulation. Replace the ratio with code that shuffles the positions across the 429 players 1,000 times, calculates the F statistic for each shuffle, and stores the 1,000 values as `mlb_null`. Set a seed of 47 first. Below that, use **infer** to calculate the p-value of `mlb_F` from `mlb_null`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Check the F distribution against a simulation. Replace the ratio with code that shuffles the positions across the 429 players 1,000 times, calculates the F statistic for each shuffle, and stores the 1,000 values as mlb_null. Set a seed of 47 first. Below that, use infer to calculate the p-value of mlb_F from mlb_null. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -886,10 +1065,16 @@ Only 5 of our 1,000 shuffles reached the observed 5.08, a p-value of 0.005, clos
 
 Replace the p-value with code that calculates the value that cuts off the top 5% of an F distribution with 2 and 426 degrees of freedom, and the proportion of the 1,000 shuffled F statistics in `mlb_null` above it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the p-value with code that calculates the value that cuts off the top 5% of an F distribution with 2 and 426 degrees of freedom, and the proportion of the 1,000 shuffled F statistics in mlb_null above it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -921,10 +1106,16 @@ The F distribution puts 5% of its area above 3.02, and 5.2% of our shuffles land
 
 Replace the proportion with a histogram of the 1,000 shuffled F statistics in `mlb_null`, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in `mlb_F`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-many-means-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the proportion with a histogram of the 1,000 shuffled F statistics in mlb_null, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in mlb_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -956,12 +1147,18 @@ The curve traces the bars from the tall first bin down the long right tail, so t
 
 ### Exercise 10
 
-Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Render.
+Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-many-means-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -987,6 +1184,7 @@ mlb_null |>
   stat_function(fun = df, args = list(df1 = 2, df2 = 426),
                 color = "steelblue", linewidth = 1) +
   geom_vline(xintercept = mlb_F$stat, linetype = "dashed") +
+  theme_minimal() +
   labs(title = "On-Base Percentage by Position: Shuffles and the F Distribution",
        subtitle = "Both put the observed F of 5.08 in the far tail: position matters (p = 0.007)",
        x = "F Statistic",
@@ -1000,12 +1198,22 @@ The ANOVA test does not provide a mechanism for knowing *which* group is driving
 
 ### Exercise 11
 
-Commit `analysis.qmd` with the message `"Test on-base percentage by position with ANOVA"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test on-base percentage by position with ANOVA
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-many-means-11
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test on-base percentage by position with ANOVA In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -1034,15 +1242,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-comparing-many-means/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/comparing-many-means/blob/main/analysis.qmd`.
 
 ###
 
@@ -1056,15 +1270,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-comparing-many-means/`.
+Your answer should look like `https://your-github-username.github.io/comparing-many-means/`.
 
 ###
 

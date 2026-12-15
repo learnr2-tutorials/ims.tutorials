@@ -53,36 +53,14 @@ a reason here.
   a three-exercise cache arc. Students learned caching before these tutorials, and the
   focus here is statistics, so no tutorial caches a chunk, adds `analysis_cache` to
   `.gitignore`, or has a clean-up exercise that exists only to prepare for caching.
-- **The question text carries the whole evidence instruction.** The base guide (§3,
-  *The canonical question shape*) puts the evidence line ("In the R Terminal, run
-  `show_file("analysis.qmd")`. CP/CR.") in the prose and repeats it in `question()`
-  with `show_text = FALSE`. Here the prose states only the goal, and the question
-  prints its own text (see *How the base guide maps onto learnr2*). *Not yet
-  resolved.*
 - **Answer chunks are labeled `-test`, not `-answer`.** The base guide (§6, *Code
   chunk conventions*) uses `section-name-N-answer`. The suffix is cosmetic, and only
   a question's label keys a student's saved answer, so the existing tutorials keep
   `-test` rather than churn.
-- **Non-live answers to `show_file()` are four-backtick `{verbatim}` blocks.** The
-  base guide (§6, *Displaying code verbatim*) shows a chunk's inner lines in a
-  ```` ```{.output} ```` block and saves `{verbatim}` for content with fences. *Not
-  yet resolved.*
 - **Student downloads come from `inst/extdata/`.** The base guide (§6, *Data
   handling*) points download URLs at `inst/tutorials/<name>/data/`. Here each file
   lives in `inst/extdata/`, with an identical copy in the tutorial's `data/`, so
   renaming a tutorial never breaks a URL (see *Renaming tutorials*).
-- **The work repo is named after the title, not the directory.** The base guide (§4,
-  *Introduction exercises*) names it after the tutorial's id. Here Chapter 7's
-  directory is `linear-regression-single` but its repo is
-  `linear-regression-with-a-single-predictor` (see *Repo names derive from tutorial
-  titles*). *Not yet resolved.*
-- **Commit messages are inline.** The base guide (§5, *Submission evidence*) gives
-  the message in a ```` ```default ```` block. Here it is inline: Commit
-  `analysis.qmd` with the message `"Analyze the stent experiment"` and push. *Not
-  yet resolved.*
-- **Plots use ggplot2's default theme.** The style rules (§6, *Style*) ask for
-  `theme_minimal()` or `theme_classic()`. No answer chunk sets either, and no prompt
-  asks for one. *Not yet resolved.*
 - **Not yet done: alt text on our plots.** The style rules (§6, *Alt text*) ask for
   `#| fig-alt:` on every plot chunk. Our answer chunks have none. Book figures do
   carry a `fig-alt`.
@@ -196,14 +174,15 @@ exercise chunks), so do not copy their structure.
 - **Each chapter gets exactly one tutorial**, in the book's order. Its directory is a
   slug of the chapter title, with no chapter-number prefix, and its title is the
   chapter title in Title Case: Chapter 1, "Hello data," is `hello-data`, titled
-  "Hello Data," with work repo `hello-data`. Its place in the list comes from the
+  "Hello Data." The work repo is named after the directory, per the base guide (§4,
+  *Introduction exercises*). Its place in the list comes from the
   chapter number, set in the YAML header as `learnr2:` / `ordering: <chapter>`
   (Chapter 1 sets `ordering: 1`). Shorten the slug when the full one would
   push a package path past 100 bytes, the limit for portable tarballs, which R CMD
   check flags as a NOTE. In practice keep the directory name to 33 characters or
   fewer: Chapter 7 is `linear-regression-single` and Chapter 8 is
-  `linear-regression-multiple`. Only the directory is shortened; the title and the
-  work repo still come from the full chapter title.
+  `linear-regression-multiple`, and so are their work repos. The title still comes from
+  the full chapter title.
 - **60 minutes or less**, which generally means **around 40 questions**. A chapter with
   more material than that gets its most important ideas, not all of them.
 - **At most two topics.** Per the *Tutorials in the Age of AI* article (see the base
@@ -236,6 +215,8 @@ exercise chunks), so do not copy their structure.
   and "In the next chapter" becomes "In the next tutorial." A reference to a figure
   or a numbered chapter is reworded the same way, or cut. The Applications chapters
   have no Chapter review, so their tutorials have no such paragraph.
+- **Final plots use `theme_minimal()` and maps `theme_void()`**, per the style rules
+  (§6, *Style*), and the improvement exercise's prompt asks for that theme.
 - **Simulation uses infer.** Part 4 teaches inference by randomization and the
   bootstrap before the mathematical model. Our answer chunks simulate with
   **[infer](https://infer.netlify.app/)**, whose verbs (specify, hypothesize,
@@ -291,19 +272,15 @@ everything in this file; copy its patterns.
   *Summary exercises*, the Summary's first exercise is a final render, commit and
   push, answered with the URL of `analysis.qmd` on GitHub, and there is no separate
   repo-URL exercise.
-- **Questions** are `type = "reflection"`, which locks the answer once submitted, and
-  the question's text carries the whole instruction:
-  `learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")`.
-  This follows learnr2's "submit once, then locked" rule: we show our answer right
-  after the student's, and an editable box invites copying ours back in. Question text
-  is plain text, so commands in it have no backticks; quote the R string with single
-  quotes when the command contains double quotes. The exercise's prose above the chunk
-  states the goal ("Render."), and the question says what to run and paste. Help-page
-  questions put the whole instruction in the text ("In the R Terminal, run ?mlb. Copy
-  and paste the Description."), and URL questions are just "Paste the URL of your
-  published page." URL questions and the minutes question at the end use
-  `type = "reflection_editable"`, per the base guide (§3, *Question types*). learnr2 disables each Continue button until every
-  question above it is submitted.
+- **Questions follow the base guide's canonical shape** (§3). The prompt is prose
+  above the chunk and ends with the evidence line in its own paragraph, such as: In
+  the R Terminal, run `show_file("analysis.qmd")`. CP/CR. The `question()` call
+  carries a plain-text copy of both (no backticks or Markdown) with
+  `type = "reflection"` and `show_text = FALSE`, so the downloaded answers show what
+  was asked. A help-page exercise's evidence line is the whole prompt ("In the R
+  Terminal, run `?mlb`. Copy and paste the Description."). URL questions and the
+  minutes question use `type = "reflection_editable"` (§3, *Question types*). learnr2
+  disables each Continue button until every question above it is submitted.
 - **Pacing.** learnr2 gates every `##`/`###` section behind a Continue button, and a
   bare `###` line renders as an empty section, so the base guide's two `###` dividers
   (question → our answer → knowledge drop) work unchanged. `toc-depth: 2` keeps the
@@ -322,9 +299,9 @@ everything in this file; copy its patterns.
   and `quarto publish`); something to type with no language, like a URL to download,
   is tagged `default`; anything the student compares against (an `ls` listing, a help
   page excerpt, the `.gitignore` answer, a `git log`) is tagged `{.output}`. Our
-  answer for a `show_file()` question that is not a live chunk (the setup chunk, a
-  cleaned-up cached chunk) goes in a four-backtick
-  ````` ````{verbatim} ````` block, which shows chunk fences without running them.
+  answer for a `show_file()` question that is not a live chunk (the setup chunk) is
+  the chunk's inner lines in a ```` ```{.output} ```` block, per the base guide (§6,
+  *Displaying code verbatim*).
   Never a bare ```` ``` ```` fence, and never `<pre><code>` with `&#96;` entities.
 - **No install exercises.** Every package a tutorial uses, including the book's data
   packages (**openintro**, **usdata**, and others), goes in `Suggests` in DESCRIPTION.
@@ -377,15 +354,14 @@ Terminal."
 directory, a space, and a dollar sign: `hello-data $`. Never GitHub's stock long prompt,
 never a bare `$`. The home directory is `/home/rstudio` (prompt `~ $`).
 
-### Repo names derive from tutorial titles
+### Repo names are directory names
 
-Every tutorial uses its own work repo, named after its **title**: lowercase, with
-each run of spaces and other non-alphanumeric characters collapsed to a single dash
-("Hello Data" → `hello-data`, "Applications: Data" → `applications-data`). When a
-title changes, update the repo-name instruction, every prompt line, and every URL
-(`github.com/<user>/<name>`, `<user>.github.io/<name>/`). Do not change the
-directory name, `.qmd` file name, or chunk labels (a `question()` chunk's label is the
-key for the student's saved answer). A title must never map to `codespace-starter`.
+Every tutorial uses its own work repo, named after its **directory**, per the base
+guide (§4, *Introduction exercises*): Chapter 7's repo is `linear-regression-single`.
+The name appears in the repo-name instruction, the data-directory prompt, and the
+example URLs (`github.com/<user>/<name>`, `<user>.github.io/<name>/`), so renaming a
+directory changes all of them (see *Renaming tutorials*). A directory must never be
+named `codespace-starter`.
 
 ### Refer to tutorials by title, not number
 
@@ -411,6 +387,8 @@ Renaming a directory fans out:
    `R/ims.tutorials-package.R` (run `devtools::document()` after), and this file.
 4. The `.qmd` file name and the `filename_prefix` of `download_answers_button()` —
    both **must always equal the directory name.**
+5. The work repo's name, which is the directory name: the repo-name instruction,
+   the data-directory prompt, and the example URLs in the Summary.
 
 NEWS.md entries are historical records — never retro-renumber them.
 

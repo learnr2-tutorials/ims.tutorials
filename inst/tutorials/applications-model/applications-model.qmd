@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named applications-model. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Applications: Model\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ In this case study we'll formalize the process of determining the listing price 
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The **tidyverse** gives us **dplyr** for summaries and **ggplot2** for scatterpl
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(broom)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ The chapter first looks at the variables one at a time, asking which is most clo
 
 Add a chunk that prints `duke_forest`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints duke_forest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 98 rows is one house, scraped from a Zillow listing. House prices ar
 
 Replace the code in that chunk so that it keeps only the seven variables the chapter models: `price`, `bed`, `bath`, `area`, `year_built`, `cooling`, and `lot`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it keeps only the seven variables the chapter models: price, bed, bath, area, year_built, cooling, and lot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -183,10 +219,16 @@ duke_forest |>
 
 Replace the code in that chunk so that it calculates the number of houses and the mean `price` for each value of `cooling`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of houses and the mean price for each value of cooling. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -206,10 +248,16 @@ The 45 houses with central air sold for about \$94,000 more on average than the 
 
 Replace the code in that chunk so that it calculates the correlation between `price` and each of the five numerical predictors: `bed`, `bath`, `area`, `year_built`, and `lot`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the correlation between price and each of the five numerical predictors: bed, bath, area, year_built, and lot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -229,10 +277,16 @@ Four correlations came back, but `lot` is `NA`. One missing value in a column is
 
 Replace the code in that chunk so that it shows every house whose `lot` is missing, with its `address`, `price`, `area`, `year_built`, `heating`, `lot`, and `hoa`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows every house whose lot is missing, with its address, price, area, year_built, heating, lot, and hoa. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -253,10 +307,16 @@ Only one house, 1217 Birchbark Rd, lacks a lot size. It is also the newest house
 
 Replace the code in that chunk so that it calculates the five correlations with `price` again, this time ignoring the missing value. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the five correlations with price again, this time ignoring the missing value. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -277,10 +337,16 @@ All of the variables seem to be positively associated with price (higher values 
 
 Replace the code in that chunk with a scatterplot of `price` against `area`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a scatterplot of price against area. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -301,10 +367,16 @@ Recall that the correlation coefficient is very sensitive to outliers, so it is 
 
 Replace the code in that chunk so that it shows the five cheapest houses, with their `address`, `price`, `area`, `bed`, and `bath`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the five cheapest houses, with their address, price, area, bed, and bath. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -326,10 +398,16 @@ duke_forest |>
 
 Start a new chunk that fits a linear model of `price` on `area`, saves it as `price_area`, and shows its two coefficients, without any other columns. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that fits a linear model of price on area, saves it as price_area, and shows its two coefficients, without any other columns. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -352,10 +430,16 @@ The fitted line is predicted price = 116,652 + 159 × area. For each additional 
 
 Replace the coefficients in that chunk with the model's R-squared, its adjusted R-squared, and the number of houses it used. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the coefficients in that chunk with the model's R-squared, its adjusted R-squared, and the number of houses it used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -378,10 +462,16 @@ Area alone accounts for about 45% of the variability in price across all 98 hous
 
 Replace the fit statistics in that chunk with a table of every house's `address`, `price`, `area`, fitted value, and residual, sorted from the most negative residual. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the fit statistics in that chunk with a table of every house's address, price, area, fitted value, and residual, sorted from the most negative residual. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -405,10 +495,16 @@ The residuals from the linear model can be used to assess whether a linear model
 
 Start a new chunk with a residual plot for `price_area`: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-area-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a residual plot for price_area: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -429,12 +525,18 @@ The residual plot shows that the relationship between `area` and `price` of a ho
 
 ### Exercise 13
 
-Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Render.
+Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: modeling-price-with-area-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -449,6 +551,7 @@ price_area |>
   geom_hline(yintercept = 0, linetype = "dashed") +
   scale_x_continuous(labels = scales::label_dollar(scale = 1 / 1000, suffix = "K")) +
   scale_y_continuous(labels = scales::label_dollar(scale = 1 / 1000, suffix = "K")) +
+  theme_minimal() +
   labs(title = "Residuals from Modeling Price with Area",
        subtitle = "Errors grow for pricier homes, and one house sold for $802K less than predicted",
        x = "Predicted Sale Price",
@@ -462,12 +565,22 @@ The large residuals indicate potential outliers or increasing variability, eithe
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Model price with area"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model price with area
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: modeling-price-with-area-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model price with area In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -489,10 +602,16 @@ It seems as though the predictions of home price might be more accurate if more 
 
 Start a new chunk that fits a linear model of `price` on all six predictors, `area`, `bed`, `bath`, `year_built`, `cooling`, and `lot`, saves it as `price_full`, and shows its coefficients, without any other columns. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that fits a linear model of price on all six predictors, area, bed, bath, year_built, cooling, and lot, saves it as price_full, and shows its coefficients, without any other columns. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -516,10 +635,16 @@ price_full |>
 
 Replace the coefficients in that chunk with the model's R-squared, its adjusted R-squared, and the number of houses it used. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the coefficients in that chunk with the model's R-squared, its adjusted R-squared, and the number of houses it used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -543,10 +668,16 @@ The model used 97 houses, not 98: it silently dropped 1217 Birchbark Rd, the hou
 
 The full model gives `bed` a negative coefficient, as if each extra bedroom lowered the price by \$13,692. Replace the code in that chunk so that it calculates the correlation between `area` and `bed`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The full model gives bed a negative coefficient, as if each extra bedroom lowered the price by \\$13,692. Replace the code in that chunk so that it calculates the correlation between area and bed. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -566,10 +697,16 @@ Bigger houses have more bedrooms, with a correlation of 0.568. With `area` inclu
 
 A friend suggests that maybe you do not need all six variables to have a good model for `price`. Replace the code in that chunk with a table of six models, each leaving out one of the six predictors, showing which predictor was left out and that model's adjusted R-squared. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "A friend suggests that maybe you do not need all six variables to have a good model for price. Replace the code in that chunk with a table of six models, each leaving out one of the six predictors, showing which predictor was left out and that model's adjusted R-squared. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -595,10 +732,16 @@ In this first step of *backward elimination*, leaving out `bed` gives 0.593, hig
 
 Repeat the last step, starting from the five predictors left after dropping `bed`: build a table of five models, each leaving out one more predictor, with that model's adjusted R-squared. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Repeat the last step, starting from the five predictors left after dropping bed: build a table of five models, each leaving out one more predictor, with that model's adjusted R-squared. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -624,10 +767,16 @@ Every value is below 0.593. None of these models lead to an improvement in adjus
 
 Replace the code in that chunk so that it fits the model with every predictor except `bed`, saves it as `price_final`, and shows its coefficients, without any other columns. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it fits the model with every predictor except bed, saves it as price_final, and shows its coefficients, without any other columns. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -651,10 +800,16 @@ Holding the other predictors constant, each square foot now adds \$99, down from
 
 Replace the coefficients in that chunk with the model's R-squared, its adjusted R-squared, and the number of houses it used. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the coefficients in that chunk with the model's R-squared, its adjusted R-squared, and the number of houses it used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -678,10 +833,16 @@ Dropping `bed` lowered R-squared slightly, from 0.615 to 0.614, but raised adjus
 
 Replace the fit statistics in that chunk with `price_final`'s predicted price for the chapter's example house: 1,803 square feet, 2.5 bathrooms, built in 1941, with central air, on 0.145 acres. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the fit statistics in that chunk with price_final's predicted price for the chapter's example house: 1,803 square feet, 2.5 bathrooms, built in 1941, with central air, on 0.145 acres. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -705,10 +866,16 @@ The model predicts \$298,152 (the book's \$297,570 uses rounded coefficients). I
 
 Replace the prediction in that chunk with a residual plot for `price_final`: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modeling-price-with-multiple-variables-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the prediction in that chunk with a residual plot for price_final: residuals on the y-axis, fitted values on the x-axis, and a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -732,12 +899,18 @@ There is one extreme outlier, a house whose actual sale price is a lot lower tha
 
 ### Exercise 10
 
-Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Render.
+Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: modeling-price-with-multiple-variables-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -755,6 +928,7 @@ price_final |>
   geom_hline(yintercept = 0, linetype = "dashed") +
   scale_x_continuous(labels = scales::label_dollar(scale = 1 / 1000, suffix = "K")) +
   scale_y_continuous(labels = scales::label_dollar(scale = 1 / 1000, suffix = "K")) +
+  theme_minimal() +
   labs(title = "Residuals from Modeling Price with Five Predictors",
        subtitle = "Errors still grow for pricier homes, and one house sold for $714K less than predicted",
        x = "Predicted Sale Price",
@@ -768,12 +942,22 @@ The five-predictor model fits better than area alone, but the residuals are stil
 
 ### Exercise 11
 
-Commit `analysis.qmd` with the message `"Model price with multiple variables"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model price with multiple variables
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: modeling-price-with-multiple-variables-11
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model price with multiple variables In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -800,10 +984,16 @@ Many sentences in this tutorial come from the chapter, used under the book's [CC
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -822,10 +1012,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

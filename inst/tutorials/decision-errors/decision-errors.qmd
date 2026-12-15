@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named decision-errors. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Decision Errors\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ Hypothesis tests are not flawless. Just think of the court system: innocent peop
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ What distinguishes statistical hypothesis tests from a court system is that our 
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ In a hypothesis test, there are two competing hypotheses: the null and the alter
 
 Add a chunk that prints `cpr`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints cpr. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 90 rows is one patient, randomly assigned to either receive a blood 
 
 Replace the code in that chunk so that it counts the patients by `group` and `outcome`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the patients by group and outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -183,10 +219,16 @@ There were 50 patients in the experiment who did not receive a blood thinner and
 
 Replace the code in that chunk so that it calculates the number of patients and the survival rate in each `group`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of patients and the survival rate in each group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -208,10 +250,16 @@ The survival rates are 22% (11 of 50) without a blood thinner and 35% (14 of 40)
 
 Replace the code in that chunk so that it uses **infer** to calculate the observed difference in the proportion who survived, treatment minus control. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the observed difference in the proportion who survived, treatment minus control. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -232,10 +280,16 @@ According to the point estimate, for patients who have undergone CPR outside of 
 
 Replace the code in that chunk so that it builds a null distribution: shuffle the `group` labels 1,000 times, assuming blood thinners have no effect on survival, and calculate the difference in survival proportions, treatment minus control, for each shuffle. Use a seed of 47. Save the result as `cpr_null` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it builds a null distribution: shuffle the group labels 1,000 times, assuming blood thinners have no effect on survival, and calculate the difference in survival proportions, treatment minus control, for each shuffle. Use a seed of 47. Save the result as cpr_null and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -261,10 +315,16 @@ By randomly assigning each of the patient's files to a "simulated treatment" or 
 
 Replace the line that prints `cpr_null` with code that counts how many times each value of `stat` appears. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints cpr_null with code that counts how many times each value of stat appears. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -284,10 +344,16 @@ With only 25 survivors to shuffle, the 1,000 differences take just 15 values. Th
 
 Replace the counting code with code that calculates the proportion of the 1,000 differences that are greater than or equal to the observed difference, 0.13. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the counting code with code that calculates the proportion of the 1,000 differences that are greater than or equal to the observed difference, 0.13. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -307,10 +373,16 @@ The answer, 0.051, should be 0.135, from the count you just made. The 84 differe
 
 Change the code that builds `cpr_null` so that it rounds each difference to three decimal places, as the chapter's own code does. Keep calculating the proportion at or above 0.13. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code that builds cpr_null so that it rounds each difference to three decimal places, as the chapter's own code does. Keep calculating the proportion at or above 0.13. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -338,10 +410,16 @@ Our right tail is 0.135, close to the chapter's 0.131. However, contrary to how 
 
 Start a new chunk that uses `cpr_null` to calculate the proportion of differences at or above 0.13, the proportion at or below -0.13, and the two-sided p-value: the right tail doubled. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses cpr_null to calculate the proportion of differences at or above 0.13, the proportion at or below -0.13, and the two-sided p-value: the right tail doubled. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -363,10 +441,16 @@ Any differences less than or equal to -0.13 would also provide equally strong ev
 
 Replace the code in that chunk so that it uses **infer** to calculate the two-sided p-value of the observed difference against `cpr_null`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the two-sided p-value of the observed difference against cpr_null. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -386,10 +470,16 @@ cpr_null |>
 
 Replace the code in that chunk with a small table of three discernibility levels, 0.01, 0.05, and 0.10, the two-sided p-value of 0.27, and the decision at each level: reject the null hypothesis if the p-value is at or below the level, and fail to reject it otherwise. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a small table of three discernibility levels, 0.01, 0.05, and 0.10, the two-sided p-value of 0.27, and the decision at each level: reject the null hypothesis if the p-value is at or below the level, and fail to reject it otherwise. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -412,10 +502,16 @@ The *discernibility level* provides the cutoff for the p-value which will lead t
 
 Replace the code in that chunk with a histogram of the 1,000 differences in `cpr_null`, one bar for each value, with the bars at least as far from zero as 0.13, in either direction, in a different color. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: two-sided-hypotheses-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the 1,000 differences in cpr_null, one bar for each value, with the bars at least as far from zero as 0.13, in either direction, in a different color. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -435,12 +531,18 @@ A *Type II error* is failing to reject the null hypothesis when the alternative 
 
 ### Exercise 13
 
-Improve the plot. Color the extreme bars red and the others gray, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Render.
+Improve the plot. Color the extreme bars red and the others gray, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: two-sided-hypotheses-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Color the extreme bars red and the others gray, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -455,6 +557,7 @@ cpr_null |>
   geom_histogram(binwidth = 0.045, center = 0.04) +
   scale_fill_manual(values = c("At least 0.13 from zero" = "firebrick",
                                "Closer to zero" = "gray60")) +
+  theme_minimal() +
   labs(title = "Survival Differences When Blood Thinners Have No Effect",
        subtitle = "Two-sided p-value of 0.27: chance alone often gives a difference as large as the observed 0.13",
        x = "Difference in Survival Rate (Treatment - Control)",
@@ -470,12 +573,22 @@ These two shaded tails provide a visual representation of the p-value for a two-
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Test blood thinners with a two-sided test"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test blood thinners with a two-sided test
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: two-sided-hypotheses-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test blood thinners with a two-sided test In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -497,10 +610,16 @@ Choosing a discernibility level for a test is important in many contexts, and th
 
 Start a new chunk that simulates 1,000 new studies in a world where blood thinners have no effect on survival: shuffle the `group` labels of `cpr` 1,000 more times, with a seed of 14, and calculate the difference in survival proportions, treatment minus control, rounded to three decimal places, for each. Print the result. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that simulates 1,000 new studies in a world where blood thinners have no effect on survival: shuffle the group labels of cpr 1,000 more times, with a seed of 14, and calculate the difference in survival proportions, treatment minus control, rounded to three decimal places, for each. Print the result. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -525,10 +644,16 @@ Each row is a study whose null hypothesis is true, since the shuffle breaks any 
 
 Add a column with each study's two-sided p-value against `cpr_null`: the proportion of `cpr_null` differences at least as large as the study's difference, or the proportion at least as small, whichever is smaller, doubled. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with each study's two-sided p-value against cpr_null: the proportion of cpr_null differences at least as large as the study's difference, or the proportion at least as small, whichever is smaller, doubled. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -555,10 +680,16 @@ Studies with a difference of -0.005 get a p-value of 1.16, because doubling a ta
 
 Cap each p-value at 1. Then, instead of printing the studies, calculate the proportion of the 1,000 studies whose p-value is at or below 0.05. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Cap each p-value at 1. Then, instead of printing the studies, calculate the proportion of the 1,000 studies whose p-value is at or below 0.05. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -587,10 +718,16 @@ Only 18 of the 1,000 true-null studies, 1.8%, rejected the null hypothesis, our 
 
 Replace the single proportion with three: the proportion of studies that reject the null hypothesis at discernibility levels of 0.01, 0.05, and 0.10. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the single proportion with three: the proportion of studies that reject the null hypothesis at discernibility levels of 0.01, 0.05, and 0.10. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -621,10 +758,16 @@ The Type I error rate rises with the discernibility level, from 0.2% to 1.8% to 
 
 Suppose each study instead picked whichever one-sided test matched the direction of its own data, so its p-value is the smaller tail, not doubled. Replace the three proportions with two: the proportion of studies that reject at 0.05 with the two-sided p-value, and the proportion that reject at 0.05 with this one-sided p-value. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Suppose each study instead picked whichever one-sided test matched the direction of its own data, so its p-value is the smaller tail, not doubled. Replace the three proportions with two: the proportion of studies that reject at 0.05 with the two-sided p-value, and the proportion that reject at 0.05 with this one-sided p-value. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -656,10 +799,16 @@ Choosing the direction after seeing the data more than doubles the Type I error 
 
 Replace the code in that chunk so that it simulates 1,000 studies in a world where blood thinners do raise survival from 22% to 35%: resample the 90 patients of `cpr` with replacement 1,000 times, with a seed of 14, and calculate each resample's difference in survival proportions, treatment minus control, rounded to three decimal places. Print the result. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it simulates 1,000 studies in a world where blood thinners do raise survival from 22% to 35%: resample the 90 patients of cpr with replacement 1,000 times, with a seed of 14, and calculate each resample's difference in survival proportions, treatment minus control, rounded to three decimal places. Print the result. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -683,10 +832,16 @@ These bootstrap resamples are studies in which the alternative hypothesis is tru
 
 Add each study's two-sided p-value against `cpr_null`, calculated and capped at 1 exactly as before. Then, instead of printing the studies, calculate the proportion of them that reject the null hypothesis at 0.05. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add each study's two-sided p-value against cpr_null, calculated and capped at 1 exactly as before. Then, instead of printing the studies, calculate the proportion of them that reject the null hypothesis at 0.05. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -714,10 +869,16 @@ The *power* of the test is the probability of rejecting the null claim when the 
 
 Replace the single proportion with three: the power at discernibility levels of 0.01, 0.05, and 0.10. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the single proportion with three: the power at discernibility levels of 0.01, 0.05, and 0.10. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -747,10 +908,16 @@ Dropping the level from 0.05 to 0.01 cuts the Type I error rate, but it also cut
 
 Replace the code in that chunk so that it calculates the power at 0.05 for studies with the same survival rates but 1 to 8 times as many patients, from 90 to 720, by stacking copies of `cpr`. For each size, build a new null distribution of 1,000 shuffles and 1,000 new resampled studies, round the differences to four decimal places, and calculate two-sided p-values as before. Use a seed of 14. Show a table of the number of patients and the power. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the power at 0.05 for studies with the same survival rates but 1 to 8 times as many patients, from 90 to 720, by stacking copies of cpr. For each size, build a new null distribution of 1,000 shuffles and 1,000 new resampled studies, round the differences to four decimal places, and calculate two-sided p-values as before. Use a seed of 14. Show a table of the number of patients and the power. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -791,10 +958,16 @@ Power climbs from 0.335 with 90 patients (a fresh simulation, so not 0.308) to 0
 
 Replace the table with a plot of power against the number of patients, with a line and a point for each sample size. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: type-i-error-rate-and-power-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the table with a plot of power against the number of patients, with a line and a point for each sample size. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -816,12 +989,18 @@ The curve rises steeply at first and then flattens as it nears 1, so each extra 
 
 ### Exercise 11
 
-Improve the plot. Show the y-axis as percentages from 0 to 100%, add a dashed line at the 5% discernibility level, label each point with its power, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the source. Render.
+Improve the plot. Show the y-axis as percentages from 0 to 100%, add a dashed line at the 5% discernibility level, label each point with its power, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: type-i-error-rate-and-power-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Show the y-axis as percentages from 0 to 100%, add a dashed line at the 5% discernibility level, label each point with its power, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -842,6 +1021,7 @@ tibble(patients = 90 * 1:8) |>
             vjust = -1) +
   scale_x_continuous(breaks = 90 * 1:8) +
   scale_y_continuous(labels = scales::label_percent(), limits = c(0, 1.05)) +
+  theme_minimal() +
   labs(title = "Power to Detect a 13-Point Gain in Survival",
        subtitle = "A 90-patient study like the CPR trial detects the gain only about a third of the time",
        x = "Number of Patients",
@@ -855,12 +1035,22 @@ A good power analysis is a vital preliminary step to any study as it will inform
 
 ### Exercise 12
 
-Commit `analysis.qmd` with the message `"Simulate Type I error rate and power"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Simulate Type I error rate and power
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: type-i-error-rate-and-power-12
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Simulate Type I error rate and power In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -889,10 +1079,16 @@ Many sentences in this tutorial, and its figure, come from the chapter, used und
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -911,10 +1107,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

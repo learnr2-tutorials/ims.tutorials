@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named hello-data. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Hello Data\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ Statistics is the study of how best to collect, analyze, and draw conclusions fr
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The **tidyverse** is a family of packages for importing, reshaping, summarizing,
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[usdata](https://openintrostat.github.io/usdata/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add usdata to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(usdata)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ Stents are small mesh tubes placed inside narrow or weak arteries. Researchers e
 
 Add a chunk that prints `stent365`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints stent365. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -158,10 +188,16 @@ Each row is one patient: `group` records whether they received a stent, and `out
 
 ### Exercise 2
 
+In the R Terminal, run `?stent365`. Copy and paste the Description and the Source sections.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-2
 #| echo: false
-learnr2::question("In the R Terminal, run ?stent365. Copy and paste the Description and the Source sections.", type = "reflection")
+learnr2::question(
+  "In the R Terminal, run ?stent365. Copy and paste the Description and the Source sections.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -189,10 +225,16 @@ The help page is wrong: results were measured 30 and 365 days after each patient
 
 Replace the code in that chunk so that it counts the number of patients in each `group`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the number of patients in each group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -212,10 +254,16 @@ Researchers randomly assigned 224 patients to the treatment group, who received 
 
 Replace the code in that chunk so that it counts patients by both `group` and `outcome`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts patients by both group and outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -235,10 +283,16 @@ stent365 |>
 
 Replace the code in that chunk so that it calculates, for each `group`, the proportion of patients who had a stroke. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each group, the proportion of patients who had a stroke. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -259,10 +313,16 @@ A *summary statistic* is a single number summarizing data from a sample. The tre
 
 The study also recorded outcomes 30 days after enrollment, in `stent30`. Start a new chunk that stacks `stent30` and `stent365` into one tibble named `stent`, with a `time` column recording `"30 days"` or `"365 days"`. In the same chunk, calculate the proportion of patients who had a stroke for each combination of `time` and `group`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The study also recorded outcomes 30 days after enrollment, in stent30. Start a new chunk that stacks stent30 and stent365 into one tibble named stent, with a time column recording \"30 days\" or \"365 days\". In the same chunk, calculate the proportion of patients who had a stroke for each combination of time and group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -285,10 +345,16 @@ Within 30 days, 14.7% of the treatment group had a stroke, against 5.7% of the c
 
 Replace the summary in that chunk with a bar chart of the proportion of patients who had a stroke, by `group`, with one panel for each `time`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary in that chunk with a bar chart of the proportion of patients who had a stroke, by group, with one panel for each time. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -310,12 +376,18 @@ The treatment bar is taller in both panels, the opposite of what doctors expecte
 
 ### Exercise 8
 
-Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Render.
+Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -333,6 +405,7 @@ stent |>
             vjust = -0.5) +
   facet_wrap(~ time) +
   scale_y_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Stroke Rates in the Stent Experiment",
        subtitle = "Patients who received a stent had more strokes, not fewer",
        x = "Group",
@@ -346,12 +419,22 @@ Do not generalize the results of this study to all patients and all stents. The 
 
 ### Exercise 9
 
-Commit `analysis.qmd` with the message `"Analyze the stent experiment"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Analyze the stent experiment
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-9
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Analyze the stent experiment In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -373,10 +456,16 @@ Effective presentation and description of data is a first step in most analyses.
 
 Start a new chunk that prints `loan50`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints loan50. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -395,10 +484,16 @@ Each row in the table represents a single loan, made through Lending Club, a pee
 
 Replace the code in that chunk so that it prints the names of all 18 variables. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints the names of all 18 variables. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -417,10 +512,16 @@ The formal name for a row is a *case*, *observation*, or *unit of observation*, 
 
 Replace the code in that chunk so that it keeps only `loan_amount`, `interest_rate`, `term`, `grade`, `state`, `total_income`, and `homeownership`, and shows the type and first few values of each. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it keeps only loan_amount, interest_rate, term, grade, state, total_income, and homeownership, and shows the type and first few values of each. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -441,10 +542,16 @@ The first loan is for $22,000 at 10.90% interest, to a borrower in New Jersey wi
 
 Replace the code in that chunk so that it calculates the mean and the median of `interest_rate`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the mean and the median of interest_rate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -465,10 +572,16 @@ A variable is *numerical* when it is sensible to add, subtract, or take averages
 
 Replace the code in that chunk so that it counts the loans from each `state`, from most to fewest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the loans from each state, from most to fewest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -488,10 +601,16 @@ You can count states but not average them, which makes `state` a *categorical* v
 
 Replace the code in that chunk so that it counts the loans in each `grade`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the loans in each grade. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -511,10 +630,16 @@ Grade B is the most common, with 19 loans. Grades run from A through G and repre
 
 Replace the code in that chunk so that it prints the levels of `grade`: every value it is allowed to take, not just the ones that appear. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints the levels of grade: every value it is allowed to take, not just the ones that appear. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -533,10 +658,16 @@ levels(loan50$grade)
 
 Replace the code in that chunk so that it counts the loans with each `term`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the loans with each term. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -558,10 +689,16 @@ loan50 |>
 
 Start a new chunk that prints `county`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints county. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -580,10 +717,16 @@ Each of the 3,142 rows is a county, described by 15 variables covering populatio
 
 Replace the code in that chunk so that it counts the missing values in each column of `county`, with one row per column. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the missing values in each column of county, with one row per column. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -604,10 +747,16 @@ No column is missing more than three values except `smoking_ban`, which is missi
 
 Replace the code in that chunk so that it counts the counties with each value of `smoking_ban`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the counties with each value of smoking_ban. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -627,10 +776,16 @@ The help page lists none, partial, and comprehensive, but no county is comprehen
 
 Replace the code in that chunk so that it counts the counties with each value of `median_edu`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the counties with each value of median_edu. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -650,10 +805,16 @@ county |>
 
 Replace the code in that chunk so that it keeps `name`, `state`, `homeownership`, `multi_unit`, `pop_change`, and `median_hh_income`, drops every county with a missing value in any of them, and stores the result as `county_clean`. Print `county_clean`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it keeps name, state, homeownership, multi_unit, pop_change, and median_hh_income, drops every county with a missing value in any of them, and stores the result as county_clean. Print county_clean. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -674,12 +835,18 @@ county_clean
 
 ### Exercise 14
 
-`homeownership` is the percent of homes occupied by their owners, and `multi_unit` is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of `homeownership` against `multi_unit`, using `county_clean`. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Render.
+`homeownership` is the percent of homes occupied by their owners, and `multi_unit` is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of `homeownership` against `multi_unit`, using `county_clean`. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: data-basics-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "homeownership is the percent of homes occupied by their owners, and multi_unit is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of homeownership against multi_unit, using county_clean. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -690,6 +857,7 @@ learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', ty
 county_clean |>
   ggplot(aes(x = multi_unit, y = homeownership)) +
   geom_point(alpha = 0.3) +
+  theme_minimal() +
   labs(title = "Homeownership and Multi-Unit Housing in US Counties",
        subtitle = "Counties with more apartments and condos have lower homeownership",
        x = "Housing Units in Multi-Unit Structures (%)",
@@ -705,10 +873,16 @@ Counties with more multi-unit housing tend to have lower homeownership, a *negat
 
 One county sits alone at 0% homeownership. Start a new chunk that shows the three counties in `county_clean` with the lowest homeownership rates, along with their `state`, `homeownership`, and `multi_unit`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "One county sits alone at 0% homeownership. Start a new chunk that shows the three counties in county_clean with the lowest homeownership rates, along with their state, homeownership, and multi_unit. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -729,10 +903,16 @@ Kalawao County, Hawaii, a former settlement for people with Hansen's disease, is
 
 `pop_change` is the percent change in population from 2010 to 2017, and `median_hh_income` is in US dollars. Replace the code in that chunk with a scatterplot of `pop_change` against `median_hh_income`, using `county_clean`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: data-basics-16
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "pop_change is the percent change in population from 2010 to 2017, and median_hh_income is in US dollars. Replace the code in that chunk with a scatterplot of pop_change against median_hh_income, using county_clean. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -751,12 +931,18 @@ Counties with higher median household incomes tend to have grown faster, a *posi
 
 ### Exercise 17
 
-Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Render.
+Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: data-basics-17
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -769,6 +955,7 @@ county_clean |>
   geom_point(alpha = 0.3) +
   geom_smooth(method = "lm", formula = y ~ x, se = FALSE) +
   scale_x_continuous(labels = scales::label_dollar()) +
+  theme_minimal() +
   labs(title = "Population Change and Income in US Counties, 2010 to 2017",
        subtitle = "Counties with higher median household incomes tended to grow faster",
        x = "Median Household Income",
@@ -782,12 +969,22 @@ If we suspect income drives growth, income is the *explanatory variable*, on the
 
 ### Exercise 18
 
-Commit `analysis.qmd` with the message `"Explore loans and counties"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Explore loans and counties
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: data-basics-18
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Explore loans and counties In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -816,10 +1013,16 @@ Many sentences in this tutorial, and its figure, come from the chapter, used und
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -838,10 +1041,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

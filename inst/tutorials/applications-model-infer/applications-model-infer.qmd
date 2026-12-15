@@ -42,7 +42,7 @@ This tutorial covers [Chapter 27: Applications: Model and infer](https://openint
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `applications-model-and-infer`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `applications-model-infer`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Applications: Model and Infer"` and your name as the author. In a bash Terminal, render it:
 
@@ -56,10 +56,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named applications-model-infer. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Applications: Model and Infer\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -76,18 +82,24 @@ In this case study, we consider Ebay auctions of a video game called *Mario Kart
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -97,19 +109,25 @@ We will try to determine how total price is related to each characteristic in an
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -119,20 +137,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -142,21 +166,27 @@ library(infer)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
 library(broom)
-````
+```
 
 ###
 
@@ -170,10 +200,16 @@ All other characteristics held constant, are longer auctions associated with hig
 
 Add a chunk that prints `mariokart`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints mariokart. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -192,10 +228,16 @@ The tibble has 143 rows, one per auction, and 12 variables. The chapter, though,
 
 Replace the code in that chunk so that it shows the `total_pr` and `title` of every auction with a total price of \$100 or more. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the total_pr and title of every auction with a total price of \\$100 or more. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -216,10 +258,16 @@ These are the two bundles from the Linear Regression with a Single Predictor tut
 
 Replace the code in that chunk so that it creates `mario` from `mariokart`, following the chapter: keep only the auctions under \$100, add `price` as a copy of `total_pr`, make `cond_new` equal to 1 for a new game and 0 for a used one, recode `stock_photo` as 1 for yes and 0 for no, and keep only `price`, `cond_new`, `stock_photo`, `duration`, and `wheels`. Print `mario`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates mario from mariokart, following the chapter: keep only the auctions under \\$100, add price as a copy of total_pr, make cond_new equal to 1 for a new game and 0 for a used one, recode stock_photo as 1 for yes and 0 for no, and keep only price, cond_new, stock_photo, duration, and wheels. Print mario. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -245,10 +293,16 @@ The first four rows match the chapter's table, starting with a new game, shown w
 
 Start a new chunk with a linear regression of `price` on `cond_new`, using `mario`. Show the full table of coefficients. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a linear regression of price on cond_new, using mario. Show the full table of coefficients. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -268,10 +322,16 @@ The slope is 10.90 with a standard error of 1.26, and its p-value, about $10^{-1
 
 Replace the code in that chunk so that it calculates the number of auctions and the average `price` for used games and for new games. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of auctions and the average price for used games and for new games. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -291,10 +351,16 @@ The 82 used games averaged \$42.87, the model's intercept, and the 59 new ones \
 
 Replace the code in that chunk with a linear regression of `price` on `cond_new`, `stock_photo`, `duration`, and `wheels`. Show the full table of coefficients. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a linear regression of price on cond_new, stock_photo, duration, and wheels. Show the full table of coefficients. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -314,10 +380,16 @@ The model has 4 predictors but 5 coefficients (including the intercept). The `wh
 
 Replace the code in that chunk so that, for the same model, it shows the `price`, the fitted value, and the residual of the first four auctions. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, for the same model, it shows the price, the fitted value, and the residual of the first four auctions. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -339,10 +411,16 @@ The first auction sold for \$51.55 against a fitted \$49.63, a residual of 1.92.
 
 Replace the code in that chunk so that it calculates the number of auctions and the average number of `wheels` for used games and for new games. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of auctions and the average number of wheels for used games and for new games. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -362,10 +440,16 @@ New games came with 1.58 wheels on average, used ones with 0.84. New games sold 
 
 Replace the code in that chunk with a table that shows the estimate and standard error of the `cond_new` coefficient from both models: the one with `cond_new` alone and the one with all four predictors. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a table that shows the estimate and standard error of the cond_new coefficient from both models: the one with cond_new alone and the one with all four predictors. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -393,10 +477,16 @@ The new-game premium falls from \$10.90 to \$5.13 once wheels and the rest are i
 
 Replace the table with a plot of every coefficient except the intercepts from both models, each with its 95% confidence interval, coloring the two models differently. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-approach-to-linear-models-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the table with a plot of every coefficient except the intercepts from both models, each with its 95% confidence interval, coloring the two models differently. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -424,12 +514,18 @@ Only `cond_new` appears in both models, and its two intervals, 8.41 to 13.4 and 
 
 ### Exercise 11
 
-Improve the plot. Add a dashed line at zero, give the coefficients readable names, show the estimates in dollars, put the legend below the plot with one predictor listed first, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Render.
+Improve the plot. Add a dashed line at zero, give the coefficients readable names, show the estimates in dollars, put the legend below the plot with one predictor listed first, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: mathematical-approach-to-linear-models-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Add a dashed line at zero, give the coefficients readable names, show the estimates in dollars, put the legend below the plot with one predictor listed first, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of auctions and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -457,6 +553,7 @@ bind_rows(
   geom_pointrange(aes(ymin = conf.low, ymax = conf.high),
                   position = position_dodge(width = 0.4)) +
   scale_y_continuous(labels = scales::label_dollar()) +
+  theme_minimal() +
   labs(title = "What Adds to the Price of Mario Kart on eBay",
        subtitle = "Holding wheels and the rest constant cuts the premium for a new game from $10.90 to $5.13",
        x = NULL,
@@ -472,12 +569,22 @@ When we use both variables, this particular underlying and unintentional bias is
 
 ### Exercise 12
 
-Commit `analysis.qmd` with the message `"Model Mario Kart prices"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model Mario Kart prices
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: mathematical-approach-to-linear-models-12
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model Mario Kart prices In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -499,10 +606,16 @@ Previously, using a mathematical model, we investigated the coefficients associa
 
 Start a new chunk that uses **infer** to calculate the slope of `price` on `cond_new` in `mario`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses infer to calculate the slope of price on cond_new in mario. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -523,10 +636,16 @@ The same 10.9 as the regression table, because **infer** fits the same least squ
 
 Replace the code in that chunk so that it uses **infer** to create 1,000 permuted datasets, in which `price` is shuffled across `cond_new` under the null hypothesis of no relationship, and calculates the slope for each. Set a seed first. Store the result as `null_slopes` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to create 1,000 permuted datasets, in which price is shuffled across cond_new under the null hypothesis of no relationship, and calculates the slope for each. Set a seed first. Store the result as null_slopes and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -552,10 +671,16 @@ We use the chapter's seed, 47, and a different seed gives slightly different slo
 
 Replace the print with a summary of `null_slopes`: the smallest slope, the largest slope, and the number of slopes at least as far from zero as the observed 10.9. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the print with a summary of null_slopes: the smallest slope, the largest slope, and the number of slopes at least as far from zero as the observed 10.9. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -584,10 +709,16 @@ Our permuted slopes run from -6.79 to 5.59, and not one of the 1,000 reaches 10.
 
 Replace the summary with a histogram of `null_slopes`, with a vertical red line at the observed slope of 10.9. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary with a histogram of null_slopes, with a vertical red line at the observed slope of 10.9. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -616,10 +747,16 @@ The red line sits far to the right of every permuted slope, as in the chapter's 
 
 Replace the code in that chunk so that it uses **infer** to draw 1,000 bootstrap samples from `mario` and calculates the slope of `price` on `cond_new` for each. Set a seed first. Store the result as `boot_slopes` and print it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to draw 1,000 bootstrap samples from mario and calculates the slope of price on cond_new for each. Set a seed first. Store the result as boot_slopes and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -644,10 +781,16 @@ A bootstrap sample draws 141 auctions with replacement from the 141 we have, so 
 
 Replace the print with a summary of `boot_slopes`: the mean, the smallest and largest slopes, and the standard deviation of the slopes. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the print with a summary of boot_slopes: the mean, the smallest and largest slopes, and the standard deviation of the slopes. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -676,10 +819,16 @@ The standard deviation of the bootstrap slopes, 1.22 for us, estimates the stand
 
 Replace the summary so that it uses **infer** to calculate a 90% standard error confidence interval for the slope from `boot_slopes`, centered on the observed slope of 10.9. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary so that it uses infer to calculate a 90% standard error confidence interval for the slope from boot_slopes, centered on the observed slope of 10.9. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -705,10 +854,16 @@ Ours runs from \$8.89 to \$12.90: 10.9 plus or minus 1.645 bootstrap standard er
 
 Replace the interval with a 90% bootstrap percentile confidence interval for the slope from `boot_slopes`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the interval with a 90% bootstrap percentile confidence interval for the slope from boot_slopes. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -734,10 +889,16 @@ Because there were 1,000 bootstrap resamples, we look for the cutoffs which prov
 
 Replace the interval with a histogram of `boot_slopes`, with dashed vertical lines at the ends of the 90% percentile interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the interval with a histogram of boot_slopes, with dashed vertical lines at the ends of the 90% percentile interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -766,10 +927,16 @@ The bootstrap slopes are bell-shaped and centered on 10.9, while the permuted sl
 
 The chapter next compares the two models by cross-validation. Replace the code in that chunk so that it creates `mario_folds`, which adds to `mario` a `fold` variable that randomly assigns each auction to one of three folds of equal size. Set a seed first. Count the auctions in each fold. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter next compares the two models by cross-validation. Replace the code in that chunk so that it creates mario_folds, which adds to mario a fold variable that randomly assigns each auction to one of three folds of equal size. Set a seed first. Count the auctions in each fold. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -793,10 +960,16 @@ Each fold holds 47 of the 141 auctions. We applied 3-fold cross-validation, so 1
 
 Add code so that, for each fold, it fits the regression of `price` on `cond_new` to the other two folds, then predicts the price of each auction in the held-out fold and calculates its residual. Show the cross-validation sum of squared errors (CV SSE): the sum of all 141 squared residuals. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add code so that, for each fold, it fits the regression of price on cond_new to the other two folds, then predicts the price of each auction in the held-out fold and calculates its residual. Show the cross-validation sum of squared errors (CV SSE): the sum of all 141 squared residuals. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -822,10 +995,16 @@ Our CV SSE for the one-predictor model is 7,923, and a different seed would put 
 
 Change the code so that it does the same for the four-predictor model too, storing every held-out prediction and residual from both models, labeled by model, as `mario_cv`. Show the CV SSE of each model. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it does the same for the four-predictor model too, storing every held-out prediction and residual from both models, labeled by model, as mario_cv. Show the CV SSE of each model. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -861,10 +1040,16 @@ With four predictors, our CV SSE falls from 7,923 to 3,482. The CV SSE is smalle
 
 Replace the summary with a scatterplot of each auction's cross-validated residual against its predicted price, with one panel per model and the points colored by fold. Add a horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: computational-approach-and-cross-validation-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the summary with a scatterplot of each auction's cross-validated residual against its predicted price, with one panel per model and the points colored by fold. Add a horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -901,12 +1086,18 @@ With one predictor, every prediction is one of just a few values, one for used g
 
 ### Exercise 14
 
-Improve the plot. Put the one-predictor panel first, show both axes in dollars, add a title, axis labels, a legend title, a subtitle that states the main finding with each model's CV SSE, and a caption giving the number of auctions and the source. Render.
+Improve the plot. Put the one-predictor panel first, show both axes in dollars, add a title, axis labels, a legend title, a subtitle that states the main finding with each model's CV SSE, and a caption giving the number of auctions and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: computational-approach-and-cross-validation-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Put the one-predictor panel first, show both axes in dollars, add a title, axis labels, a legend title, a subtitle that states the main finding with each model's CV SSE, and a caption giving the number of auctions and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -938,6 +1129,7 @@ mario_cv |>
   facet_wrap(~ model) +
   scale_x_continuous(labels = scales::label_dollar()) +
   scale_y_continuous(labels = scales::label_dollar()) +
+  theme_minimal() +
   labs(title = "Cross-Validated Errors for Two Models of Mario Kart Prices",
        subtitle = "Four predictors cut the CV sum of squared errors from 7,923 to 3,482",
        x = "Predicted Total Price",
@@ -952,12 +1144,22 @@ The four-predictor errors stay within about \$14 of zero, while the one-predicto
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Simulate and cross-validate Mario Kart models"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Simulate and cross-validate Mario Kart models
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: computational-approach-and-cross-validation-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Simulate and cross-validate Mario Kart models In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -984,15 +1186,21 @@ Many sentences in this tutorial come from the chapter, used under the book's [CC
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/applications-model-and-infer/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/applications-model-infer/blob/main/analysis.qmd`.
 
 ###
 
@@ -1006,15 +1214,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/applications-model-and-infer/`.
+Your answer should look like `https://your-github-username.github.io/applications-model-infer/`.
 
 ###
 

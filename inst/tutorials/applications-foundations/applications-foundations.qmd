@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named applications-foundations. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Applications: Foundations\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ In the foundations of inference chapters, we have provided three different metho
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The book's tables and figures are built with the **tidyverse**: **dplyr** counts
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ In this case study, we consider a new malaria vaccine called PfSPZ. This section
 
 Add a chunk that prints `malaria`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints malaria. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 20 rows is one volunteer. Nineteen weeks after vaccination, all 20 p
 
 Replace the code in that chunk so that it counts the volunteers in each `treatment` group. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the volunteers in each treatment group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -185,10 +221,16 @@ The study is an experiment, as patients were randomly assigned an experiment gro
 
 Replace the code in that chunk so that it counts the volunteers by both `treatment` and `outcome`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the volunteers by both treatment and outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -208,10 +250,16 @@ Two treatments and two outcomes make four combinations, but the count shows only
 
 Change the code so that the count also shows combinations with no volunteers in them. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that the count also shows combinations with no volunteers in them. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -231,10 +279,16 @@ The zero is now a row of its own: placebo, no infection, 0. Dropping it would hi
 
 Reshape that count into a two-way table, with one row for each `treatment` and one column for each `outcome`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Reshape that count into a two-way table, with one row for each treatment and one column for each outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -255,10 +309,16 @@ This is the chapter's summary table: 9 of the 14 treatment patients remained fre
 
 Replace the code in that chunk so that it calculates, for each `treatment` group, the number of volunteers and the proportion who got an infection. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each treatment group, the number of volunteers and the proportion who got an infection. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -280,10 +340,16 @@ In this study, a smaller proportion of patients who received the vaccine showed 
 
 Replace the code in that chunk so that it calculates a single number: the infection rate in the placebo group minus the infection rate in the vaccine group. Use **infer**. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates a single number: the infection rate in the placebo group minus the infection rate in the vaccine group. Use infer. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -304,10 +370,16 @@ The observed difference is 0.643, or 64.3 percentage points. Under the *independ
 
 Replace the code in that chunk with a bar plot of the data: one bar for each `treatment` group, filled by `outcome`, with each bar showing proportions rather than counts. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: variability-within-data-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a bar plot of the data: one bar for each treatment group, filled by outcome, with each bar showing proportions rather than counts. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -326,12 +398,18 @@ This plot shows the *data distribution*, which describes the shape, center, and 
 
 ### Exercise 9
 
-Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Render.
+Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: variability-within-data-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -343,6 +421,7 @@ malaria |>
   ggplot(aes(x = treatment, fill = outcome)) +
   geom_bar(position = "fill") +
   scale_y_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "Infections in the PfSPZ Malaria Vaccine Trial",
        subtitle = "36% of vaccinated volunteers showed signs of infection, against all six given the placebo",
        x = "Treatment",
@@ -358,12 +437,22 @@ The observed infection rates (35.7% for the treatment group versus 100% for the 
 
 ### Exercise 10
 
-Commit `analysis.qmd` with the message `"Explore the malaria vaccine data"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Explore the malaria vaccine data
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: variability-within-data-10
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Explore the malaria vaccine data In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -385,10 +474,16 @@ We're going to implement *simulation* under the setting where we will pretend we
 
 Start a new chunk that simulates one re-randomization under the independence model: keep each volunteer's outcome, but shuffle which 14 got the vaccine and which 6 got the placebo. Count the volunteers in the shuffled data by `treatment` and `outcome`, keeping empty combinations. Set a seed first, so the render gives the same shuffle every time. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that simulates one re-randomization under the independence model: keep each volunteer's outcome, but shuffle which 14 got the vaccine and which 6 got the placebo. Count the volunteers in the shuffled data by treatment and outcome, keeping empty combinations. Set a seed first, so the render gives the same shuffle every time. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -412,10 +507,16 @@ Your shuffle may differ from ours, but the totals cannot: 14 vaccine, 6 placebo,
 
 Replace the count with the difference in infection rates, placebo minus vaccine, for that one shuffle. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the count with the difference in infection rates, placebo minus vaccine, for that one shuffle. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -439,10 +540,16 @@ Our shuffle gave 2/6 - 9/14 = -0.310, one of the chapter's own examples. A diffe
 
 Change the code so that it runs 100 shuffles, as the chapter does, and then counts how many shuffles gave each value of the difference. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it runs 100 shuffles, as the chapter does, and then counts how many shuffles gave each value of the difference. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -467,10 +574,16 @@ A hundred shuffles produced only six different values, because with 6 placebo pa
 
 Replace the count with the number of the 100 shuffles whose difference is at least as large as the observed one. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the count with the number of the 100 shuffles whose difference is at least as large as the observed one. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -495,10 +608,16 @@ Our 100 shuffles match the chapter's: two of the 100 simulations had a differenc
 
 Replace the code in that chunk so that it creates `null_dist`, the differences from 1,000 shuffles, with a seed set first. Print `null_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates null_dist, the differences from 1,000 shuffles, with a seed set first. Print null_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -524,10 +643,16 @@ These 1,000 differences form a *randomization distribution*, which describes the
 
 Start a new chunk that uses `null_dist` to calculate the mean of the simulated differences. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses null_dist to calculate the mean of the simulated differences. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -547,10 +672,16 @@ Our mean is 0.014, close to zero. The distribution of these simulated difference
 
 Replace the code in that chunk so that it calculates, from `null_dist`, the proportion of shuffles with a difference at least as large as the observed 0.643. Use **infer**. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, from null_dist, the proportion of shuffles with a difference at least as large as the observed 0.643. Use infer. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -574,10 +705,16 @@ Our p-value is 0.012: 12 of 1,000 shuffles were as extreme as the study. Such a 
 
 This study is small enough to skip simulation and count every possible random assignment. Replace the code in that chunk with a small table of three numbers: the number of ways to choose 6 placebo patients from 20, the number of those ways that put all 6 among the 11 who got an infection, and the second divided by the first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "This study is small enough to skip simulation and count every possible random assignment. Replace the code in that chunk with a small table of three numbers: the number of ways to choose 6 placebo patients from 20, the number of those ways that put all 6 among the 11 who got an infection, and the second divided by the first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -598,10 +735,16 @@ Only 462 of the 38,760 possible assignments put all six placebo patients among t
 
 Replace the code in that chunk with a bootstrap distribution: resample the 20 volunteers with replacement 1,000 times, with a seed set first, and calculate the same difference in infection rates for each resample. Show the mean of the 1,000 differences. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a bootstrap distribution: resample the 20 volunteers with replacement 1,000 times, with a seed set first, and calculate the same difference in infection rates for each resample. Show the mean of the 1,000 differences. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -625,10 +768,16 @@ Our bootstrap mean is 0.652, near the observed 0.643, while the randomization di
 
 Replace the code in that chunk with a bar plot of `null_dist`: the number of shuffles for each value of the difference, with the bars at least as large as the observed difference in a different color. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simulating-the-study-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a bar plot of null_dist: the number of shuffles for each value of the difference, with the bars at least as large as the observed difference in a different color. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -647,12 +796,18 @@ The bars sit at six of the seven possible differences. The seventh, -0.786, whic
 
 ### Exercise 11
 
-Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Render.
+Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: simulating-the-study-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Make the bars narrower, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -664,6 +819,7 @@ null_dist |>
   ggplot(aes(x = stat, fill = stat >= 0.64)) +
   geom_bar(width = 0.15) +
   scale_fill_manual(values = c("grey60", "firebrick"), guide = "none") +
+  theme_minimal() +
   labs(title = "Differences in Infection Rates When the Vaccine Does Nothing",
        subtitle = "Only 12 of 1,000 shuffles matched the observed difference of 64.3 percentage points",
        x = "Difference in Infection Rates (Placebo Minus Vaccine)",
@@ -677,12 +833,22 @@ When we conduct formal studies, usually we reject the notion that we just happen
 
 ### Exercise 12
 
-Commit `analysis.qmd` with the message `"Simulate the malaria study"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Simulate the malaria study
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: simulating-the-study-12
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Simulate the malaria study In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -709,10 +875,16 @@ Many sentences in this tutorial come from the chapter, and its figure from [Chap
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -731,10 +903,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

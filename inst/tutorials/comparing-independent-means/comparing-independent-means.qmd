@@ -45,7 +45,7 @@ This tutorial covers [Chapter 20: Inference for comparing two independent means]
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-comparing-two-independent-means`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `comparing-independent-means`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Comparing Two Independent Means"` and your name as the author. In a bash Terminal, render it:
 
@@ -59,10 +59,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named comparing-independent-means. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Comparing Two Independent Means\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -79,18 +85,24 @@ The details for working through inferential problems in the two independent mean
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -100,19 +112,25 @@ The point estimate of a difference in means is straightforward to find: it is th
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -122,20 +140,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -149,10 +173,16 @@ An instructor decided to run two slight variations of the same exam. Prior to pa
 
 Add a chunk that prints `classdata`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints classdata. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -171,10 +201,16 @@ Each of the 164 rows is one student, with a midterm score, `m1`, and a `lecture`
 
 Replace the code in that chunk so that it counts the students in each `lecture`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the students in each lecture. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -194,10 +230,16 @@ Lectures `a`, `b`, and `c` have 58, 55, and 51 students, and the help page says 
 
 Replace the code in that chunk so that it keeps only lectures `a` and `b`, adds a column `exam` holding the version in capitals, `A` or `B`, and then calculates, for each `exam`, the number of students and the mean, standard deviation, minimum, and maximum of `m1`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it keeps only lectures a and b, adds a column exam holding the version in capitals, A or B, and then calculates, for each exam, the number of students and the mean, standard deviation, minimum, and maximum of m1. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -224,10 +266,16 @@ Version A averaged 75.1 and Version B 72.0, with nearly equal standard deviation
 
 Replace the code in that chunk so that, for the same two versions, it calculates a single number: the mean score on Version A minus the mean score on Version B. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, for the same two versions, it calculates a single number: the mean score on Version A minus the mean score on Version B. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -250,10 +298,16 @@ The observed difference in means is 3.14 points, the chapter's *point estimate* 
 
 Replace the code in that chunk so that it creates `exams`, the two versions with their `exam` column, as before. Then set a random seed and create `null_dist`: 1,000 differences in mean score, Version A minus Version B, each from a random shuffle of the `exam` labels under the null hypothesis that the versions are equally difficult. Print `null_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates exams, the two versions with their exam column, as before. Then set a random seed and create null_dist: 1,000 differences in mean score, Version A minus Version B, each from a random shuffle of the exam labels under the null hypothesis that the versions are equally difficult. Print null_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -285,10 +339,16 @@ By reallocating which student got which exam, we are able to understand how the 
 
 Start a new chunk that calculates the proportion of the shuffled differences in `null_dist` that are at least as large as the observed difference, which comes from `exams`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates the proportion of the shuffled differences in null_dist that are at least as large as the observed difference, which comes from exams. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -311,10 +371,16 @@ With the chapter's seed, exactly 10% of our shuffles are larger than 3.14, as in
 
 Change the code in that chunk so that it calculates the two-sided p-value instead. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code in that chunk so that it calculates the two-sided p-value instead. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -337,10 +403,16 @@ To get the p-value, we double the proportion of randomized differences which are
 
 Replace the code in that chunk so that it prints `stem_cell`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints stem_cell. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -359,10 +431,16 @@ Each of the 18 rows is one sheep, nine in each group, with its heart's pumping c
 
 Replace the code in that chunk so that it adds a column `change`, equal to `after` minus `before`, and then calculates, for each `trmt`, the number of sheep and the mean and standard deviation of `change`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it adds a column change, equal to after minus before, and then calculates, for each trmt, the number of sheep and the mean and standard deviation of change. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -386,10 +464,16 @@ The ESC sheep gained 3.50 points of pumping capacity on average while the contro
 
 Replace the code in that chunk so that it sets a random seed, then calculates 1,000 bootstrap differences in mean `change`, ESC minus control, and from them a 90% percentile confidence interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it sets a random seed, then calculates 1,000 bootstrap differences in mean change, ESC minus control, and from them a 90% percentile confidence interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -416,10 +500,16 @@ With the chapter's seed, our 90% interval runs from 4.56 to 11.2. A bootstrap re
 
 Replace the confidence interval with the standard deviation of the 1,000 bootstrap differences. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the confidence interval with the standard deviation of the 1,000 bootstrap differences. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -444,10 +534,16 @@ The bootstrap estimate of the standard error is 1.98. The next section checks it
 
 Replace the code in that chunk with a histogram of the 1,000 bootstrap differences, with bars 0.5 wide. Add a solid vertical line at the observed difference, 7.83, and dashed vertical lines at the ends of our 90% interval, 4.56 and 11.2. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the 1,000 bootstrap differences, with bars 0.5 wide. Add a solid vertical line at the observed difference, 7.83, and dashed vertical lines at the ends of our 90% interval, 4.56 and 11.2. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -473,12 +569,18 @@ The smallest of the 1,000 bootstrap differences is 2.04, so none reaches zero. B
 
 ### Exercise 13
 
-Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Render.
+Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: randomization-and-bootstrapping-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Give the bars a light fill with white outlines, extend the x-axis to include zero and add a thin vertical line there, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and sheep and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -498,6 +600,7 @@ stem_cell |>
   geom_vline(xintercept = 7.83, linewidth = 1) +
   geom_vline(xintercept = c(4.56, 11.2), linetype = "dashed") +
   expand_limits(x = 0) +
+  theme_minimal() +
   labs(title = "Embryonic Stem Cells and Heart Recovery in Sheep",
        subtitle = "No bootstrap difference reaches zero: the 90% interval runs from 4.6 to 11.2 points",
        x = "Difference in Mean Change in Pumping Capacity (ESC - Control)",
@@ -511,12 +614,22 @@ Because the study is a randomized controlled experiment, we can conclude that it
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Shuffle exams and bootstrap sheep"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Shuffle exams and bootstrap sheep
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: randomization-and-bootstrapping-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Shuffle exams and bootstrap sheep In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -538,10 +651,16 @@ Every year, the US releases to the public a large dataset containing information
 
 Start a new chunk that prints `births14`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints births14. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -560,10 +679,16 @@ Each of the 1,000 rows is one birth, from a random sample of the births released
 
 Replace the code in that chunk so that it counts the births by `habit`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the births by habit. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -583,10 +708,16 @@ births14 |>
 
 Replace the code in that chunk so that it drops the births with a missing `habit`, then calculates, for each `habit`, the number of births and the mean and standard deviation of `weight`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it drops the births with a missing habit, then calculates, for each habit, the number of births and the mean and standard deviation of weight. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -610,10 +741,16 @@ Babies of nonsmokers averaged 7.27 pounds, and babies of smokers 6.68. The avera
 
 Replace the code in that chunk with histograms of `weight`, one for each `habit`, side by side, with bars 1 pound wide and each panel's y-axis on its own scale. Keep dropping the births with a missing `habit`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with histograms of weight, one for each habit, side by side, with bars 1 pound wide and each panel's y-axis on its own scale. Keep dropping the births with a missing habit. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -636,10 +773,16 @@ Both distributions are bell-shaped with a longer left tail. With both groups ove
 
 Replace the code in that chunk so that it shows the five lightest babies, with their `weight`, `weeks`, and `habit`. Keep dropping the births with a missing `habit`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the five lightest babies, with their weight, weeks, and habit. Keep dropping the births with a missing habit. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -662,10 +805,16 @@ The lightest baby weighed 0.75 pounds, born at 21 weeks, and all five were born 
 
 Replace the code in that chunk so that it calculates the point estimate: the mean `weight` for nonsmokers minus the mean `weight` for smokers. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the point estimate: the mean weight for nonsmokers minus the mean weight for smokers. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -687,10 +836,16 @@ Babies of nonsmokers were 0.593 pounds heavier on average. The null hypothesis r
 
 Replace the code in that chunk so that it starts from the mean, standard deviation, and number of births for each `habit`, and calculates the difference in means, nonsmokers minus smokers; the standard error, the square root of $s_1^2/n_1 + s_2^2/n_2$; the degrees of freedom, the smaller of $n_1 - 1$ and $n_2 - 1$; and the T score, the difference divided by the standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it starts from the mean, standard deviation, and number of births for each habit, and calculates the difference in means, nonsmokers minus smokers; the standard error, the square root of $s_1^2/n_1 + s_2^2/n_2$; the degrees of freedom, the smaller of $n_1 - 1$ and $n_2 - 1$; and the T score, the difference divided by the standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -715,10 +870,16 @@ The *T score* is a ratio of how the groups differ as compared to how the observa
 
 Add a column with the two-sided p-value from a t-distribution with those degrees of freedom. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the two-sided p-value from a t-distribution with those degrees of freedom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -744,10 +905,16 @@ Our p-value is 0.00022, and the chapter's, from its rounded T of 3.69, is 0.0003
 
 Replace the code in that chunk with a t-test of `weight` by `habit`, nonsmokers minus smokers, done entirely by software. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a t-test of weight by habit, nonsmokers minus smokers, done entirely by software. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -768,10 +935,16 @@ The software gets the same T, 3.82, but 131 degrees of freedom instead of 113, a
 
 Now check the formula against the first section's simulation. Replace the code in that chunk so that it does the same calculation as in Exercise 8 for `exams`: the difference in mean `m1`, Version A minus Version B, its standard error, the degrees of freedom, the T score, and the two-sided p-value. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Now check the formula against the first section's simulation. Replace the code in that chunk so that it does the same calculation as in Exercise 8 for exams: the difference in mean m1, Version A minus Version B, its standard error, the degrees of freedom, the T score, and the two-sided p-value. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -796,10 +969,16 @@ The formula's SE, 2.60, matches the 2.61 standard deviation of the 1,000 shuffle
 
 Replace the code in that chunk so that it does the same for the sheep: from the mean, standard deviation, and number of sheep in each `trmt`, calculate the difference in mean `change`, ESC minus control, its standard error, the degrees of freedom, the t-distribution's cutoff for 95% confidence, and the lower and upper ends of a 95% confidence interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it does the same for the sheep: from the mean, standard deviation, and number of sheep in each trmt, calculate the difference in mean change, ESC minus control, its standard error, the degrees of freedom, the t-distribution's cutoff for 95% confidence, and the lower and upper ends of a 95% confidence interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -826,10 +1005,16 @@ The formula's SE, 1.95, is close to the bootstrap's 1.98, and the interval, 3.33
 
 Back to the exams. Replace the code in that chunk with a histogram of the shuffled differences in `null_dist`, with bars 1 point wide and density on the y-axis. Lay over it a t-distribution with 54 degrees of freedom, stretched to the scale of the data by the standard error, 2.60: its height at a difference x is the t density at x / 2.60, divided by 2.60. Add dashed vertical lines at the observed difference and its mirror image, 3.14 and -3.14. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-t-distribution-for-two-means-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Back to the exams. Replace the code in that chunk with a histogram of the shuffled differences in null_dist, with bars 1 point wide and density on the y-axis. Lay over it a t-distribution with 54 degrees of freedom, stretched to the scale of the data by the standard error, 2.60: its height at a difference x is the t density at x / 2.60, divided by 2.60. Add dashed vertical lines at the observed difference and its mirror image, 3.14 and -3.14. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -850,12 +1035,18 @@ The t-curve, built only from the means, standard deviations, and sample sizes, t
 
 ### Exercise 13
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: the-t-distribution-for-two-means-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -870,6 +1061,7 @@ null_dist |>
   geom_function(fun = \(x) dt(x / 2.60, df = 54) / 2.60,
                 color = "steelblue", linewidth = 1.2) +
   geom_vline(xintercept = c(-3.14, 3.14), linetype = "dashed") +
+  theme_minimal() +
   labs(title = "Shuffled Exam Versions and the t-Distribution",
        subtitle = "A t-curve with SE 2.60 matches the shuffles; a 3.14-point gap is common by chance",
        x = "Difference in Mean Score (Version A - Version B)",
@@ -883,12 +1075,22 @@ The data are consistent with exams A and B being equally difficult, but the data
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Compare two means with the t-distribution"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Compare two means with the t-distribution
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: the-t-distribution-for-two-means-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Compare two means with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -917,15 +1119,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-comparing-two-independent-means/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/comparing-independent-means/blob/main/analysis.qmd`.
 
 ###
 
@@ -939,15 +1147,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-comparing-two-independent-means/`.
+Your answer should look like `https://your-github-username.github.io/comparing-independent-means/`.
 
 ###
 

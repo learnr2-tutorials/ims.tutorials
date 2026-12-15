@@ -34,7 +34,7 @@ This tutorial covers [Chapter 18: Inference for two-way tables](https://openintr
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-two-way-tables`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `inference-two-way-tables`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Two-Way Tables"` and your name as the author. In a bash Terminal, render it:
 
@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named inference-two-way-tables. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Two-Way Tables\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ With two-way tables, there is not an obvious single parameter of interest. Inste
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The **tidyverse** counts, reshapes, and plots everything in this tutorial. The c
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -138,10 +162,16 @@ The hypothesis test for the iPod experiment is really about assessing whether th
 
 Add a chunk that prints `ask`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints ask. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -160,10 +190,16 @@ Each of the 219 rows is one seller. The question is the treatment given to the s
 
 Replace the code in that chunk so that it counts the sellers by `question_class` and `question`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the sellers by question_class and question. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -183,10 +219,16 @@ Each `question_class` goes with exactly one question, and each question went to 
 
 Replace the code in that chunk so that it counts the sellers by `question_class` and `response`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the sellers by question_class and response. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -206,10 +248,16 @@ Only 2 of the 73 sellers asked the general question disclosed the freezing probl
 
 Reshape those counts into a two-way table, with one row for each `question_class`, one column for each `response`, and a column for the row total. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Reshape those counts into a two-way table, with one row for each question_class, one column for each response, and a column for the row total. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -231,10 +279,16 @@ The primary way to summarize categorical data where the explanatory and response
 
 Add a column with the proportion of sellers in each row who disclosed the problem. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the proportion of sellers in each row who disclosed the problem. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -257,10 +311,16 @@ The disclosure rate climbs from 2.7% for the general question to 31.5% for the p
 
 Replace the code in that chunk so that it calculates, for all 219 sellers together, the number of sellers, the number who disclosed, the proportion who disclosed, and how many of a group of 73 sellers we would expect to disclose at that proportion. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for all 219 sellers together, the number of sellers, the number who disclosed, the proportion who disclosed, and how many of a group of 73 sellers we would expect to disclose at that proportion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -283,10 +343,16 @@ If there really is no difference among the questions and 27.85% of sellers were 
 
 Replace the code in that chunk so that it counts the sellers by `question_class` and `response`, then adds each cell's row total, its column total, and its expected count: the row total times the column total, divided by the table total. Round the expected count to two decimal places. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the sellers by question_class and response, then adds each cell's row total, its column total, and its expected count: the row total times the column total, divided by the table total. Round the expected count to two decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -309,10 +375,16 @@ In general, expected counts for a two-way table may be computed using the row to
 
 Add a column with each cell's contribution to the chi-squared statistic: the squared difference between the observed and expected counts, divided by the expected count. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with each cell's contribution to the chi-squared statistic: the squared difference between the observed and expected counts, divided by the expected count. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -336,10 +408,16 @@ The chi-squared test statistic for a two-way table is found by finding the ratio
 
 Add up the six contributions to get the chi-squared statistic. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add up the six contributions to get the chi-squared statistic. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -364,10 +442,16 @@ The chi-squared statistic is 40.13, the chapter's value. To investigate whether 
 
 Replace the code in that chunk so that it calculates the same chi-squared statistic with **infer**, with `response` as the response variable and `question_class` as the explanatory variable. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the same chi-squared statistic with infer, with response as the response variable and question_class as the explanatory variable. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -388,10 +472,16 @@ ask |>
 
 If the question made no difference, the 61 disclosures could have landed in any of the three groups. Replace the code in that chunk so that it shuffles the responses across the 219 sellers once, as if the question and the response were independent, and counts the shuffled sellers by `question_class` and `response`. Set a seed of 4747 first, the seed the chapter used. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "If the question made no difference, the 61 disclosures could have landed in any of the three groups. Replace the code in that chunk so that it shuffles the responses across the 219 sellers once, as if the question and the response were independent, and counts the shuffled sellers by question_class and response. Set a seed of 4747 first, the seed the chapter used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -415,10 +505,16 @@ Assuming that the individuals would disclose or hide the problems **regardless**
 
 Replace the code in that chunk so that it sets the same seed, then creates `null_dist`: the chi-squared statistics from 1,000 shuffles of the responses. Print `null_dist`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it sets the same seed, then creates null_dist: the chi-squared statistics from 1,000 shuffles of the responses. Print null_dist. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -444,10 +540,16 @@ The first statistic, 2.36, comes from the shuffle you just counted. One randomiz
 
 Start a new chunk that uses `null_dist` to calculate the largest simulated chi-squared statistic, how many of the 1,000 are at least the observed 40.13, and what proportion that is. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses null_dist to calculate the largest simulated chi-squared statistic, how many of the 1,000 are at least the observed 40.13, and what proportion that is. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -469,10 +571,16 @@ The largest of our 1,000 shuffles reached only 12.6. The observed value is so fa
 
 Replace the code in that chunk with a histogram of `null_dist`, with bars one unit wide and a vertical line at the observed 40.13. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-test-of-independence-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of null_dist, with bars one unit wide and a vertical line at the observed 40.13. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -492,12 +600,18 @@ A chi-squared statistic adds up squares, so it can never be negative, and the sh
 
 ### Exercise 15
 
-Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Render.
+Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: randomization-test-of-independence-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Make the observed line thicker and dashed, label it with its value, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of sellers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -511,6 +625,7 @@ null_dist |>
   geom_vline(xintercept = 40.13, color = "red", linetype = "dashed", linewidth = 1) +
   annotate("text", x = 40.13, y = 150, label = "Observed: 40.13",
            hjust = 1.1, color = "red") +
+  theme_minimal() +
   labs(title = "Chi-Squared Statistics If the Question Made No Difference",
        subtitle = "No shuffle came near the observed 40.13: the question changed what sellers disclosed",
        x = "Chi-Squared Statistic from a Shuffle of the Responses",
@@ -524,12 +639,22 @@ We use the causal language of "changed" because the study was an experiment. We 
 
 ### Exercise 16
 
-Commit `analysis.qmd` with the message `"Shuffle the iPod responses"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Shuffle the iPod responses
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: randomization-test-of-independence-16
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Shuffle the iPod responses In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -551,10 +676,16 @@ The chi-squared test statistic has a different mathematical distribution called 
 
 Start a new chunk with a plot of three chi-squared distributions, with 2, 4, and 9 degrees of freedom, for values from 0 to 25, one curve for each. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a plot of three chi-squared distributions, with 2, 4, and 9 degrees of freedom, for values from 0 to 25, one curve for each. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -578,10 +709,16 @@ The degrees of freedom change the shape of the chi-squared distribution to fit t
 
 Replace the code in that chunk so that it calculates, from `ask`, the number of rows in its two-way table (the levels of `question_class`), the number of columns (the levels of `response`), and the degrees of freedom: the number of rows minus 1, times the number of columns minus 1. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, from ask, the number of rows in its two-way table (the levels of question_class), the number of columns (the levels of response), and the degrees of freedom: the number of rows minus 1, times the number of columns minus 1. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -603,10 +740,16 @@ The iPod table has 3 rows and 2 columns, so 2 degrees of freedom: once the row a
 
 Replace the code in that chunk so that it calculates the expected count for each cell of the iPod table, then shows only the number of cells and the smallest expected count. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the expected count for each cell of the iPod table, then shows only the number of cells and the smallest expected count. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -631,10 +774,16 @@ The conditions are independent observations and at least 5 expected counts in ea
 
 Replace the code in that chunk so that it calculates the p-value from the chi-squared distribution with 2 degrees of freedom: the area to the right of the observed 40.13. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the p-value from the chi-squared distribution with 2 degrees of freedom: the area to the right of the observed 40.13. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -656,10 +805,16 @@ The p-value is 0.0000000019, about 1 in 500 million, so small that it is not vis
 
 Replace the code in that chunk with **infer**'s one-step chi-squared test of independence for `response` and `question_class`, which reports the statistic, the degrees of freedom, and the p-value. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with infer's one-step chi-squared test of independence for response and question_class, which reports the statistic, the degrees of freedom, and the p-value. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -679,10 +834,16 @@ The test reports the same numbers: 40.1, 2 degrees of freedom, and a p-value of 
 
 Replace the code in that chunk so that it prints `diabetes2`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it prints diabetes2. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -701,10 +862,16 @@ The three treatments considered were continued treatment with metformin (`met`),
 
 Replace the code in that chunk with a two-way table of `diabetes2`: one row for each `treatment`, one column for each `outcome`, a column for the row total, and a column for the proportion of successes. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a two-way table of diabetes2: one row for each treatment, one column for each outcome, a column for the row total, and a column for the proportion of successes. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -727,10 +894,16 @@ Success ranged from 48.3% for `met` to 53.4% for `lifestyle` and 61.4% for `rosi
 
 Replace the code in that chunk so that it counts the patients by `treatment` and `outcome`, then adds each cell's row total, column total, and expected count, rounded to one decimal place. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the patients by treatment and outcome, then adds each cell's row total, column total, and expected count, rounded to one decimal place. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -753,10 +926,16 @@ These are the chapter's expected counts, all far above 5, with `lifestyle` first
 
 Simulate first. The observed chi-squared statistic for `diabetes2` is 8.16. Replace the code in that chunk with the p-value from 1,000 shuffles of `outcome` across the patients, under the null hypothesis that treatment and outcome are independent. Set a seed of 4747 first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Simulate first. The observed chi-squared statistic for diabetes2 is 8.16. Replace the code in that chunk with the p-value from 1,000 shuffles of outcome across the patients, under the null hypothesis that treatment and outcome are independent. Set a seed of 4747 first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -781,10 +960,16 @@ In our simulation, 15 of 1,000 shuffles reached 8.16, a p-value of 0.015. The ch
 
 Now the formula. Replace the code in that chunk with **infer**'s one-step chi-squared test of independence for `outcome` and `treatment`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Now the formula. Replace the code in that chunk with infer's one-step chi-squared test of independence for outcome and treatment. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -804,10 +989,16 @@ The chi-squared distribution with 2 degrees of freedom gives a p-value of 0.0169
 
 Replace the code in that chunk with a histogram of the 1,000 chi-squared statistics from the `diabetes2` shuffles, on a density scale, with the chi-squared distribution with 2 degrees of freedom drawn over it and a vertical line at the observed 8.16. Keep the seed. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-test-of-independence-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the 1,000 chi-squared statistics from the diabetes2 shuffles, on a density scale, with the chi-squared distribution with 2 degrees of freedom drawn over it and a vertical line at the observed 8.16. Keep the seed. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -833,12 +1024,18 @@ The curve follows the histogram closely: tallest at zero, then a long tail to th
 
 ### Exercise 12
 
-Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Render.
+Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-test-of-independence-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Shade the bars at or above the observed statistic in a different color, make the curve thicker, make the observed line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -859,6 +1056,7 @@ diabetes2 |>
   geom_function(fun = dchisq, args = list(df = 2), linewidth = 1) +
   geom_vline(xintercept = 8.16, color = "red", linetype = "dashed") +
   scale_fill_manual(values = c("gray70", "steelblue"), guide = "none") +
+  theme_minimal() +
   labs(title = "Chi-Squared Statistics If the Diabetes Treatments Were Equally Effective",
        subtitle = "Simulation (p = 0.015) and the chi-squared curve (p = 0.017) agree: the treatments differ",
        x = "Chi-Squared Statistic from a Shuffle of the Outcomes",
@@ -872,12 +1070,22 @@ Typically we will use a computer to do the computational work of finding the chi
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Test the diabetes treatments with the chi-squared distribution"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test the diabetes treatments with the chi-squared distribution
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-test-of-independence-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test the diabetes treatments with the chi-squared distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -906,15 +1114,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-two-way-tables/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/inference-two-way-tables/blob/main/analysis.qmd`.
 
 ###
 
@@ -928,15 +1142,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-two-way-tables/`.
+Your answer should look like `https://your-github-username.github.io/inference-two-way-tables/`.
 
 ###
 

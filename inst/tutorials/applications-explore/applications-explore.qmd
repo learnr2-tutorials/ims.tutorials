@@ -46,10 +46,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named applications-explore. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Applications: Explore\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -66,18 +72,24 @@ This chapter focuses on how graphs can best be utilized to present data accurate
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -87,10 +99,16 @@ The **tidyverse** includes **[ggplot2](https://ggplot2.tidyverse.org/)**, which 
 
 The chapter's data are in no R package, so you will download them. Create a `data` directory at the top level of the `applications-explore` repo.
 
+In the bash Terminal, run `ls`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question("In the bash Terminal, run ls. CP/CR.", type = "reflection")
+learnr2::question(
+  "The chapter's data are in no R package, so you will download them. Create a data directory at the top level of the applications-explore repo. In the bash Terminal, run ls. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -113,10 +131,16 @@ https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extd
 
 into your `data` directory, keeping the name `expenses.csv`.
 
+In the bash Terminal, run `ls data`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question("In the bash Terminal, run ls data. CP/CR.", type = "reflection")
+learnr2::question(
+  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/expenses.csv into your data directory, keeping the name expenses.csv. In the bash Terminal, run ls data. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -139,10 +163,16 @@ https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extd
 
 into your `data` directory, keeping the name `duke_hires_2010.csv`.
 
+In the bash Terminal, run `ls data`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question("In the bash Terminal, run ls data. CP/CR.", type = "reflection")
+learnr2::question(
+  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires_2010.csv into your data directory, keeping the name duke_hires_2010.csv. In the bash Terminal, run ls data. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -165,10 +195,16 @@ https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extd
 
 into your `data` directory, keeping the name `brexit.csv`.
 
+In the bash Terminal, run `ls data`. CP/CR.
+
 ```{r}
 #| label: introduction-6
 #| echo: false
-learnr2::question("In the bash Terminal, run ls data. CP/CR.", type = "reflection")
+learnr2::question(
+  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/brexit.csv into your data directory, keeping the name brexit.csv. In the bash Terminal, run ls data. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -187,10 +223,16 @@ Graphs can powerfully communicate ideas directly and quickly. This section appli
 
 ### Exercise 1
 
+In the bash Terminal, run `cat data/expenses.csv`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-1
 #| echo: false
-learnr2::question("In the bash Terminal, run cat data/expenses.csv. CP/CR.", type = "reflection")
+learnr2::question(
+  "In the bash Terminal, run cat data/expenses.csv. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -212,10 +254,16 @@ Consider a manufacturing company that has summarized its costs into five differe
 
 Add a chunk that reads `data/expenses.csv` and prints it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that reads data/expenses.csv and prints it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -234,10 +282,16 @@ Labor, at 31%, is the biggest cost, and cutting tools, at 3%, the smallest. Buil
 
 Replace the printing so that the chunk draws a pie chart of `percent`, with one slice for each `category`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the printing so that the chunk draws a pie chart of percent, with one slice for each category. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -259,10 +313,16 @@ Can your eye tell how different Buildings and Administration is from Workplace m
 
 Replace the pie chart with a bar plot of the same numbers, with horizontal bars sorted from the largest cost to the smallest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the pie chart with a bar plot of the same numbers, with horizontal bars sorted from the largest cost to the smallest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -283,10 +343,16 @@ The 5-point gap between Buildings and Administration and Workplace materials is 
 
 Give each bar its own color. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Give each bar its own color. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -307,10 +373,16 @@ Colors can be distracting when they are only used to brighten up the plot. These
 
 Color the Buildings and Administration bar to draw attention to it, make the other four bars gray, and remove the legend. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Color the Buildings and Administration bar to draw attention to it, make the other four bars gray, and remove the legend. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -331,10 +403,16 @@ An important principle to keep in mind is to use color to draw attention. The re
 
 ### Exercise 7
 
+In the bash Terminal, run `cat data/duke_hires_2010.csv`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-7
 #| echo: false
-learnr2::question("In the bash Terminal, run cat data/duke_hires_2010.csv. CP/CR.", type = "reflection")
+learnr2::question(
+  "In the bash Terminal, run cat data/duke_hires_2010.csv. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -363,10 +441,16 @@ The chapter's figure plots five years of Duke hiring, but only these twelve 2010
 
 Start a new chunk that reads `data/duke_hires_2010.csv` into an object called `duke_hires` and then sorts the months from the most hires to the fewest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that reads data/duke_hires_2010.csv into an object called duke_hires and then sorts the months from the most hires to the fewest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -388,10 +472,16 @@ July, with 780 hires, and August, with 610, top the list, and together they acco
 
 Replace the sorting with a line plot of `hires` by `month`. Keep the line that reads the file. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the sorting with a line plot of hires by month. Keep the line that reads the file. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -414,10 +504,16 @@ Hiring is flat at about 200 to 300 a month, jumps in June, peaks in July, and fa
 
 Add a large point that marks July in a color that draws attention. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a large point that marks July in a color that draws attention. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -442,10 +538,16 @@ Like the red bar, the colored point tells the reader where to look, but not why.
 
 Add a vertical line at July and a text annotation beside it that explains the spike: July is the start of Duke's fiscal year. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: simplicity-color-and-story-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a vertical line at July and a text annotation beside it that explains the spike: July is the start of Duke's fiscal year. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -471,12 +573,18 @@ For many graphs, an important aspect is the inclusion of information which is no
 
 ### Exercise 12
 
-Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Render.
+Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: simplicity-color-and-story-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -496,6 +604,7 @@ duke_hires |>
            label = "Hires peak in July, which\nis the start of Duke's\nfiscal year.") +
   scale_x_continuous(breaks = 1:12, labels = month.abb, minor_breaks = NULL) +
   expand_limits(y = 0) +
+  theme_minimal() +
   labs(title = "Duke Hires by Month, 2010",
        subtitle = "July and August alone brought nearly a third of the year's 4,380 hires",
        x = NULL,
@@ -509,12 +618,22 @@ The book's annotation says hires always peak in July, but one year of data can o
 
 ### Exercise 13
 
-Commit `analysis.qmd` and the `data` directory with the message `"Plot Duke hires by month"` and push.
+Commit `analysis.qmd` and the `data` directory with the message below, and push.
+
+```default
+Plot Duke hires by month
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: simplicity-color-and-story-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd and the data directory with the message below, and push. Plot Duke hires by month In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -534,10 +653,16 @@ This section's four principles, order matters, make the labels easy to read, pic
 
 ### Exercise 1
 
+In the bash Terminal, run `head data/brexit.csv`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-1
 #| echo: false
-learnr2::question("In the bash Terminal, run head data/brexit.csv. CP/CR.", type = "reflection")
+learnr2::question(
+  "In the bash Terminal, run head data/brexit.csv. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -562,10 +687,16 @@ In September 2019, YouGov asked Great Britain adults, "How well or badly do you 
 
 Start a new chunk that reads `data/brexit.csv` and prints it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that reads data/brexit.csv and prints it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -584,10 +715,16 @@ The Brexit survey results were broken down by region in Great Britain. Five regi
 
 Replace the printing so that the chunk calculates the total number of respondents giving each `opinion`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the printing so that the chunk calculates the total number of respondents giving each opinion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -607,10 +744,16 @@ read_csv("data/brexit.csv", show_col_types = FALSE) |>
 
 Replace the code in that chunk so that it calculates the total number of respondents. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the total number of respondents. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -630,10 +773,16 @@ The chapter says YouGov asked 1,639 Great Britain adults, but its own counts add
 
 Replace the code in that chunk with a bar chart of the total number of respondents giving each `opinion`, with the answers on the y-axis. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a bar chart of the total number of respondents giving each opinion, with the answers on the y-axis. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -655,10 +804,16 @@ The plot sorts the answers alphabetically, with Don't know at the bottom and Ver
 
 Order the bars by the number of respondents, with the longest bar at the top. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Order the bars by the number of respondents, with the longest bar at the top. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -680,10 +835,16 @@ Sometimes it makes sense to order the bars from tallest to shortest (or vice ver
 
 Put the bars in the order the survey offered the answers, with Very well at the top and Don't know at the bottom. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Put the bars in the order the survey offered the answers, with Very well at the top and Don't know at the bottom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -707,10 +868,16 @@ In this case, the best ordering is probably the one in which the questions were 
 
 Replace the code in that chunk so that it only reads `data/brexit.csv` and stores it as `brexit`, with `opinion` in the survey's order and `region` ordered from south to north: London, Rest of South, Midlands / Wales, North, and Scotland. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it only reads data/brexit.csv and stores it as brexit, with opinion in the survey's order and region ordered from south to north: London, Rest of South, Midlands / Wales, North, and Scotland. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -733,10 +900,16 @@ A categorical variable stored with its levels in a fixed order carries that orde
 
 Start a new chunk with a stacked bar chart of `brexit`, with one vertical bar for each `region`, divided into segments by `opinion`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a stacked bar chart of brexit, with one vertical bar for each region, divided into segments by opinion. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -757,10 +930,16 @@ The bars' heights mostly show how many people were polled in each region: 552 in
 
 Make the bars horizontal, with the regions on the y-axis. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Make the bars horizontal, with the regions on the y-axis. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -781,10 +960,16 @@ The easier the categories are to read, the more the reader will learn from the v
 
 Make each bar show the proportion of the region's respondents giving each answer, so that every bar has the same length. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Make each bar show the proportion of the region's respondents giving each answer, so that every bar has the same length. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -805,10 +990,16 @@ Stacked bar plots tell one part of a story. These proportions show that Scotland
 
 Replace the code in that chunk with a separate bar chart of the number of respondents giving each `opinion` for each `region`, side by side, with the answers on the y-axis in the survey's order. Use few enough tick marks that the numbers on the x-axes do not run together. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a separate bar chart of the number of respondents giving each opinion for each region, side by side, with the answers on the y-axis in the survey's order. Use few enough tick marks that the numbers on the x-axes do not run together. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -831,10 +1022,16 @@ Splitting one plot into a panel for each group is called faceting, and it shows 
 
 Return to the stacked bar chart of proportions, and color its segments with the cividis color scale. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: order-labels-purpose-and-color-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Return to the stacked bar chart of proportions, and color its segments with the cividis color scale. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -854,12 +1051,18 @@ Default or rainbow colors are not always the choice which will best distinguish 
 
 ### Exercise 14
 
-Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Render.
+Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: order-labels-purpose-and-color-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -872,6 +1075,7 @@ brexit |>
   geom_col(position = position_fill(reverse = TRUE)) +
   scale_fill_viridis_d(option = "cividis") +
   scale_x_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "How well or badly do you think the government are doing\nat handling Britain's exit from the European Union?",
        subtitle = "Very badly was the top answer in every region, from 43% in Midlands / Wales to 63% in Scotland",
        x = NULL,
@@ -888,12 +1092,22 @@ Labels should be clear and oriented horizontally for the reader. Don't forget ti
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Plot Brexit opinion by region"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Plot Brexit opinion by region
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: order-labels-purpose-and-color-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Plot Brexit opinion by region In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -920,10 +1134,16 @@ Many sentences in this tutorial come from the chapter, used under the book's [CC
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -942,10 +1162,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###

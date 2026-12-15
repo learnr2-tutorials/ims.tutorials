@@ -34,7 +34,7 @@ This tutorial covers [Chapter 19: Inference for a single mean](https://openintro
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-a-single-mean`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `inference-single-mean`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for a Single Mean"` and your name as the author. In a bash Terminal, render it:
 
@@ -48,10 +48,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named inference-single-mean. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for a Single Mean\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -68,18 +74,24 @@ In this tutorial, we focus on the sample mean (instead of, for example, the samp
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -89,19 +101,25 @@ The important data structure for this tutorial is a numeric response variable (t
 
 Add **[cherryblossom](https://openintrostat.github.io/cherryblossom/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add cherryblossom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(cherryblossom)
-````
+```
 
 ###
 
@@ -111,20 +129,26 @@ library(cherryblossom)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(cherryblossom)
 library(infer)
-````
+```
 
 ###
 
@@ -140,10 +164,16 @@ Fortunately, as it did in previous chapters for the sample proportion, bootstrap
 
 Add a chunk that prints `run17`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints run17. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -162,10 +192,16 @@ Each of the 19,961 rows is one runner, and `net_sec` is that runner's finishing 
 
 Replace the code in that chunk so that it counts the runners in each `event`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the runners in each event. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -185,10 +221,16 @@ run17 |>
 
 Replace the code in that chunk so that it calculates, for each event, the number of runners, the number with a missing finishing time, and the average finishing time in minutes. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each event, the number of runners, the number with a missing finishing time, and the average finishing time in minutes. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -211,10 +253,16 @@ Three 5K runners have no time at all, while every 10-mile runner has one. The 5K
 
 Replace the code in that chunk with a histogram of the finishing times, in minutes, of the 10 Mile runners only, with bars 5 minutes wide. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the finishing times, in minutes, of the 10 Mile runners only, with bars 5 minutes wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -236,10 +284,16 @@ The right tail stops at 140 minutes, with 242 runners in the last bar and none b
 
 Replace the code in that chunk so that it calculates the number of 10 Mile runners and the mean and standard deviation of their finishing times in minutes. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the number of 10 Mile runners and the mean and standard deviation of their finishing times in minutes. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -262,10 +316,16 @@ Because `run17` holds every 10-mile finisher, 97.8 minutes is the population mea
 
 Start a new chunk that keeps only the 10 Mile runners, sets the seed to 1, draws a random sample of 100 of them, and adds a column `time` with each finishing time in minutes. Store the result as `run17_sample`, and print it. These are the chapter's own steps, so you should get the chapter's 100 runners. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that keeps only the 10 Mile runners, sets the seed to 1, draws a random sample of 100 of them, and adds a column time with each finishing time in minutes. Store the result as run17_sample, and print it. These are the chapter's own steps, so you should get the chapter's 100 runners. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -290,10 +350,16 @@ The data come from a simple random sample of all participants, so the observatio
 
 Replace the line that prints `run17_sample` with the number of runners, the mean, the standard deviation, the minimum, and the maximum of `time`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints run17_sample with the number of runners, the mean, the standard deviation, the minimum, and the maximum of time. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -323,10 +389,16 @@ Our mean of 98.8 and standard deviation of 16.6 minutes are the chapter's number
 
 Start a new chunk that draws one bootstrap sample: 100 runners drawn at random, with replacement, from `run17_sample`. Set a seed first. Calculate the sample's mean time and how many different runners it contains. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that draws one bootstrap sample: 100 runners drawn at random, with replacement, from run17_sample. Set a seed first. Calculate the sample's mean time and how many different runners it contains. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -351,10 +423,16 @@ Only 64 of the 100 runners made it into our bootstrap sample, some of them more 
 
 Replace the code in that chunk so that it uses **infer** to draw 10,000 bootstrap samples from `run17_sample`, calculates the mean `time` of each, and stores the result as `boot_means`. Keep the seed. Print `boot_means`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to draw 10,000 bootstrap samples from run17_sample, calculates the mean time of each, and stores the result as boot_means. Keep the seed. Print boot_means. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -381,10 +459,16 @@ By summarizing each of the bootstrap samples (here, using the sample mean), we s
 
 Start a new chunk that calculates the standard deviation of the 10,000 bootstrapped means in `boot_means`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates the standard deviation of the 10,000 bootstrapped means in boot_means. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -404,10 +488,16 @@ The standard deviation calculated on the bootstrapped means is referred to as th
 
 Replace the code in that chunk so that it uses **infer** to calculate a 95% percentile confidence interval from `boot_means`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate a 95% percentile confidence interval from boot_means. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -427,10 +517,16 @@ The bootstrap percentile confidence interval is found by locating the middle 90%
 
 The chapter also builds a bootstrap SE interval: the point estimate plus and minus 2 bootstrap standard errors. Replace the code in that chunk so that it calculates the mean of `time` in `run17_sample`, the standard deviation of the means in `boot_means`, and the lower and upper ends of that interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter also builds a bootstrap SE interval: the point estimate plus and minus 2 bootstrap standard errors. Replace the code in that chunk so that it calculates the mean of time in run17_sample, the standard deviation of the means in boot_means, and the lower and upper ends of that interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -453,10 +549,16 @@ The SE interval, 95.5 to 102.1, is close to the percentile interval, 95.5 to 101
 
 The chapter bootstraps other statistics, too. Replace the code in that chunk so that it uses **infer** to draw 10,000 bootstrap samples from `run17_sample`, calculates the standard deviation of `time` in each, and returns a 90% percentile confidence interval. Set a seed first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter bootstraps other statistics, too. Replace the code in that chunk so that it uses infer to draw 10,000 bootstrap samples from run17_sample, calculates the standard deviation of time in each, and returns a 90% percentile confidence interval. Set a seed first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -480,10 +582,16 @@ Although there is a mathematical model which describes how $s$ varies from sampl
 
 Replace the code in that chunk with a histogram of the bootstrapped means in `boot_means`, with bars half a minute wide. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the bootstrapped means in boot_means, with bars half a minute wide. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -502,12 +610,18 @@ The bootstrapped means pile up around 98.8 in a symmetric bell, from 91.7 to 105
 
 ### Exercise 15
 
-Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in `run17` with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Render.
+Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in `run17` with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-15
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in run17 with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -529,6 +643,7 @@ boot_means |>
   geom_vline(xintercept = c(boot_ci$lower_ci, boot_ci$upper_ci),
              linetype = "dashed") +
   geom_vline(xintercept = true_mean, color = "red") +
+  theme_minimal() +
   labs(title = "Bootstrapped Mean Finishing Times, 2017 Cherry Blossom 10 Mile",
        subtitle = "The 95% interval, 95.5 to 101.9 minutes, captures the true mean of all runners, 97.8",
        x = "Bootstrapped Mean Finishing Time (minutes)",
@@ -542,12 +657,22 @@ As you might guess, the larger the random sample, the more accurately that sampl
 
 ### Exercise 16
 
-Commit `analysis.qmd` with the message `"Bootstrap the Cherry Blossom sample"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Bootstrap the Cherry Blossom sample
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: bootstrap-confidence-interval-for-a-mean-16
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Bootstrap the Cherry Blossom sample In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -569,10 +694,16 @@ As with the sample proportion, the variability of the sample mean is well descri
 
 Start a new chunk that calculates, from `run17_sample`, the number of runners, the mean and standard deviation of `time`, and the standard error of the mean from the formula: the standard deviation divided by the square root of the number of runners. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that calculates, from run17_sample, the number of runners, the mean and standard deviation of time, and the standard error of the mean from the formula: the standard deviation divided by the square root of the number of runners. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -595,10 +726,16 @@ The formula's 1.66 minutes, the chapter's number, is close to the 1.64 from the 
 
 The model has two conditions, independence and normality, and a random sample satisfies the first. To check the second, replace the code in that chunk with a histogram of `time` in `run17_sample`, with bars 5 minutes wide, as in the chapter. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The model has two conditions, independence and normality, and a random sample satisfies the first. To check the second, replace the code in that chunk with a histogram of time in run17_sample, with bars 5 minutes wide, as in the chapter. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -619,10 +756,16 @@ If the sample size $n$ is large and there are no **particularly extreme** outlie
 
 Replace the histogram with a box plot of `time` in `run17_sample`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the histogram with a box plot of time in run17_sample. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -645,10 +788,16 @@ It's often helpful to also visualize the data using a box plot to assess skewnes
 
 Replace the code in that chunk with a plot of four curves from −5 to 5, in different colors: the standard normal distribution and the $t$-distributions with 2, 8, and 99 degrees of freedom. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a plot of four curves from −5 to 5, in different colors: the standard normal distribution and the $t$-distributions with 2, 8, and 99 degrees of freedom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -674,10 +823,16 @@ Your $t$-distribution with 2 degrees of freedom, like the book's below, has tail
 
 Replace the plot with a table with one row for each of 2, 8, 18, 99, and infinite degrees of freedom. For each, show the $t$ cutoff that leaves 2.5% in the upper tail, and the proportion of the $t$-distribution more than 3 units from 0. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the plot with a table with one row for each of 2, 8, 18, 99, and infinite degrees of freedom. For each, show the $t$ cutoff that leaves 2.5% in the upper tail, and the proportion of the $t$-distribution more than 3 units from 0. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -700,10 +855,16 @@ In general, we'll use a $t$-distribution with $df = n - 1$ to model the sample m
 
 Before using the formula, recall the bootstrap's 95% interval, 95.5 to 101.9 minutes. Replace the code in that chunk so that it calculates, from `run17_sample`, the number of runners, the mean of `time`, the standard error, $t^{\star}$ for a 95% interval with $n - 1$ degrees of freedom, the margin of error, and the lower and upper ends of the 95% $t$-interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Before using the formula, recall the bootstrap's 95% interval, 95.5 to 101.9 minutes. Replace the code in that chunk so that it calculates, from run17_sample, the number of runners, the mean of time, the standard error, $t^{\\star}$ for a 95% interval with $n - 1$ degrees of freedom, the margin of error, and the lower and upper ends of the 95% $t$-interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -729,10 +890,16 @@ The $t$-interval, 95.5 to 102.1 minutes, nearly matches the bootstrap's 95.5 to 
 
 Replace the code in that chunk so that it counts how many of the 100 runners in `run17_sample` have a `time` inside that 95% $t$-interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts how many of the 100 runners in run17_sample have a time inside that 95% $t$-interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -755,10 +922,16 @@ Only 15 of the 100 runners finished inside the 95% interval, because a confidenc
 
 Now the test. The null hypothesis is that the 2017 mean equals 2006's 93.29 minutes, and the alternative is that it is different. Start a new chunk that uses **infer** to create `null_means`: the means of 10,000 bootstrap samples from `run17_sample`, generated as if the null hypothesis were true. Set a seed first. Print `null_means`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Now the test. The null hypothesis is that the 2017 mean equals 2006's 93.29 minutes, and the alternative is that it is different. Start a new chunk that uses infer to create null_means: the means of 10,000 bootstrap samples from run17_sample, generated as if the null hypothesis were true. Set a seed first. Print null_means. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -784,10 +957,16 @@ To make the null true, **infer** subtracts 5.49 minutes from every runner's time
 
 Replace the line that prints `null_means` with the two-sided p-value for the observed mean of `time` in `run17_sample`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints null_means with the two-sided p-value for the observed mean of time in run17_sample. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -814,10 +993,16 @@ Only 3 of our 10,000 null means reached 98.8, and **infer** doubles that tail to
 
 Now the formula. Start a new chunk that calculates, from `run17_sample`, the number of runners, the mean of `time`, the standard error, the T score of the mean against the null value of 93.29, and the two-sided p-value from the $t$-distribution with $n - 1$ degrees of freedom. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Now the formula. Start a new chunk that calculates, from run17_sample, the number of runners, the mean of time, the standard error, the T score of the mean against the null value of 93.29, and the two-sided p-value from the $t$-distribution with $n - 1$ degrees of freedom. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -841,10 +1026,16 @@ The Z score and T score are computed in the exact same way and are conceptually 
 
 Replace the code in that chunk so that it runs the same two-sided $t$-test with **infer**'s own tool for it. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it runs the same two-sided $t$-test with infer's own tool for it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -864,10 +1055,16 @@ One line returns the T score, the 99 degrees of freedom, the p-value, and the 95
 
 Replace the code in that chunk with a histogram of `null_means`, on a density scale, with bars half a minute wide. Draw over it the curve the mathematical model implies for the sample mean under the null: a $t$-distribution with 99 degrees of freedom, centered at 93.29 and scaled by the standard error. Add a dashed line at the observed mean. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: mathematical-model-for-a-mean-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of null_means, on a density scale, with bars half a minute wide. Draw over it the curve the mathematical model implies for the sample mean under the null: a $t$-distribution with 99 degrees of freedom, centered at 93.29 and scaled by the standard error. Add a dashed line at the observed mean. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -890,12 +1087,18 @@ The $t$ curve's slightly thicker tails are why its p-value, 0.0013, is larger th
 
 ### Exercise 13
 
-Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Render.
+Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -911,6 +1114,7 @@ null_means |>
   geom_histogram(aes(y = after_stat(density)), binwidth = 0.5, fill = "gray70") +
   geom_function(fun = \(x) dt((x - 93.29) / se, df = 99) / se, linewidth = 1) +
   geom_vline(xintercept = 93.29 + c(-gap, gap), linetype = "dashed") +
+  theme_minimal() +
   labs(title = "Mean 10 Mile Times If 2017 Runners Matched 2006's 93.29 Minutes",
        subtitle = "The 2017 mean of 98.8 is far in the tail: p = 0.0006 by simulation, 0.0013 by the t-test",
        x = "Mean Finishing Time of 100 Runners (minutes)",
@@ -924,12 +1128,22 @@ Because the p-value is smaller than 0.05, we reject the null hypothesis. That is
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Test the 2017 runners with the t-distribution"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test the 2017 runners with the t-distribution
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: mathematical-model-for-a-mean-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test the 2017 runners with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -958,15 +1172,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-a-single-mean/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/inference-single-mean/blob/main/analysis.qmd`.
 
 ###
 
@@ -980,15 +1200,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-a-single-mean/`.
+Your answer should look like `https://your-github-username.github.io/inference-single-mean/`.
 
 ###
 

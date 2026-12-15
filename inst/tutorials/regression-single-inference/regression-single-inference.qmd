@@ -40,7 +40,7 @@ This tutorial covers [Chapter 24: Inference for linear regression with a single 
 
 ### Exercise 1
 
-You should be doing this tutorial in a repo named `inference-for-linear-regression-with-a-single-predictor`. If you are not, create one and then connect to it.
+You should be doing this tutorial in a repo named `regression-single-inference`. If you are not, create one and then connect to it.
 
 Create a new file, `analysis.qmd`, with the title `"Inference for Linear Regression with a Single Predictor"` and your name as the author. In a bash Terminal, render it:
 
@@ -54,10 +54,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named regression-single-inference. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Inference for Linear Regression with a Single Predictor\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -74,18 +80,24 @@ In particular, we will use the least squares regression line to test whether the
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -95,19 +107,25 @@ Many of the inferential ideas are remarkably similar to those covered in previou
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -117,20 +135,26 @@ library(openintro)
 
 Add **[infer](https://infer.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add infer to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
-````
+```
 
 ###
 
@@ -140,21 +164,27 @@ library(infer)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(infer)
 library(broom)
-````
+```
 
 ###
 
@@ -172,10 +202,16 @@ This section measures that variation in 100 births in two ways: by shuffling, to
 
 Start a new chunk that prints `births14`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints births14. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -194,10 +230,16 @@ Each of the 1,000 rows is one birth, from a random sample of the births recorded
 
 Replace the code in that chunk so that it counts the missing values in each column of `births14`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the missing values in each column of births14. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -217,10 +259,16 @@ Father's age, `fage`, is missing for 114 births, `visits` for 56, `gained` for 4
 
 Replace the code in that chunk so that it drops every row of `births14` with a missing value in any column and counts the rows that remain. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it drops every row of births14 with a missing value in any column and counts the rows that remain. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -241,10 +289,16 @@ Dropping incomplete rows leaves 794 births and throws away 206, mostly for a mis
 
 Replace the code in that chunk so that it creates `births14_100` as the chapter does: drop the rows with any missing value, then take a random sample of 100 of the births that remain. Set a seed of 47 first, the one the chapter used. Print `births14_100`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates births14_100 as the chapter does: drop the rows with any missing value, then take a random sample of 100 of the births that remain. Set a seed of 47 first, the one the chapter used. Print births14_100. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -270,10 +324,16 @@ With a seed of 47, these are the chapter's own 100 births. The scientific resear
 
 Start a new chunk with a scatterplot of `weight` against `weeks` from `births14_100`, with the least squares line and no shaded band. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a scatterplot of weight against weeks from births14_100, with the least squares line and no shaded band. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -295,10 +355,16 @@ Most births fall between 36 and 42 weeks, while a few very early ones, like a 2-
 
 Replace the code in that chunk with a linear model predicting `weight` from `weeks`, using `births14_100`. Show only the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a linear model predicting weight from weeks, using births14_100. Show only the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -319,10 +385,16 @@ Each extra week of gestation goes with 0.335 more pounds of baby, on average. Th
 
 Replace the code in that chunk so that it shuffles `weight` across the 100 births once, as if weight and weeks were unrelated, and calculates the slope of the least squares line for the shuffled data. Set a seed of 24 first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shuffles weight across the 100 births once, as if weight and weeks were unrelated, and calculates the slope of the least squares line for the shuffled data. Set a seed of 24 first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -346,10 +418,16 @@ Our shuffled slope is -0.027, nowhere near 0.335. Each `weight` value is randoml
 
 Change the code so that it shuffles `weight` 1,000 times, calculating the slope for each shuffle, and stores the 1,000 slopes as `weeks_null`. Keep the seed of 24. Below that, show the smallest and the largest of the 1,000 slopes. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that it shuffles weight 1,000 times, calculating the slope for each shuffle, and stores the 1,000 slopes as weeks_null. Keep the seed of 24. Below that, show the smallest and the largest of the 1,000 slopes. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -376,10 +454,16 @@ Our 1,000 shuffled slopes run from -0.178 to 0.200. If indeed there were no line
 
 Replace the smallest and largest slopes with the number of shuffled slopes at least as far from zero as the observed slope, 0.335, and the proportion of the 1,000 that number is. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the smallest and largest slopes with the number of shuffled slopes at least as far from zero as the observed slope, 0.335, and the proportion of the 1,000 that number is. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -407,10 +491,16 @@ None of the 1,000 shuffles came near 0.335, so the p-value is below 1 in 1,000 a
 
 Replace the code in that chunk with a linear model predicting `weight` from `mage`, the mother's age, using `births14_100`. Show only the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a linear model predicting weight from mage, the mother's age, using births14_100. Show only the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -431,10 +521,16 @@ The observed slope is 0.036 pounds of baby per year of the mother's age. The rel
 
 Replace the code in that chunk so that it resamples the 100 births with replacement 1,000 times, calculates the slope of `weight` on `mage` for each resample, and stores the 1,000 slopes as `mage_boot`. Set a seed of 24 first. Print `mage_boot`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it resamples the 100 births with replacement 1,000 times, calculates the slope of weight on mage for each resample, and stores the 1,000 slopes as mage_boot. Set a seed of 24 first. Print mage_boot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -459,10 +555,16 @@ When sampling in the linear model case, consider each observation to be a single
 
 Replace the line that prints `mage_boot` with the 95% bootstrap percentile confidence interval for the slope. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the line that prints mage_boot with the 95% bootstrap percentile confidence interval for the slope. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -488,10 +590,16 @@ Our interval, (-0.004, 0.073), is close to the chapter's (-0.01, 0.081). The CI 
 
 Replace the confidence interval with a histogram of the 1,000 slopes in `mage_boot`, with dashed vertical lines at the two ends of the 95% percentile interval. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the confidence interval with a histogram of the 1,000 slopes in mage_boot, with dashed vertical lines at the two ends of the 95% percentile interval. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -521,12 +629,18 @@ The bootstrapped slopes form a hill centered near the observed 0.036, and the le
 
 ### Exercise 14
 
-Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Render.
+Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-14
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -549,6 +663,7 @@ mage_boot |>
   geom_vline(xintercept = c(mage_ci$lower_ci, mage_ci$upper_ci),
              linetype = "dashed") +
   geom_vline(xintercept = 0, color = "red") +
+  theme_minimal() +
   labs(title = "Bootstrapped Slopes for Baby's Weight on Mother's Age",
        subtitle = "The 95% interval, -0.004 to 0.073 pounds per year, includes zero: the slope might be null",
        x = "Bootstrapped Slope (pounds of birth weight per year of mother's age)",
@@ -562,12 +677,22 @@ We are 95% confident that for the model describing the population of births, pre
 
 ### Exercise 15
 
-Commit `analysis.qmd` with the message `"Simulate slopes for births"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Simulate slopes for births
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: randomization-and-bootstrapping-for-the-slope-15
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Simulate slopes for births In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -589,10 +714,16 @@ When certain technical conditions apply, it is convenient to use mathematical ap
 
 Start a new chunk that prints `midterms_house`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that prints midterms_house. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -611,10 +742,16 @@ The set of House elections occurring during the middle of a Presidential term ar
 
 Replace the code in that chunk so that it shows the elections with an unemployment rate above 15%. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it shows the elections with an unemployment rate above 15%. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -634,10 +771,16 @@ The data for the Great Depression (1934 and 1938) were removed because the unemp
 
 Replace the code in that chunk with a linear model predicting `house_change`, the percent change in the number of seats of the President's party, from `unemp`, leaving out the 1935 and 1939 rows. Show the whole coefficient table. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a linear model predicting house_change, the percent change in the number of seats of the President's party, from unemp, leaving out the 1935 and 1939 rows. Show the whole coefficient table. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -658,10 +801,16 @@ The line is -7.36 - 0.890 × `unemp`, the chapter's own. The row labeled `unemp`
 
 Keep only the `unemp` row, and add a column that divides the estimate by its standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Keep only the unemp row, and add a column that divides the estimate by its standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -684,10 +833,16 @@ The null value is 0, so the T score is (-0.890 - 0) / 0.835 = -1.07, the `statis
 
 Add a column with the two-sided p-value for that T score from a t-distribution with 27 degrees of freedom, which is the 29 elections minus 2. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the two-sided p-value for that T score from a t-distribution with 27 degrees of freedom, which is the 29 elections minus 2. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -711,10 +866,16 @@ The p-value by hand, 0.296, matches the software's. The data do not provide conv
 
 Check the mathematical model against a simulation. Replace the code in that chunk with a randomization test of the same slope: shuffle `house_change` 1,000 times across the 29 elections, calculate the slope for each shuffle, and find the two-sided p-value for the observed slope of -0.890. Set a seed of 24 first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Check the mathematical model against a simulation. Replace the code in that chunk with a randomization test of the same slope: shuffle house_change 1,000 times across the 29 elections, calculate the slope for each shuffle, and find the two-sided p-value for the observed slope of -0.890. Set a seed of 24 first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -740,10 +901,16 @@ Our randomization p-value is 0.322, close to the t-distribution's 0.296. If ther
 
 Replace the code in that chunk with a plot of the residuals from the model in Exercise 3 against `year`, with a dashed horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a plot of the residuals from the model in Exercise 3 against year, with a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -768,10 +935,16 @@ The residuals swing above and below zero every election or few, with no steady d
 
 `elmhurst` is a random sample of 50 Elmhurst College students, with `family_income` and `gift_aid` both in thousands of dollars. Replace the code in that chunk with a linear model predicting `gift_aid` from `family_income`, using `elmhurst`. Show the whole coefficient table. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "elmhurst is a random sample of 50 Elmhurst College students, with family_income and gift_aid both in thousands of dollars. Replace the code in that chunk with a linear model predicting gift_aid from family_income, using elmhurst. Show the whole coefficient table. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -791,10 +964,16 @@ The point estimate of the slope of the line is -0.0431, the standard error of th
 
 Keep only the `family_income` row, and add three columns: the t cutoff for a 95% confidence interval with 48 degrees of freedom, which is the 50 students minus 2, and the lower and upper ends of the interval, the estimate plus or minus that cutoff times the standard error. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Keep only the family_income row, and add three columns: the t cutoff for a 95% confidence interval with 48 degrees of freedom, which is the 50 students minus 2, and the lower and upper ends of the interval, the estimate plus or minus that cutoff times the standard error. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -818,10 +997,16 @@ Our interval, (-0.0648, -0.0213), matches the chapter's (-0.0648, -0.0214) excep
 
 Check the interval against a simulation. Replace the code in that chunk so that it resamples the 50 students with replacement 1,000 times, calculates the slope of `gift_aid` on `family_income` for each resample, and finds the 95% bootstrap percentile interval. Set a seed of 24 first. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Check the interval against a simulation. Replace the code in that chunk so that it resamples the 50 students with replacement 1,000 times, calculates the slope of gift_aid on family_income for each resample, and finds the 95% bootstrap percentile interval. Set a seed of 24 first. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -845,10 +1030,16 @@ Our bootstrap interval, (-0.0692, -0.0210), nearly matches the t interval, and b
 
 Replace the code in that chunk with a histogram of the residuals from the model predicting `gift_aid` from `family_income`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a histogram of the residuals from the model predicting gift_aid from family_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -870,10 +1061,16 @@ The residuals run from about -10 to 12 thousand dollars, centered on zero and ro
 
 Replace the histogram with a residual plot: the residuals against `family_income`, with a dashed horizontal line at zero. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the histogram with a residual plot: the residuals against family_income, with a dashed horizontal line at zero. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -896,12 +1093,18 @@ The technical conditions are often remembered using the **LINE** mnemonic: **lin
 
 ### Exercise 13
 
-Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Render.
+Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -914,6 +1117,7 @@ lm(gift_aid ~ family_income, data = elmhurst) |>
   ggplot(aes(x = family_income, y = .resid)) +
   geom_point() +
   geom_hline(yintercept = 0, linetype = "dashed") +
+  theme_minimal() +
   labs(title = "Residuals from Predicting Gift Aid by Family Income",
        subtitle = "No curve, no outliers, and an even spread: the conditions for the t-test look reasonable",
        x = "Family Income ($1,000s)",
@@ -927,12 +1131,22 @@ The trend appears to be linear, the data fall around the line with no obvious ou
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Test and estimate slopes with the t-distribution"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Test and estimate slopes with the t-distribution
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: the-mathematical-model-and-its-conditions-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Test and estimate slopes with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -963,15 +1177,21 @@ Many sentences in this tutorial, and its figures, come from the chapter, used un
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://github.com/your-github-username/inference-for-linear-regression-with-a-single-predictor/blob/main/analysis.qmd`.
+Your answer should look like `https://github.com/your-github-username/regression-single-inference/blob/main/analysis.qmd`.
 
 ###
 
@@ -985,15 +1205,21 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
 
-Your answer should look like `https://your-github-username.github.io/inference-for-linear-regression-with-a-single-predictor/`.
+Your answer should look like `https://your-github-username.github.io/regression-single-inference/`.
 
 ###
 

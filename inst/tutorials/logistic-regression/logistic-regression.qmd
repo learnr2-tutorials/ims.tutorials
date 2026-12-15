@@ -56,10 +56,16 @@ Create a `.gitignore` with `analysis_files` followed by a blank line. Commit and
 
 If `show_file()` fails, it is probably because you have not yet loaded `library(learnr2)` in the R Terminal.
 
+In the R Terminal, run `show_file(".gitignore")`. CP/CR.
+
 ```{r}
 #| label: introduction-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file(".gitignore"). CP/CR.', type = "reflection")
+learnr2::question(
+  "You should be doing this tutorial in a repo named logistic-regression. If you are not, create one and then connect to it. Create a new file, analysis.qmd, with the title \"Logistic Regression\" and your name as the author. In a bash Terminal, render it: quarto render analysis.qmd Open analysis.html with Live Server (right-click it in the Explorer → Open with Live Server) and keep the tab open. It refreshes on every render. Going forward, we will just tell you to \"Render\" when we want you to take these steps. Create a .gitignore with analysis_files followed by a blank line. Commit and push. Use AI however you like. If show_file() fails, it is probably because you have not yet loaded library(learnr2) in the R Terminal. In the R Terminal, run show_file(\".gitignore\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -76,18 +82,24 @@ analysis_files
 
 Add a chunk to `analysis.qmd` that loads the **[tidyverse](https://www.tidyverse.org/)**, with `#| message: false` so the startup messages stay out of the rendered page. Add `execute: echo: false` to the YAML header. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk to analysis.qmd that loads the tidyverse, with #| message: false so the startup messages stay out of the rendered page. Add execute: echo: false to the YAML header. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
-````
+```
 
 ###
 
@@ -97,19 +109,25 @@ Logistic regression is a type of *generalized linear model (GLM)* for response v
 
 Add **[openintro](https://openintrostat.github.io/openintro/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add openintro to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
-````
+```
 
 ###
 
@@ -119,20 +137,26 @@ library(openintro)
 
 Add **[broom](https://broom.tidymodels.org/)** to that chunk. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: introduction-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add broom to that chunk. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
 
-````{verbatim}
+```{.output}
 #| message: false
 library(tidyverse)
 library(openintro)
 library(broom)
-````
+```
 
 ###
 
@@ -146,10 +170,16 @@ Logistic regression is a generalized linear model where the outcome is a two-lev
 
 Add a chunk that prints `resume`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a chunk that prints resume. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -168,10 +198,16 @@ Each of the 4,870 rows is one fake resume sent to a real job ad in Boston or Chi
 
 Replace the code in that chunk so that it counts the resumes by `received_callback`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the resumes by received_callback. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -191,10 +227,16 @@ Only 392 of the 4,870 resumes, about 8%, got a callback. The response variable o
 
 Replace the code in that chunk so that it counts the resumes by both `race` and `gender`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it counts the resumes by both race and gender. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -214,10 +256,16 @@ The race counts are equal, 2,435 each, but 3,746 resumes carry women's names and
 
 Replace the code in that chunk so that it calculates, for each `job_type`, the number of resumes and the proportion with a woman's name, from highest proportion to lowest. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates, for each job_type, the number of resumes and the proportion with a woman's name, from highest proportion to lowest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -240,10 +288,16 @@ Almost every secretary (98.1%), clerical (96.2%), and supervisor (95.5%) resume 
 
 Replace the code in that chunk so that it calculates the callback rate for each combination of `race` and `gender`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the callback rate for each combination of race and gender. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -264,10 +318,16 @@ Resumes with White names got callbacks 9.9% (women) and 8.9% (men) of the time, 
 
 Replace the code in that chunk so that it creates `resume_data`, keeping only the nine variables the chapter models: `received_callback`, `job_city`, `college_degree`, `years_experience`, `honors`, `military`, `has_email_address`, `race`, and `gender`, with `gender` renamed `sex`. Print `resume_data`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that it creates resume_data, keeping only the nine variables the chapter models: received_callback, job_city, college_degree, years_experience, honors, military, has_email_address, race, and gender, with gender renamed sex. Print resume_data. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -290,10 +350,16 @@ The chapter keeps the outcome and 8 attributes that were randomly assigned, sett
 
 Change the code so that `sex` reads `man` and `woman`, with `woman` as the first level; `race` reads `Black` and `White`; and the five 0/1 variables (`received_callback`, `college_degree`, `honors`, `military`, and `has_email_address`) are categorical rather than numbers. Keep printing `resume_data`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the code so that sex reads man and woman, with woman as the first level; race reads Black and White; and the five 0/1 variables (received_callback, college_degree, honors, military, and has_email_address) are categorical rather than numbers. Keep printing resume_data. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -320,10 +386,16 @@ Many of the variables are indicator variables, meaning they take the value 1 if 
 
 Start a new chunk that uses `resume_data` to calculate the number of resumes and the callback rate for resumes with and without `honors`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk that uses resume_data to calculate the number of resumes and the callback rate for resumes with and without honors. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -345,10 +417,16 @@ Resumes listing any type of honors, such as employee of the month, got callbacks
 
 Add a column with the logit of each callback rate: the natural log of the rate divided by one minus the rate. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the logit of each callback rate: the natural log of the rate divided by one minus the rate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -373,10 +451,16 @@ The *logit transformation* turns 7.6% into -2.50 and 16.3% into -1.63, both near
 
 Replace the code in that chunk with a logistic regression of `received_callback` on `honors`, using `resume_data`. Show only the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a logistic regression of received_callback on honors, using resume_data. Show only the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -397,10 +481,16 @@ The intercept, -2.50, is the logit for resumes without honors, and -2.50 + 0.867
 
 Replace the code in that chunk so that, from the same model, it calculates the predicted probability of a callback for a resume without honors and for one with honors. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, from the same model, it calculates the predicted probability of a callback for a resume without honors and for one with honors. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -421,10 +511,16 @@ To convert from values on the logistic regression scale to the probability scale
 
 Replace the code in that chunk with a plot of the logit curve: probability on the y-axis against its logit on the x-axis, for logits from -5 to 6. Add the two callback rates, with and without honors, as points on the curve. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: modelling-the-probability-of-an-event-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk with a plot of the logit curve: probability on the y-axis against its logit on the x-axis, for logits from -5 to 6. Add the two callback rates, with and without honors, as points on the curve. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -447,12 +543,18 @@ The curve is flat near 0 and 1 and steep in the middle, so one step on the logit
 
 ### Exercise 13
 
-Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Render.
+Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: modelling-the-probability-of-an-event-13
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -472,6 +574,7 @@ resume_data |>
   geom_text(aes(label = label), hjust = -0.15, vjust = 1.2) +
   scale_x_continuous(limits = c(-5, 6)) +
   scale_y_continuous(labels = scales::label_percent()) +
+  theme_minimal() +
   labs(title = "The Logit Transformation and Resume Callbacks",
        subtitle = "Listing honors moves a resume 0.87 up the logit scale, from a 7.6% to a 16.3% callback rate",
        x = "Logit of the Callback Probability",
@@ -485,12 +588,22 @@ While the precise choice of a logit function isn't intuitive, it is based on the
 
 ### Exercise 14
 
-Commit `analysis.qmd` with the message `"Model callbacks with honors"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model callbacks with honors
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: modelling-the-probability-of-an-event-14
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model callbacks with honors In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -512,10 +625,16 @@ While knowing whether a resume listed honors provides some signal when predictin
 
 Start a new chunk with a logistic regression of `received_callback` on all eight other variables in `resume_data`. Show only the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-1
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Start a new chunk with a logistic regression of received_callback on all eight other variables in resume_data. Show only the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -538,10 +657,16 @@ Every estimate is on the logit scale: `raceWhite`, at 0.442, raises the logit of
 
 Replace the code in that chunk so that, for the same model, it shows only the AIC and the number of observations. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-2
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, for the same model, it shows only the AIC and the number of observations. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -564,10 +689,16 @@ The full model's *Akaike information criterion (AIC)* is 2677.25, from all 4,870
 
 Change the model in that chunk by dropping `college_degree`. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-3
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Change the model in that chunk by dropping college_degree. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -590,10 +721,16 @@ Dropping `college_degree` lowers the AIC from 2677.25 to 2675.55, and with AIC, 
 
 Replace the code in that chunk so that, for the model without `college_degree`, it shows only the term and the estimate for each coefficient. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-4
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, for the model without college_degree, it shows only the term and the estimate for each coefficient. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -616,10 +753,16 @@ The `raceWhite` estimate barely moves, from 0.442 to 0.443. The predictors in th
 
 Replace the model in that chunk with one that has `race` as its only predictor. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-5
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the model in that chunk with one that has race as its only predictor. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -640,10 +783,16 @@ Even alone, `raceWhite` is 0.438, because random assignment kept race unrelated 
 
 Replace the code in that chunk so that, from the model without `college_degree`, it calculates the predicted probability of a callback for the chapter's example applicant: a job in Chicago, 14 years of experience, no honors, no military experience, an email address, and a first name that implies a White man. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-6
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace the code in that chunk so that, from the model without college_degree, it calculates the predicted probability of a callback for the chapter's example applicant: a job in Chicago, 14 years of experience, no honors, no military experience, an email address, and a first name that implies a White man. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -669,10 +818,16 @@ The model gives 0.0835, the chapter's answer for this applicant. Every predictor
 
 Add a second applicant who is identical except for a first name that implies a Black man. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-7
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a second applicant who is identical except for a first name that implies a Black man. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -698,10 +853,16 @@ Only the name changed, and the probability fell from 0.0835 to 0.0553. The model
 
 Add a column with the number of applications each applicant would need to send, on average, to get one callback. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-8
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Add a column with the number of applications each applicant would need to send, on average, to get one callback. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -728,10 +889,16 @@ About 12 applications per callback for the White applicant, about 18 for the Bla
 
 The chapter's last section imagines a large company that is 20% women and 80% men, where 10% of each sex is prejudiced against the other, and 5 random colleagues review each person up for promotion. Replace the code in that chunk with a small table that shows, for each sex, the proportion of reviewers who are biased against a person of that sex. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-9
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "The chapter's last section imagines a large company that is 20% women and 80% men, where 10% of each sex is prejudiced against the other, and 5 random colleagues review each person up for promotion. Replace the code in that chunk with a small table that shows, for each sex, the proportion of reviewers who are biased against a person of that sex. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -752,10 +919,16 @@ A woman's reviewers are 8% biased against her, a man's only 2%, even though each
 
 Replace that table with one for companies whose share of women is 10%, 20%, 30%, 40%, and 50%, still with 10% of each sex prejudiced. Show the proportion of biased reviewers for women and for men, and the ratio of the two. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-10
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Replace that table with one for companies whose share of women is 10%, 20%, 30%, 40%, and 50%, still with 10% of each sex prejudiced. Show the proportion of biased reviewers for women and for men, and the ratio of the two. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -777,10 +950,16 @@ At 10% women, a woman meets a biased reviewer nine times as often as a man does,
 
 Back to the resumes. Replace the code in that chunk with a line plot of the predicted probability of a callback against years of experience, from 1 to 25 years, with one line for each `race`. Use the model without `college_degree`, and otherwise the chapter's example applicant: a man applying in Chicago, with no honors, no military experience, and an email address. Render.
 
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
 ```{r}
 #| label: logistic-model-with-many-variables-11
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Back to the resumes. Replace the code in that chunk with a line plot of the predicted probability of a callback against years of experience, from 1 to 25 years, with one line for each race. Use the model without college_degree, and otherwise the chapter's example applicant: a man applying in Chicago, with no honors, no military experience, and an email address. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -806,12 +985,18 @@ The gap between the lines widens in percentage points as experience grows, but t
 
 ### Exercise 12
 
-Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Render.
+Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: logistic-model-with-many-variables-12
 #| echo: false
-learnr2::question('In the R Terminal, run show_file("analysis.qmd"). CP/CR.', type = "reflection")
+learnr2::question(
+  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -830,6 +1015,7 @@ glm(received_callback ~ job_city + years_experience + honors +
   ggplot(aes(x = years_experience, y = .fitted, color = race)) +
   geom_line(linewidth = 1) +
   scale_y_continuous(labels = scales::label_percent(), limits = c(0, NA)) +
+  theme_minimal() +
   labs(title = "Predicted Callback Probability by Years of Experience",
        subtitle = "A White-sounding name gets about 50% more callbacks at every level of experience",
        x = "Years of Experience",
@@ -845,12 +1031,22 @@ What we have quantified in this section is alarming and disturbing. It is only p
 
 ### Exercise 13
 
-Commit `analysis.qmd` with the message `"Model callbacks with many variables"` and push.
+Commit `analysis.qmd` with the message below, and push.
+
+```default
+Model callbacks with many variables
+```
+
+In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
 #| label: logistic-model-with-many-variables-13
 #| echo: false
-learnr2::question("In the bash Terminal, run git log --oneline -3. CP/CR.", type = "reflection")
+learnr2::question(
+  "Commit analysis.qmd with the message below, and push. Model callbacks with many variables In the bash Terminal, run git log --oneline -3. CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -879,10 +1075,16 @@ Many sentences in this tutorial, and its figure, come from the chapter, used und
 
 Render one last time. Commit and push.
 
+Open your repo on GitHub, click `analysis.qmd`, and paste the URL of that page below.
+
 ```{r}
 #| label: summary-1
 #| echo: false
-learnr2::question('Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.', type = "reflection_editable")
+learnr2::question(
+  "Render one last time. Commit and push. Open your repo on GitHub, click analysis.qmd, and paste the URL of that page below.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
@@ -901,10 +1103,16 @@ Publish your analysis to GitHub Pages. In a bash Terminal, run:
 quarto publish gh-pages analysis.qmd
 ```
 
+Paste the URL of your published page.
+
 ```{r}
 #| label: summary-2
 #| echo: false
-learnr2::question("Paste the URL of your published page.", type = "reflection_editable")
+learnr2::question(
+  "Publish your analysis to GitHub Pages. In a bash Terminal, run: quarto publish gh-pages analysis.qmd Paste the URL of your published page.",
+  type = "reflection_editable",
+  show_text = FALSE
+)
 ```
 
 ###
