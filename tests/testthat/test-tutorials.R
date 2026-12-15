@@ -11,7 +11,7 @@ test_that("every tutorial directory holds a .qmd", {
   expect_true(all(tutorials$format == "quarto"))
 })
 
-# PROJECT-GUIDE.md requires each tutorial's .qmd file name and its download-answers
+# The making-tutorials guide (§8, *Files and format*) requires each tutorial's .qmd file name and its download-answers
 # filename_prefix to equal the directory name.
 test_that("each tutorial's file name and download prefix match its directory", {
   tutorials <- learnr2::available_tutorials(package = "ims.tutorials")
@@ -40,7 +40,7 @@ test_that("every tutorial passes learnr2's checks", {
 
 # R CMD check gives a NOTE for any package path over 100 bytes, the limit for
 # portable tarballs. Long tutorial slugs plus long figure names reach it easily
-# (see PROJECT-GUIDE.md, "One tutorial per chapter" and "Use the book's figures").
+# (see the making-tutorials guide, §7, *A book chapter*).
 test_that("every tutorial file has a portable path", {
   root <- system.file("tutorials", package = "ims.tutorials")
   skip_if(!nzchar(root), "No tutorials installed")
@@ -78,7 +78,7 @@ test_that("tutorial images exist and are used", {
   }
 })
 
-# Rules from PROJECT-GUIDE.md that a tutorial could quietly drift away from: every
+# Rules from the guide and PROJECT-GUIDE.md that a tutorial could drift from: every
 # tutorial credits the book's license for the sentences and figures it copies
 # ("Use the book's own words"), shows the chapter's summary as plain prose
 # rather than a block quote, never caches (no tutorial has a slow chunk, so
