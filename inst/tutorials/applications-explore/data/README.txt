@@ -23,14 +23,23 @@ copied from the chapter's code, which types them in as proportions (0.03, 0.22,
 An identical copy lives in inst/extdata/expenses.csv, the stable URL students
 download from.
 
+duke_hires.csv
+
+The number of people Duke University hired in each month from 2010 to 2015,
+from the "Tell a story" section of Chapter 6. The book's data file,
+https://raw.githubusercontent.com/OpenIntroStat/ims/main/data/duke-hires.csv
+has Duke's counts for 2010 and empty columns for 2011 to 2015. This file is
+that table after the chapter's code fills those columns (set.seed(1234), then
+runif() offsets from 2010 and a few fixed values), as in
+https://github.com/OpenIntroStat/ims/blob/main/explore-applications.qmd
+Columns month (1 to 12), 2010, 2011, 2012, 2013, 2014, 2015.
+
+An identical copy lives in inst/extdata/duke_hires.csv, the stable URL
+students download from.
+
 duke_hires_2010.csv
 
-The number of people Duke University hired in each month of 2010, from the
-"Tell a story" section of Chapter 6. The numbers are the 2010 column of the
-book's own data file:
-https://raw.githubusercontent.com/OpenIntroStat/ims/main/data/duke-hires.csv
-That file's columns for 2011 to 2015 are empty; the chapter's code fills them
-with simulated numbers, which we do not use. Columns month (1 to 12), hires.
-
-An identical copy lives in inst/extdata/duke_hires_2010.csv, the stable URL
-students download from.
+The 2010 column alone, which an earlier version of the tutorial used. It stays,
+with its copy in inst/extdata/, only because the package baked into the
+student image still downloads it. Delete both once the image ships the
+version that uses duke_hires.csv.

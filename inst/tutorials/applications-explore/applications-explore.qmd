@@ -158,10 +158,10 @@ The file holds the costs of a manufacturing company, split into five categories.
 Download the file at
 
 ```default
-https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires_2010.csv
+https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires.csv
 ```
 
-into your `data` directory, keeping the name `duke_hires_2010.csv`.
+into your `data` directory, keeping the name `duke_hires.csv`.
 
 In the bash Terminal, run `ls data`. CP/CR.
 
@@ -169,7 +169,7 @@ In the bash Terminal, run `ls data`. CP/CR.
 #| label: introduction-5
 #| echo: false
 learnr2::question(
-  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires_2010.csv into your data directory, keeping the name duke_hires_2010.csv. In the bash Terminal, run ls data. CP/CR.",
+  "Download the file at https://raw.githubusercontent.com/learnr2-tutorials/ims.tutorials/main/inst/extdata/duke_hires.csv into your data directory, keeping the name duke_hires.csv. In the bash Terminal, run ls data. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -178,12 +178,12 @@ learnr2::question(
 ###
 
 ```{.output}
-duke_hires_2010.csv  expenses.csv
+duke_hires.csv  expenses.csv
 ```
 
 ###
 
-The file holds the number of people Duke University hired in each month of 2010. The book's data file also has empty columns for 2011 to 2015, which the book's code fills with simulated numbers, so we keep only the twelve real counts.
+The file holds the number of people Duke University hired in each month from 2010 to 2015, with one column per year. The 2010 counts are Duke's; the book's code generates the other five years from them, to show the same pattern repeating.
 
 ### Exercise 6
 
@@ -210,7 +210,7 @@ learnr2::question(
 ###
 
 ```{.output}
-brexit.csv  duke_hires_2010.csv  expenses.csv
+brexit.csv  duke_hires.csv  expenses.csv
 ```
 
 ###
@@ -407,13 +407,13 @@ An important principle to keep in mind is to use color to draw attention. The re
 
 ### Exercise 7
 
-In the bash Terminal, run `cat data/duke_hires_2010.csv`. CP/CR.
+In the bash Terminal, run `cat data/duke_hires.csv`. CP/CR.
 
 ```{r}
 #| label: simplicity-color-and-story-7
 #| echo: false
 learnr2::question(
-  "In the bash Terminal, run cat data/duke_hires_2010.csv. CP/CR.",
+  "In the bash Terminal, run cat data/duke_hires.csv. CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -422,28 +422,28 @@ learnr2::question(
 ###
 
 ```{.output}
-month,hires
-1,300
-2,200
-3,250
-4,190
-5,210
-6,530
-7,780
-8,610
-9,530
-10,350
-11,230
-12,200
+month,2010,2011,2012,2013,2014,2015
+1,300,294,298,272,302,319
+2,200,208,222,176,224,168
+3,250,244,261,272,245,235
+4,190,197,216,200,195,156
+5,210,204,233,204,232,190
+6,530,524,600,480,550,430
+7,780,772,788,759,778,800
+8,610,603,610,560,640,570
+9,530,525,532,510,543,499
+10,350,345,360,341,373,350
+11,230,221,227,232,229,203
+12,200,189,220,190,227,220
 ```
 
 ###
 
-The chapter's figure plots five years of Duke hiring, but only these twelve 2010 counts are real. Months are stored as the numbers 1 to 12, so a plot will need help to show their names.
+Each row is a month, stored as a number from 1 to 12, and each year has its own column. To draw one line per year, a plot needs a single column that says which year each count belongs to.
 
 ### Exercise 8
 
-Start a new chunk that reads `data/duke_hires_2010.csv` into an object called `duke_hires` and then sorts the months from the most hires to the fewest. Render.
+Start a new chunk that reads `data/duke_hires.csv` into an object called `duke_hires`, pivoting the six year columns into two columns, `year` and `hires`. Print `duke_hires`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -451,7 +451,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-8
 #| echo: false
 learnr2::question(
-  "Start a new chunk that reads data/duke_hires_2010.csv into an object called duke_hires and then sorts the months from the most hires to the fewest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk that reads data/duke_hires.csv into an object called duke_hires, pivoting the six year columns into two columns, year and hires. Print duke_hires. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -462,19 +462,19 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-8-test
 #| echo: true
-duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
+duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
+  pivot_longer(cols = !month, names_to = "year", values_to = "hires")
 
-duke_hires |>
-  arrange(desc(hires))
+duke_hires
 ```
 
 ###
 
-July, with 780 hires, and August, with 610, top the list, and together they account for 1,390 of the year's 4,380 hires, nearly a third. A sorted table finds the peak, but it hides the shape of the year.
+Twelve months for each of six years gives 72 rows. The new `year` column holds text, not numbers, so a plot will treat each year as its own group.
 
 ### Exercise 9
 
-Replace the sorting with a line plot of `hires` by `month`. Keep the line that reads the file. Render.
+Replace the printing with a line plot of `hires` by `month`, with one line for each `year`, each in its own color. Keep the lines that read and pivot the file. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -482,7 +482,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-9
 #| echo: false
 learnr2::question(
-  "Replace the sorting with a line plot of hires by month. Keep the line that reads the file. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the printing with a line plot of hires by month, with one line for each year, each in its own color. Keep the lines that read and pivot the file. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -493,21 +493,22 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-9-test
 #| echo: true
-#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12. Hires stay between about 200 and 300 through month 5, jump in month 6, peak near 800 in month 7, and fall back to about 200 by month 12."
-duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
+#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and one line per year from 2010 to 2015, each in its own color, with a legend. The six lines nearly overlap: low, about 150 to 320, through month 5, a jump in month 6, a peak between about 760 and 800 in month 7, and a fall back to about 200 by month 12."
+duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
+  pivot_longer(cols = !month, names_to = "year", values_to = "hires")
 
 duke_hires |>
-  ggplot(aes(x = month, y = hires)) +
+  ggplot(aes(x = month, y = hires, color = year)) +
   geom_line()
 ```
 
 ###
 
-Hiring is flat at about 200 to 300 a month, jumps in June, peaks in July, and falls back by November. Nothing in the data says why.
+Every year rises in June, peaks in July, and falls back by November. The six colors, and the legend that decodes them, ask the reader to tell the years apart, though no single year is the point.
 
 ### Exercise 10
 
-Add a large point that marks July in a color that draws attention. Render.
+Draw all six lines in a single color, with no legend. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -515,7 +516,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-10
 #| echo: false
 learnr2::question(
-  "Add a large point that marks July in a color that draws attention. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Draw all six lines in a single color, with no legend. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -526,23 +527,22 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-10-test
 #| echo: true
-#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and a large red point marking the peak near 800 in month 7. Hires stay between about 200 and 300 through month 5 and fall back to about 200 by month 12."
-duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
+#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and six blue lines, one per year, that nearly overlap. Hires are low through month 5, jump in month 6, peak near 800 in month 7, and fall back to about 200 by month 12."
+duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
+  pivot_longer(cols = !month, names_to = "year", values_to = "hires")
 
 duke_hires |>
-  ggplot(aes(x = month, y = hires)) +
-  geom_line() +
-  geom_point(data = filter(duke_hires, month == 7),
-             color = "firebrick", size = 3)
+  ggplot(aes(x = month, y = hires, group = year)) +
+  geom_line(color = "steelblue")
 ```
 
 ###
 
-Like the red bar, the colored point tells the reader where to look, but not why.
+Color is best used to draw attention, and here no year needs it. In one color, the six lines read as a single pattern that repeats every year.
 
 ### Exercise 11
 
-Add a vertical line at July and a text annotation beside it that explains the spike: July is the start of Duke's fiscal year. Render.
+Add a vertical line at July and a text annotation beside it that explains the spike: hires always peak in July, which is the start of Duke's fiscal year. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -550,7 +550,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-11
 #| echo: false
 learnr2::question(
-  "Add a vertical line at July and a text annotation beside it that explains the spike: July is the start of Duke's fiscal year. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Add a vertical line at July and a text annotation beside it that explains the spike: hires always peak in July, which is the start of Duke's fiscal year. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -561,17 +561,16 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-11-test
 #| echo: true
-#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12, a large red point at the peak near 800 in month 7, and a dashed vertical line there labeled: Hires peak in July, which is the start of Duke's fiscal year. Hires stay between about 200 and 300 through month 5 and fall back to about 200 by month 12."
-duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
+#| fig-alt: "Line plot of hires by month, with months numbered 1 to 12 and six nearly overlapping blue lines, one per year, that peak near 800 in month 7. A dashed vertical line at month 7 carries the label: Hires always peak in July, which is the start of Duke's fiscal year."
+duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
+  pivot_longer(cols = !month, names_to = "year", values_to = "hires")
 
 duke_hires |>
-  ggplot(aes(x = month, y = hires)) +
+  ggplot(aes(x = month, y = hires, group = year)) +
   geom_vline(xintercept = 7, linetype = "dashed", color = "grey50") +
-  geom_line() +
-  geom_point(data = filter(duke_hires, month == 7),
-             color = "firebrick", size = 3) +
-  annotate("text", x = 7.3, y = 760, hjust = 0, size = 3.5,
-           label = "Hires peak in July, which\nis the start of Duke's\nfiscal year.")
+  geom_line(color = "steelblue") +
+  annotate("text", x = 7.3, y = 250, hjust = 0, size = 3.5,
+           label = "Hires always peak in\nJuly, which is the start\nof Duke's fiscal year.")
 ```
 
 ###
@@ -580,7 +579,7 @@ For many graphs, an important aspect is the inclusion of information which is no
 
 ### Exercise 12
 
-Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render.
+Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the years and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -588,7 +587,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the years and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -599,30 +598,29 @@ learnr2::question(
 ```{r}
 #| label: simplicity-color-and-story-12-test
 #| echo: true
-#| fig-alt: "Line plot of Duke hires by month from Jan to Dec 2010, with the y-axis starting at zero and a red point and dashed line marking the July peak near 800, labeled as the start of Duke's fiscal year. July and August alone brought nearly a third of the year's 4,380 hires."
-duke_hires <- read_csv("data/duke_hires_2010.csv", show_col_types = FALSE)
+#| fig-alt: "Line plot of Duke hires by month from Jan to Dec, with the y-axis starting at zero and six nearly overlapping blue lines, one per year from 2010 to 2015. A dashed vertical line marks the July peak near 800, labeled as the start of Duke's fiscal year. July and August bring about a third of every year's hires."
+duke_hires <- read_csv("data/duke_hires.csv", show_col_types = FALSE) |>
+  pivot_longer(cols = !month, names_to = "year", values_to = "hires")
 
 duke_hires |>
-  ggplot(aes(x = month, y = hires)) +
+  ggplot(aes(x = month, y = hires, group = year)) +
   geom_vline(xintercept = 7, linetype = "dashed", color = "grey50") +
-  geom_line() +
-  geom_point(data = filter(duke_hires, month == 7),
-             color = "firebrick", size = 3) +
-  annotate("text", x = 7.3, y = 760, hjust = 0, size = 3.5,
-           label = "Hires peak in July, which\nis the start of Duke's\nfiscal year.") +
+  geom_line(color = "steelblue") +
+  annotate("text", x = 7.3, y = 250, hjust = 0, size = 3.5,
+           label = "Hires always peak in\nJuly, which is the start\nof Duke's fiscal year.") +
   scale_x_continuous(breaks = 1:12, labels = month.abb, minor_breaks = NULL) +
   expand_limits(y = 0) +
   theme_minimal() +
-  labs(title = "Duke Hires by Month, 2010",
-       subtitle = "July and August alone brought nearly a third of the year's 4,380 hires",
+  labs(title = "Duke Hires by Month, 2010 to 2015",
+       subtitle = "July and August bring about a third of every year's hires",
        x = NULL,
        y = "Hires",
-       caption = "12 monthly counts; Duke University, via Introduction to Modern Statistics")
+       caption = "One line per year, 2010 to 2015; 2011 to 2015 generated from 2010 by the book's code\nDuke University, via Introduction to Modern Statistics")
 ```
 
 ###
 
-The book's annotation says hires always peak in July, but one year of data can only show that they peaked in 2010. The external information serves to contextualize the data and helps communicate the narrative of the research.
+The title says what is plotted, the subtitle what to take from it, and the annotation why it happens. The external information serves to contextualize the data and helps communicate the narrative of the research.
 
 ### Exercise 13
 
