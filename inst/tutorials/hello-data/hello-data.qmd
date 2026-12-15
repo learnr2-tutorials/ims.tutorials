@@ -197,7 +197,7 @@ Researchers randomly assigned 224 patients to the treatment group, who received 
 
 ### Exercise 4
 
-Replace the code in that chunk so that it counts patients by both `group` and `outcome`. Render.
+Replace the code in that chunk so that it counts the patients with each `outcome`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -205,7 +205,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: case-study-using-stents-to-prevent-strokes-4
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk so that it counts patients by both group and outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk so that it counts the patients with each outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -217,16 +217,16 @@ learnr2::question(
 #| label: case-study-using-stents-to-prevent-strokes-4-answer
 #| echo: true
 stent365 |>
-  count(group, outcome)
+  count(outcome)
 ```
 
 ###
 
-45 of 224 treatment patients had a stroke within a year, against 28 of 227 control patients. The control group provides a reference point against which we can measure the medical impact of stents.
+A question on the impact of stents is better addressed by a statistical data analysis of *all* observations than by reading individual rows. Across all 451 patients, 73 had a stroke within 365 days.
 
 ### Exercise 5
 
-Replace the code in that chunk so that it calculates, for each `group`, the proportion of patients who had a stroke. Render.
+Replace the code in that chunk so that it counts patients by both `group` and `outcome`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -234,7 +234,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: case-study-using-stents-to-prevent-strokes-5
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk so that it calculates, for each group, the proportion of patients who had a stroke. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk so that it counts patients by both group and outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -246,17 +246,16 @@ learnr2::question(
 #| label: case-study-using-stents-to-prevent-strokes-5-answer
 #| echo: true
 stent365 |>
-  summarize(prop_stroke = mean(outcome == "stroke"),
-            .by = group)
+  count(group, outcome)
 ```
 
 ###
 
-A *summary statistic* is a single number summarizing data from a sample. The treatment group's stroke rate, 20%, is 8 points higher than the control group's 12%.
+45 of 224 treatment patients had a stroke within a year, against 28 of 227 control patients. The control group provides a reference point against which we can measure the medical impact of stents.
 
 ### Exercise 6
 
-The study also recorded outcomes 30 days after enrollment, in `stent30`. Start a new chunk that stacks `stent30` and `stent365` into one tibble named `stent`, with a `time` column recording `"30 days"` or `"365 days"`. In the same chunk, calculate the proportion of patients who had a stroke for each combination of `time` and `group`. Render.
+Replace the code in that chunk so that it calculates, for each `group`, the proportion of patients who had a stroke. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -264,7 +263,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: case-study-using-stents-to-prevent-strokes-6
 #| echo: false
 learnr2::question(
-  "The study also recorded outcomes 30 days after enrollment, in stent30. Start a new chunk that stacks stent30 and stent365 into one tibble named stent, with a time column recording \"30 days\" or \"365 days\". In the same chunk, calculate the proportion of patients who had a stroke for each combination of time and group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk so that it calculates, for each group, the proportion of patients who had a stroke. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -275,6 +274,97 @@ learnr2::question(
 ```{r}
 #| label: case-study-using-stents-to-prevent-strokes-6-answer
 #| echo: true
+stent365 |>
+  summarize(prop_stroke = mean(outcome == "stroke"),
+            .by = group)
+```
+
+###
+
+A *summary statistic* is a single number summarizing data from a sample. The proportion who had a stroke is 20% in the treatment group and 12% in the control group.
+
+### Exercise 7
+
+Replace the code in that chunk so that it puts the two proportions side by side, with one column for each `group`, and adds a column for the difference, treatment minus control. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: case-study-using-stents-to-prevent-strokes-7
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it puts the two proportions side by side, with one column for each group, and adds a column for the difference, treatment minus control. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: case-study-using-stents-to-prevent-strokes-7-answer
+#| echo: true
+stent365 |>
+  summarize(prop_stroke = mean(outcome == "stroke"),
+            .by = group) |>
+  pivot_wider(names_from = group, values_from = prop_stroke) |>
+  mutate(difference = treatment - control)
+```
+
+###
+
+These two summary statistics are useful in looking for differences in the groups, and we are in for a surprise: an additional 8% of patients in the treatment group had a stroke. Turning each group's row into its own column lines the two proportions up in one row, where their difference, 0.0775, is a single subtraction.
+
+### Exercise 8
+
+The study also recorded outcomes 30 days after enrollment, in `stent30`. Replace the code in that chunk so that it counts the patients in `stent30` by both `group` and `outcome`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: case-study-using-stents-to-prevent-strokes-8
+#| echo: false
+learnr2::question(
+  "The study also recorded outcomes 30 days after enrollment, in stent30. Replace the code in that chunk so that it counts the patients in stent30 by both group and outcome. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: case-study-using-stents-to-prevent-strokes-8-answer
+#| echo: true
+stent30 |>
+  count(group, outcome)
+```
+
+###
+
+Researchers studied the effect of stents at two time points: 30 days after enrollment and 365 days after enrollment. Within 30 days, 33 of the 224 treatment patients had a stroke, against 13 of the 227 control patients.
+
+### Exercise 9
+
+Replace the code in that chunk so that it stacks `stent30` and `stent365` into one tibble named `stent`, with a `time` column recording `"30 days"` or `"365 days"`, and then calculates the proportion of patients who had a stroke for each combination of `time` and `group`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: case-study-using-stents-to-prevent-strokes-9
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it stacks stent30 and stent365 into one tibble named stent, with a time column recording \"30 days\" or \"365 days\", and then calculates the proportion of patients who had a stroke for each combination of time and group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: case-study-using-stents-to-prevent-strokes-9-answer
+#| echo: true
 stent <- bind_rows(`30 days` = stent30, `365 days` = stent365, .id = "time")
 
 stent |>
@@ -284,16 +374,16 @@ stent |>
 
 ###
 
-Within 30 days, 14.7% of the treatment group had a stroke, against 5.7% of the control group. By 365 days both rates had grown, and the gap was still about 8 points.
+At 30 days, the stroke rate was 14.7% in the treatment group and 5.7% in the control group. By 365 days both rates had grown, and the gap was still about 8 points.
 
-### Exercise 7
+### Exercise 10
 
 Replace the summary in that chunk with a bar chart of the proportion of patients who had a stroke, by `group`, with one panel for each `time`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-7
+#| label: case-study-using-stents-to-prevent-strokes-10
 #| echo: false
 learnr2::question(
   "Replace the summary in that chunk with a bar chart of the proportion of patients who had a stroke, by group, with one panel for each time. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -307,7 +397,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-7-answer
+#| label: case-study-using-stents-to-prevent-strokes-10-answer
 #| echo: true
 #| fig-alt: "Bar chart of the proportion of patients who had a stroke, by group (control and treatment), with one panel for 30 days and one for 365 days. The treatment bar is taller in both panels, about 0.15 against 0.06 at 30 days and 0.20 against 0.12 at 365 days."
 stent |>
@@ -322,14 +412,14 @@ stent |>
 
 The treatment bar is taller in both panels, the opposite of what doctors expected. The published analysis found compelling evidence of harm by stents in this study.
 
-### Exercise 8
+### Exercise 11
 
 Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-8
+#| label: case-study-using-stents-to-prevent-strokes-11
 #| echo: false
 learnr2::question(
   "Improve the bar chart. Put the 30-day panel first, label each bar with its percentage, and show the y-axis as percentages. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -343,7 +433,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-8-answer
+#| label: case-study-using-stents-to-prevent-strokes-11-answer
 #| echo: true
 #| fig-alt: "Bar chart of the percentage of patients who had a stroke, by group, with one panel for 30 days and one for 365 days. Patients who received a stent had more strokes, not fewer: 15% of the treatment group against 6% of the control group at 30 days, and 20% against 12% at 365 days."
 stent |>
@@ -368,7 +458,7 @@ stent |>
 
 Do not generalize the results of this study to all patients and all stents. The patients were volunteers with specific characteristics, and the study tested only one stent, the self-expanding Wingspan.
 
-### Exercise 9
+### Exercise 12
 
 Commit `analysis.qmd` with the message below, and push.
 
@@ -379,7 +469,7 @@ Analyze the stent experiment
 In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
-#| label: case-study-using-stents-to-prevent-strokes-9
+#| label: case-study-using-stents-to-prevent-strokes-12
 #| echo: false
 learnr2::question(
   "Commit analysis.qmd with the message below, and push. Analyze the stent experiment In the bash Terminal, run git log --oneline -3. CP/CR.",
@@ -550,7 +640,7 @@ You can count states but not average them, which makes `state` a *categorical* v
 
 ### Exercise 6
 
-Replace the code in that chunk so that it counts the loans in each `grade`. Render.
+`grade` takes the values A through G and represents the quality of the loan and its likelihood of being repaid. Replace the code in that chunk so that it prints the levels of `grade`: every value it is allowed to take, not just the ones that appear. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -558,7 +648,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: data-basics-6
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk so that it counts the loans in each grade. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "grade takes the values A through G and represents the quality of the loan and its likelihood of being repaid. Replace the code in that chunk so that it prints the levels of grade: every value it is allowed to take, not just the ones that appear. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -569,50 +659,21 @@ learnr2::question(
 ```{r}
 #| label: data-basics-6-answer
 #| echo: true
-loan50 |>
-  count(grade)
-```
-
-###
-
-Grade B is the most common, with 19 loans. Grades run from A through G and represent the quality of the loan and its likelihood of being repaid, yet no loan here is graded F or G.
-
-### Exercise 7
-
-Replace the code in that chunk so that it prints the levels of `grade`: every value it is allowed to take, not just the ones that appear. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: data-basics-7
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it prints the levels of grade: every value it is allowed to take, not just the ones that appear. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: data-basics-7-answer
-#| echo: true
 levels(loan50$grade)
 ```
 
 ###
 
-`grade` has eight levels: A through G, plus an empty one, `""`, that no loan uses. Its levels have a natural order, which makes it an *ordinal* variable, while a categorical variable without an order, like `state`, is *nominal*.
+`grade` has eight levels, not seven: A through G, plus an empty one, `""`. Its levels have a natural order, which makes it an *ordinal* variable, while a categorical variable without an order, like `state`, is *nominal*.
 
-### Exercise 8
+### Exercise 7
 
 Replace the code in that chunk so that it counts the loans with each `term`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: data-basics-8
+#| label: data-basics-7
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it counts the loans with each term. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -624,7 +685,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-8-answer
+#| label: data-basics-7-answer
 #| echo: true
 loan50 |>
   count(term)
@@ -636,14 +697,14 @@ loan50 |>
 
 ![](images/fig-variables.png){fig-alt="Types of variables are broken down into numerical (which can be discrete or continuous) and categorical (which can be ordinal or nominal)."}
 
-### Exercise 9
+### Exercise 8
 
 Start a new chunk that prints `county`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: data-basics-9
+#| label: data-basics-8
 #| echo: false
 learnr2::question(
   "Start a new chunk that prints county. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -655,7 +716,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-9-answer
+#| label: data-basics-8-answer
 #| echo: true
 county
 ```
@@ -664,14 +725,14 @@ county
 
 Each of the 3,142 rows is a county, described by 15 variables covering population, poverty, housing, income, and education. Unlike `loan50`, it is not a sample: it includes every county.
 
-### Exercise 10
+### Exercise 9
 
 Replace the code in that chunk so that it counts the missing values in each column of `county`, with one row per column. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: data-basics-10
+#| label: data-basics-9
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it counts the missing values in each column of county, with one row per column. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -683,7 +744,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-10-answer
+#| label: data-basics-9-answer
 #| echo: true
 county |>
   summarize(across(everything(), \(x) sum(is.na(x)))) |>
@@ -694,72 +755,14 @@ county |>
 
 No column is missing more than three values except `smoking_ban`, which is missing 580. The help page says the smoking ban data "were from a variety of sources."
 
-### Exercise 11
-
-Replace the code in that chunk so that it counts the counties with each value of `smoking_ban`. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: data-basics-11
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it counts the counties with each value of smoking_ban. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: data-basics-11-answer
-#| echo: true
-county |>
-  count(smoking_ban)
-```
-
-###
-
-The help page lists none, partial, and comprehensive, but no county is comprehensive and 580 are missing. Those 580 may be the counties with comprehensive bans.
-
-### Exercise 12
-
-Replace the code in that chunk so that it counts the counties with each value of `median_edu`. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: data-basics-12
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it counts the counties with each value of median_edu. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: data-basics-12-answer
-#| echo: true
-county |>
-  count(median_edu)
-```
-
-###
-
-`median_edu` is a categorical variable, but the levels have a natural ordering, running from below high school to a bachelor's degree, so it is ordinal. In 3,092 of the 3,142 counties, the median resident finished high school but not college.
-
-### Exercise 13
+### Exercise 10
 
 Replace the code in that chunk so that it keeps `name`, `state`, `homeownership`, `multi_unit`, `pop_change`, and `median_hh_income`, drops every county with a missing value in any of them, and stores the result as `county_clean`. Print `county_clean`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: data-basics-13
+#| label: data-basics-10
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it keeps name, state, homeownership, multi_unit, pop_change, and median_hh_income, drops every county with a missing value in any of them, and stores the result as county_clean. Print county_clean. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -771,7 +774,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-13-answer
+#| label: data-basics-10-answer
 #| echo: true
 county_clean <- county |>
   select(name, state, homeownership, multi_unit, pop_change, median_hh_income) |>
@@ -784,14 +787,14 @@ county_clean
 
 `county_clean` has 3,137 counties, 5 fewer than `county`. Three Alaska areas have no 2017 population, so their population change cannot be computed.
 
-### Exercise 14
+### Exercise 11
 
 `homeownership` is the percent of homes occupied by their owners, and `multi_unit` is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of `homeownership` against `multi_unit`, using `county_clean`. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: data-basics-14
+#| label: data-basics-11
 #| echo: false
 learnr2::question(
   "homeownership is the percent of homes occupied by their owners, and multi_unit is the percent of housing units in structures like apartments and condos. Start a new chunk with a scatterplot of homeownership against multi_unit, using county_clean. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -805,7 +808,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-14-answer
+#| label: data-basics-11-answer
 #| echo: true
 #| fig-alt: "Scatterplot of homeownership rate against the percent of housing units in multi-unit structures for 3,137 US counties. Counties with more apartments and condos have lower homeownership: most counties cluster below 25% multi-unit and near 75% homeownership, and the few counties above 75% multi-unit have homeownership below 40%."
 county_clean |>
@@ -823,14 +826,14 @@ county_clean |>
 
 Counties with more multi-unit housing tend to have lower homeownership, a *negative association*. When two variables show some connection with one another, they are called *associated* variables.
 
-### Exercise 15
+### Exercise 12
 
 One county sits alone at 0% homeownership. Start a new chunk that shows the three counties in `county_clean` with the lowest homeownership rates, along with their `state`, `homeownership`, and `multi_unit`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: data-basics-15
+#| label: data-basics-12
 #| echo: false
 learnr2::question(
   "One county sits alone at 0% homeownership. Start a new chunk that shows the three counties in county_clean with the lowest homeownership rates, along with their state, homeownership, and multi_unit. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -842,7 +845,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-15-answer
+#| label: data-basics-12-answer
 #| echo: true
 county_clean |>
   slice_min(homeownership, n = 3) |>
@@ -853,14 +856,14 @@ county_clean |>
 
 Kalawao County, Hawaii, a former settlement for people with Hansen's disease, is now a national historical park with 88 residents, none of whom own their home. The Bronx and Manhattan fit the trend: nearly all their housing is in multi-unit buildings.
 
-### Exercise 16
+### Exercise 13
 
 `pop_change` is the percent change in population from 2010 to 2017, and `median_hh_income` is in US dollars. Replace the code in that chunk with a scatterplot of `pop_change` against `median_hh_income`, using `county_clean`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: data-basics-16
+#| label: data-basics-13
 #| echo: false
 learnr2::question(
   "pop_change is the percent change in population from 2010 to 2017, and median_hh_income is in US dollars. Replace the code in that chunk with a scatterplot of pop_change against median_hh_income, using county_clean. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -874,7 +877,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-16-answer
+#| label: data-basics-13-answer
 #| echo: true
 #| fig-alt: "Scatterplot of pop_change against median_hh_income for US counties. Most counties cluster near 0 population change, and population change tends to rise with income, though many counties break the trend."
 county_clean |>
@@ -886,14 +889,14 @@ county_clean |>
 
 Counties with higher median household incomes tend to have grown faster, a *positive association*, though many counties break the trend. Two variables with no evident relationship are called *independent*, and a pair of variables is either associated or independent, not both.
 
-### Exercise 17
+### Exercise 14
 
 Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: data-basics-17
+#| label: data-basics-14
 #| echo: false
 learnr2::question(
   "Improve the scatterplot. Add a trend line, show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -907,7 +910,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: data-basics-17-answer
+#| label: data-basics-14-answer
 #| echo: true
 #| fig-alt: "Scatterplot of population change in percent from 2010 to 2017 against median household income for 3,137 US counties, with a straight trend line. Counties with higher median household incomes tended to grow faster, with the line rising from below 0% at the lowest incomes to about 10% above $100,000."
 county_clean |>

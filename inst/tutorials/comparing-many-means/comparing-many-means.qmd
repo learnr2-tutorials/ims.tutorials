@@ -194,42 +194,12 @@ The best on-base percentages in baseball belong to pitchers, each with an `OBP` 
 
 ### Exercise 4
 
-Replace the code in that chunk so that it keeps only the players with at least 100 at bats and counts them at each `position`. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: batting-and-randomization-4
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it keeps only the players with at least 100 at bats and counts them at each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: batting-and-randomization-4-answer
-#| echo: true
-mlb_players_18 |>
-  filter(AB >= 100) |>
-  count(position)
-```
-
-###
-
-436 players had at least 100 at bats, and only one of them is a pitcher, against 642 before the filter. That pitcher and the 6 designated hitters, who bat but never take the field, are the last players the chapter removes.
-
-### Exercise 5
-
 Replace the code in that chunk so that it keeps players with at least 100 at bats, drops pitchers and designated hitters, and combines the remaining positions into three groups: outfield (`LF`, `CF`, `RF`) as `OF`, infield (`1B`, `2B`, `3B`, `SS`) as `IF`, and catcher, `C`, in the order `OF`, `IF`, `C`. Store the result as `mlb`, and then count the players at each `position` of `mlb`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: batting-and-randomization-5
+#| label: batting-and-randomization-4
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it keeps players with at least 100 at bats, drops pitchers and designated hitters, and combines the remaining positions into three groups: outfield (LF, CF, RF) as OF, infield (1B, 2B, 3B, SS) as IF, and catcher, C, in the order OF, IF, C. Store the result as mlb, and then count the players at each position of mlb. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -241,7 +211,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-5-answer
+#| label: batting-and-randomization-4-answer
 #| echo: true
 mlb <- mlb_players_18 |>
   filter(AB >= 100, !position %in% c("P", "DH")) |>
@@ -258,14 +228,14 @@ mlb |>
 
 160 outfielders, 205 infielders, and 64 catchers make the chapter's 429 players. The player positions have been divided into three groups: outfield (OF), infield (IF), and catcher (C).
 
-### Exercise 6
+### Exercise 5
 
 Start a new chunk that calculates, for each `position` in `mlb`, the number of players and the mean and standard deviation of `OBP`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: batting-and-randomization-6
+#| label: batting-and-randomization-5
 #| echo: false
 learnr2::question(
   "Start a new chunk that calculates, for each position in mlb, the number of players and the mean and standard deviation of OBP. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -277,7 +247,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-6-answer
+#| label: batting-and-randomization-5-answer
 #| echo: true
 mlb |>
   summarize(n = n(),
@@ -290,14 +260,14 @@ mlb |>
 
 Outfielders average 0.320, the chapter's point estimate of their mean, and the three standard deviations run from 0.038 to 0.043. The variability appears to be approximately constant across groups, and nearly constant variance across groups is an important assumption that must be satisfied before we consider the ANOVA approach.
 
-### Exercise 7
+### Exercise 6
 
 Replace the code in that chunk with side-by-side box plots of `OBP` for each `position`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: batting-and-randomization-7
+#| label: batting-and-randomization-6
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with side-by-side box plots of OBP for each position. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -311,7 +281,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-7-answer
+#| label: batting-and-randomization-6-answer
 #| echo: true
 #| fig-alt: "Side-by-side box plots of OBP for each position, OF, IF, and C. The medians sit near 0.32 for OF and IF and near 0.30 for C, with similar spreads and a few outliers among the outfielders and infielders."
 mlb |>
@@ -323,14 +293,14 @@ mlb |>
 
 The largest difference between the sample means is between the catcher and the outfielder positions. Testing only that pair would be *data snooping*: it is inappropriate to examine all data by eye (informal testing) and only afterwards decide which parts to formally test.
 
-### Exercise 8
+### Exercise 7
 
 The chapter builds its randomization test on a second dataset. Start a new chunk that prints `classdata`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: batting-and-randomization-8
+#| label: batting-and-randomization-7
 #| echo: false
 learnr2::question(
   "The chapter builds its randomization test on a second dataset. Start a new chunk that prints classdata. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -342,7 +312,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-8-answer
+#| label: batting-and-randomization-7-answer
 #| echo: true
 classdata
 ```
@@ -351,14 +321,14 @@ classdata
 
 Each of the 164 rows is one student, with a score, `m1`, and a `lecture` of `a`, `b`, or `c`, and the help page says the scores are simulated. Suppose now that the teacher had had such an extremely large class that three different exams were given: A, B, and C.
 
-### Exercise 9
+### Exercise 8
 
 Replace the code in that chunk so that it adds a variable `exam`, the `lecture` letter in upper case, and calculates, for each `exam`, the number of students and the mean, standard deviation, minimum, and maximum of `m1`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: batting-and-randomization-9
+#| label: batting-and-randomization-8
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it adds a variable exam, the lecture letter in upper case, and calculates, for each exam, the number of students and the mean, standard deviation, minimum, and maximum of m1. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -370,7 +340,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-9-answer
+#| label: batting-and-randomization-8-answer
 #| echo: true
 classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -386,9 +356,44 @@ classdata |>
 
 Exam C averages 78.9, against 75.1 for A and 72.0 for B, and all three standard deviations are close to 14. The alternative hypothesis is that at least one of the exams is inherently more (or less) difficult than the others.
 
-### Exercise 10
+### Exercise 9
 
 Replace the code in that chunk so that it uses **infer** to calculate the F statistic for `m1` across the three values of `exam`. Store the result as `class_F` and print it. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: batting-and-randomization-9
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it uses infer to calculate the F statistic for m1 across the three values of exam. Store the result as class_F and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: batting-and-randomization-9-answer
+#| echo: true
+class_F <- classdata |>
+  mutate(exam = str_to_upper(lecture)) |>
+  specify(m1 ~ exam) |>
+  calculate(stat = "F")
+
+class_F
+```
+
+###
+
+The observed F is 3.48, the chapter's value. The *F statistic* is a ratio of how the groups differ (MSG) as compared to how the observations within a group vary (MSE).
+
+### Exercise 10
+
+If the null hypothesis is true, then the score on each exam should represent the true student ability on that material. It shouldn't matter whether they were given exam A or exam B or exam C.
+
+Below `class_F`, replace the line that prints it with code that shuffles the exams across the 164 scores once, as if the exam made no difference, and calculates the F statistic for the shuffled exams. Set a seed of 47 first, the one the chapter used. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -396,7 +401,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: batting-and-randomization-10
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk so that it uses infer to calculate the F statistic for m1 across the three values of exam. Store the result as class_F and print it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "If the null hypothesis is true, then the score on each exam should represent the true student ability on that material. It shouldn't matter whether they were given exam A or exam B or exam C. Below class_F, replace the line that prints it with code that shuffles the exams across the 164 scores once, as if the exam made no difference, and calculates the F statistic for the shuffled exams. Set a seed of 47 first, the one the chapter used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -412,16 +417,24 @@ class_F <- classdata |>
   specify(m1 ~ exam) |>
   calculate(stat = "F")
 
-class_F
+set.seed(47)
+classdata |>
+  mutate(exam = str_to_upper(lecture)) |>
+  specify(m1 ~ exam) |>
+  hypothesize(null = "independence") |>
+  generate(reps = 1, type = "permute") |>
+  calculate(stat = "F")
 ```
 
 ###
 
-The observed F is 3.48, the chapter's value. The *F statistic* is a ratio of how the groups differ (MSG) as compared to how the observations within a group vary (MSE).
+Our shuffled F is 0.451, far below the observed 3.48, and yours will differ if your shuffle did. By reallocating which student got which exam, we are able to understand how the difference in average exam scores changes due only to natural variability.
+
+![](images/fig-randANOVA.png){fig-alt="Four panels representing four different orientations of a toy dataset of 13 exam scores. The first panel provides the observed data; 4 of the exams were version A and the average score was 77.25; 5 of the exams were version B and the average score was 75.8; 4 of the exams were version C and the average score was 78.5. The observed F statistic is 0.0747. The second panel shows the shuffled reassignment of the exam versions (4 of the scores are randomly reassigned to A, 5 of the scores are randomly reassigned to B, 4 of the scores are randomly reassigned to C). The third panel shows which score is connected with which new reassigned version of the exam. And the fourth panel sorts the exams so that version A exams are together, version B exams are together, and version C exams are together. In the randomly reassigned versions, the average score for version A is 72.25, the average score for version B is 78, and the average score for version C is 75.25. The randomized F statistic is 0.1637."}
 
 ### Exercise 11
 
-Below `class_F`, replace the line that prints it with code that shuffles the exams across the 164 scores once, as if the exam made no difference, and calculates the number of students and the mean score for each shuffled `exam`. Set a seed of 47 first, the one the chapter used. Render.
+Change the code so that it shuffles the exams 1,000 times, calculating the F statistic for each shuffle, and stores the 1,000 values as `class_null`. Keep the seed of 47. Below that, use **infer** to calculate the p-value: the proportion of the 1,000 shuffled F statistics in `class_null` at least as large as `class_F`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -429,7 +442,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: batting-and-randomization-11
 #| echo: false
 learnr2::question(
-  "Below class_F, replace the line that prints it with code that shuffles the exams across the 164 scores once, as if the exam made no difference, and calculates the number of students and the mean score for each shuffled exam. Set a seed of 47 first, the one the chapter used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Change the code so that it shuffles the exams 1,000 times, calculating the F statistic for each shuffle, and stores the 1,000 values as class_null. Keep the seed of 47. Below that, use infer to calculate the p-value: the proportion of the 1,000 shuffled F statistics in class_null at least as large as class_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -439,132 +452,6 @@ learnr2::question(
 
 ```{r}
 #| label: batting-and-randomization-11-answer
-#| echo: true
-class_F <- classdata |>
-  mutate(exam = str_to_upper(lecture)) |>
-  specify(m1 ~ exam) |>
-  calculate(stat = "F")
-
-set.seed(47)
-classdata |>
-  mutate(exam = str_to_upper(lecture)) |>
-  specify(m1 ~ exam) |>
-  hypothesize(null = "independence") |>
-  generate(reps = 1, type = "permute") |>
-  group_by(exam) |>
-  summarize(n = n(),
-            mean_score = mean(m1))
-```
-
-###
-
-The shuffle keeps 58, 55, and 51 students per exam, but the means become 76.4, 75.4, and 73.8, and exam C drops from best to worst. By reallocating which student got which exam, we are able to understand how the difference in average exam scores changes due only to natural variability.
-
-![](images/fig-randANOVA.png){fig-alt="Four panels representing four different orientations of a toy dataset of 13 exam scores. The first panel provides the observed data; 4 of the exams were version A and the average score was 77.25; 5 of the exams were version B and the average score was 75.8; 4 of the exams were version C and the average score was 78.5. The observed F statistic is 0.0747. The second panel shows the shuffled reassignment of the exam versions (4 of the scores are randomly reassigned to A, 5 of the scores are randomly reassigned to B, 4 of the scores are randomly reassigned to C). The third panel shows which score is connected with which new reassigned version of the exam. And the fourth panel sorts the exams so that version A exams are together, version B exams are together, and version C exams are together. In the randomly reassigned versions, the average score for version A is 72.25, the average score for version B is 78, and the average score for version C is 75.25. The randomized F statistic is 0.1637."}
-
-### Exercise 12
-
-Change the shuffle so that, instead of the group means, it calculates the F statistic for the shuffled exams. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: batting-and-randomization-12
-#| echo: false
-learnr2::question(
-  "Change the shuffle so that, instead of the group means, it calculates the F statistic for the shuffled exams. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: batting-and-randomization-12-answer
-#| echo: true
-class_F <- classdata |>
-  mutate(exam = str_to_upper(lecture)) |>
-  specify(m1 ~ exam) |>
-  calculate(stat = "F")
-
-set.seed(47)
-classdata |>
-  mutate(exam = str_to_upper(lecture)) |>
-  specify(m1 ~ exam) |>
-  hypothesize(null = "independence") |>
-  generate(reps = 1, type = "permute") |>
-  calculate(stat = "F")
-```
-
-###
-
-Our shuffled F is 0.451, far below the observed 3.48, and yours will differ if your shuffle did. If the null hypothesis is true, then the score on each exam should represent the true student ability on that material.
-
-### Exercise 13
-
-Change the code so that it shuffles the exams 1,000 times, calculating the F statistic for each shuffle, and stores the 1,000 values as `class_null`. Keep the seed of 47. Below that, calculate the minimum, mean, and maximum of the 1,000 F statistics. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: batting-and-randomization-13
-#| echo: false
-learnr2::question(
-  "Change the code so that it shuffles the exams 1,000 times, calculating the F statistic for each shuffle, and stores the 1,000 values as class_null. Keep the seed of 47. Below that, calculate the minimum, mean, and maximum of the 1,000 F statistics. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: batting-and-randomization-13-answer
-#| echo: true
-class_F <- classdata |>
-  mutate(exam = str_to_upper(lecture)) |>
-  specify(m1 ~ exam) |>
-  calculate(stat = "F")
-
-set.seed(47)
-class_null <- classdata |>
-  mutate(exam = str_to_upper(lecture)) |>
-  specify(m1 ~ exam) |>
-  hypothesize(null = "independence") |>
-  generate(reps = 1000, type = "permute") |>
-  calculate(stat = "F")
-
-class_null |>
-  summarize(min_F = min(stat),
-            mean_F = mean(stat),
-            max_F = max(stat))
-```
-
-###
-
-The shuffled F statistics average 1.01 and never fall below zero, since F is a ratio of two measures of variability. Our largest is 7.12: just by chance, the F statistic can be as large as 7.
-
-### Exercise 14
-
-Replace the summary at the bottom of that chunk with code that uses **infer** to calculate the p-value: the proportion of the 1,000 shuffled F statistics in `class_null` at least as large as `class_F`. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: batting-and-randomization-14
-#| echo: false
-learnr2::question(
-  "Replace the summary at the bottom of that chunk with code that uses infer to calculate the p-value: the proportion of the 1,000 shuffled F statistics in class_null at least as large as class_F. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: batting-and-randomization-14-answer
 #| echo: true
 class_F <- classdata |>
   mutate(exam = str_to_upper(lecture)) |>
@@ -585,16 +472,16 @@ class_null |>
 
 ###
 
-The p-value of the test is 0.036. At a discernibility level of 0.05, the p-value is smaller than the level of discernibility which would lead us to reject the null hypothesis.
+3.6% of the randomized F test statistics were at or above the observed 3.48, so the p-value of the test is 0.036. At a discernibility level of 0.05, the p-value is smaller than the level of discernibility which would lead us to reject the null hypothesis.
 
-### Exercise 15
+### Exercise 12
 
 Replace the p-value with a histogram of the 1,000 shuffled F statistics in `class_null`, with a vertical line at the observed F in `class_F`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: batting-and-randomization-15
+#| label: batting-and-randomization-12
 #| echo: false
 learnr2::question(
   "Replace the p-value with a histogram of the 1,000 shuffled F statistics in class_null, with a vertical line at the observed F in class_F. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -608,7 +495,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-15-answer
+#| label: batting-and-randomization-12-answer
 #| echo: true
 #| fig-alt: "Histogram of the 1,000 shuffled F statistics, stat, with a red vertical line at the observed F, about 3.5. The counts are highest just above 0 and trail off in a long right tail, with only a few short bars to the right of the line."
 class_F <- classdata |>
@@ -632,16 +519,16 @@ class_null |>
 
 ###
 
-Unlike a difference in means, the shuffled F statistics can never be negative: they pile up just above zero and trail off in a long right tail. Only large values of F count against the null hypothesis, so the p-value is the area to the right of the red line.
+The shuffled F statistics never fall below zero, since F is a ratio of two measures of variability, but just by chance, the F statistic can be as large as 7. Only large values of F count against the null hypothesis, so the p-value is the area to the right of the red line.
 
-### Exercise 16
+### Exercise 13
 
 Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: batting-and-randomization-16
+#| label: batting-and-randomization-13
 #| echo: false
 learnr2::question(
   "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -655,7 +542,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: batting-and-randomization-16-answer
+#| label: batting-and-randomization-13-answer
 #| echo: true
 #| fig-alt: "Histogram of the number of shuffles at each F statistic in 1,000 shuffles of three exams, with the bars at least as large as the observed F, right of a dashed line near 3.5, in blue and the rest in gray. If the exams were equally hard, only 3.6% of shuffles would reach the observed F of 3.48."
 class_F <- classdata |>
@@ -694,7 +581,7 @@ class_null |>
 
 When the null hypothesis is true, random variability that exists in nature sometimes produces data with p-values less than 0.05. To best mitigate any extra Type I errors, we suggest that you set up your hypotheses and testing protocol before running any analyses.
 
-### Exercise 17
+### Exercise 14
 
 Commit `analysis.qmd` with the message below, and push.
 
@@ -705,7 +592,7 @@ Test three exams by randomization
 In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
-#| label: batting-and-randomization-17
+#| label: batting-and-randomization-14
 #| echo: false
 learnr2::question(
   "Commit analysis.qmd with the message below, and push. Test three exams by randomization In the bash Terminal, run git log --oneline -3. CP/CR.",
@@ -763,9 +650,9 @@ The observed F is 5.08, the chapter's 5.077 rounded. When the null hypothesis is
 
 ### Exercise 2
 
-F is MSG divided by MSE. The **mean square between groups** (MSG) adds up, over the groups, each group's size times the squared distance between its mean and the overall mean, and divides by the number of groups minus 1. The **mean square error** (MSE) adds up, over the groups, each group's size minus 1 times its variance, and divides by the number of players minus the number of groups.
+F is MSG divided by MSE. The **mean square between groups** (MSG) adds up, over the groups, each group's size times the squared distance between its mean and the overall mean, and divides by the number of groups minus 1.
 
-Below `mlb_F`, replace the line that prints it with code that calculates MSG, MSE, and their ratio from the size, mean, and standard deviation of `OBP` for each `position`. Render.
+Below `mlb_F`, replace the line that prints it with code that calculates the overall mean of `OBP` and MSG from the size and mean of `OBP` for each `position`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -773,7 +660,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-many-means-2
 #| echo: false
 learnr2::question(
-  "F is MSG divided by MSE. The mean square between groups (MSG) adds up, over the groups, each group's size times the squared distance between its mean and the overall mean, and divides by the number of groups minus 1. The mean square error (MSE) adds up, over the groups, each group's size minus 1 times its variance, and divides by the number of players minus the number of groups. Below mlb_F, replace the line that prints it with code that calculates MSG, MSE, and their ratio from the size, mean, and standard deviation of OBP for each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "F is MSG divided by MSE. The mean square between groups (MSG) adds up, over the groups, each group's size times the squared distance between its mean and the overall mean, and divides by the number of groups minus 1. Below mlb_F, replace the line that prints it with code that calculates the overall mean of OBP and MSG from the size and mean of OBP for each position. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -789,19 +676,57 @@ mlb_F <- mlb |>
   calculate(stat = "F")
 
 mlb |>
+  summarize(n = n(), mean = mean(OBP), .by = position) |>
+  summarize(overall_mean = weighted.mean(mean, n),
+            MSG = sum(n * (mean - overall_mean)^2) / (n() - 1))
+```
+
+###
+
+The overall mean is 0.316, and MSG is 0.00803, the chapter's value. The mean square between the groups is, on its own, quite useless in a hypothesis test: we need a benchmark value for how much variability should be expected among the sample means if the null hypothesis is true.
+
+### Exercise 3
+
+The **mean square error** (MSE) is a measure of the variability within the groups. It adds up, over the groups, each group's size minus 1 times its variance, and divides by the number of players minus the number of groups.
+
+Add MSE, calculated from the size and standard deviation of `OBP` for each `position`, and F, the ratio of MSG to MSE. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: mathematical-model-for-many-means-3
+#| echo: false
+learnr2::question(
+  "The mean square error (MSE) is a measure of the variability within the groups. It adds up, over the groups, each group's size minus 1 times its variance, and divides by the number of players minus the number of groups. Add MSE, calculated from the size and standard deviation of OBP for each position, and F, the ratio of MSG to MSE. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: mathematical-model-for-many-means-3-answer
+#| echo: true
+mlb_F <- mlb |>
+  specify(OBP ~ position) |>
+  calculate(stat = "F")
+
+mlb |>
   summarize(n = n(), mean = mean(OBP), sd = sd(OBP), .by = position) |>
-  summarize(MSG = sum(n * (mean - weighted.mean(mean, n))^2) / (n() - 1),
+  summarize(overall_mean = weighted.mean(mean, n),
+            MSG = sum(n * (mean - overall_mean)^2) / (n() - 1),
             MSE = sum((n - 1) * sd^2) / (sum(n) - n()),
             F = MSG / MSE)
 ```
 
 ###
 
-MSG is 0.00803 and MSE is 0.00158, the chapter's values, and their ratio is the same 5.08 that **infer** found. Differences in the groups' centers are noticeable when those differences are large *relative to the variability in the individual observations within each group*, as in groups IV, V, and VI below but not in groups I, II, and III.
+MSE is 0.00158, the chapter's value, and MSG divided by MSE is the same 5.08 that **infer** found. Differences in the groups' centers are noticeable when those differences are large *relative to the variability in the individual observations within each group*, as in groups IV, V, and VI below but not in groups I, II, and III.
 
 ![](images/fig-toyANOVA-1.png){fig-alt="Two sets of side by side dot plots. The first set shows three groups of observations where the variability within a group is so large that it swamps out any variability across the groups. The second set shows three groups of observations where the variability within a group is much smaller and the center of the groups appears different."}
 
-### Exercise 3
+### Exercise 4
 
 If the null hypothesis is true and the conditions are met, F follows an **F distribution** with two degrees of freedom: the number of groups minus 1, here 2, and the number of players minus the number of groups, here 426.
 
@@ -810,7 +735,7 @@ Replace the MSG and MSE calculation with code that uses **infer** to calculate t
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: mathematical-model-for-many-means-3
+#| label: mathematical-model-for-many-means-4
 #| echo: false
 learnr2::question(
   "If the null hypothesis is true and the conditions are met, F follows an F distribution with two degrees of freedom: the number of groups minus 1, here 2, and the number of players minus the number of groups, here 426. Replace the MSG and MSE calculation with code that uses infer to calculate the p-value of mlb_F from that F distribution, not from shuffles. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -822,7 +747,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-3-answer
+#| label: mathematical-model-for-many-means-4-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -841,14 +766,14 @@ The p-value, 0.0066, is the small tail area above 5.08 of an F distribution with
 
 ![](images/fig-fDist2And423Shaded-1.png){fig-alt="A line plot showing the theoretical F distribution with the first degree of freedom equal to 2 and the second degree of freedom equal to 426. The curve is right-skewed with most values less than 4. The tail extends to approximately 8. Area to the right of 5.077 has been shaded in red."}
 
-### Exercise 4
+### Exercise 5
 
 Replace the p-value with an ANOVA table for `OBP` by `position`, as a tidy tibble. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: mathematical-model-for-many-means-4
+#| label: mathematical-model-for-many-means-5
 #| echo: false
 learnr2::question(
   "Replace the p-value with an ANOVA table for OBP by position, as a tidy tibble. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -860,7 +785,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-4-answer
+#| label: mathematical-model-for-many-means-5-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -875,19 +800,54 @@ lm(OBP ~ position, data = mlb) |>
 
 One table holds everything you calculated: degrees of freedom of 2 and 426, mean squares of 0.00803 and 0.00158, an F of 5.08, and a p-value of 0.0066. The calculations required to perform an ANOVA by hand are tedious and prone to human error.
 
-### Exercise 5
+### Exercise 6
+
+The **sum of squares total** (SST) adds up the squared distance of every observation from the overall mean.
+
+Replace the ANOVA table with code that calculates SST for `OBP` across all 429 players. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: mathematical-model-for-many-means-6
+#| echo: false
+learnr2::question(
+  "The sum of squares total (SST) adds up the squared distance of every observation from the overall mean. Replace the ANOVA table with code that calculates SST for OBP across all 429 players. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: mathematical-model-for-many-means-6-answer
+#| echo: true
+mlb_F <- mlb |>
+  specify(OBP ~ position) |>
+  calculate(stat = "F")
+
+mlb |>
+  summarize(SST = sum((OBP - mean(OBP))^2))
+```
+
+###
+
+SST is 0.690, exactly the table's two sums of squares added together: 0.0161 for `position` and 0.674 for the residuals. The first is the *sum of squares between groups* (SSG), and the second is the *sum of squared errors*, SSE = SST − SSG.
+
+### Exercise 7
 
 There are three conditions we must check for an ANOVA analysis: all observations must be independent, the data in each group must be nearly normal (or each group must have reasonably large sample sizes), and the variance within each group must be approximately equal.
 
-Replace the ANOVA table with a histogram of `OBP` for each `position`, one panel per position, stacked vertically. Render.
+Replace SST with a histogram of `OBP` for each `position`, one panel per position, stacked vertically. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: mathematical-model-for-many-means-5
+#| label: mathematical-model-for-many-means-7
 #| echo: false
 learnr2::question(
-  "There are three conditions we must check for an ANOVA analysis: all observations must be independent, the data in each group must be nearly normal (or each group must have reasonably large sample sizes), and the variance within each group must be approximately equal. Replace the ANOVA table with a histogram of OBP for each position, one panel per position, stacked vertically. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  "There are three conditions we must check for an ANOVA analysis: all observations must be independent, the data in each group must be nearly normal (or each group must have reasonably large sample sizes), and the variance within each group must be approximately equal. Replace SST with a histogram of OBP for each position, one panel per position, stacked vertically. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
   allow_image = TRUE,
   allow_text = FALSE,
@@ -898,7 +858,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-5-answer
+#| label: mathematical-model-for-many-means-7-answer
 #| echo: true
 #| fig-alt: "Histograms of OBP, one panel per position, OF, IF, and C, stacked vertically on a shared x-axis from about 0.15 to 0.45. Each is roughly mound-shaped and centered near 0.30, with one outfielder below 0.2 as the most extreme value."
 mlb_F <- mlb |>
@@ -915,17 +875,17 @@ mlb |>
 
 All three histograms are roughly symmetric. Since each of the groups we are considering have relatively large sample sizes, what we are looking for are major outliers.
 
-### Exercise 6
+### Exercise 8
 
-Replace the histograms with code that calculates the standard deviation of `OBP` for each `position`, and then the ratio of the largest standard deviation to the smallest. Render.
+Replace the histograms with code that shows, for each `position`, the player with the lowest `OBP` and the player with the highest, along with their `AB`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: mathematical-model-for-many-means-6
+#| label: mathematical-model-for-many-means-8
 #| echo: false
 learnr2::question(
-  "Replace the histograms with code that calculates the standard deviation of OBP for each position, and then the ratio of the largest standard deviation to the smallest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the histograms with code that shows, for each position, the player with the lowest OBP and the player with the highest, along with their AB. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -934,7 +894,42 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-6-answer
+#| label: mathematical-model-for-many-means-8-answer
+#| echo: true
+mlb_F <- mlb |>
+  specify(OBP ~ position) |>
+  calculate(stat = "F")
+
+mlb |>
+  filter(OBP == min(OBP) | OBP == max(OBP), .by = position) |>
+  select(name, position, AB, OBP) |>
+  arrange(position, OBP)
+```
+
+###
+
+The most extreme values, 0.162 and 0.46, both belong to outfielders, and two catchers tie for their group's best at 0.378. There are a few potential outliers, but with large numbers of observations in each group, the outliers are not extreme enough to have an impact on the calculations.
+
+### Exercise 9
+
+Replace the table of extremes with code that calculates the standard deviation of `OBP` for each `position`, and then the ratio of the largest standard deviation to the smallest. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: mathematical-model-for-many-means-9
+#| echo: false
+learnr2::question(
+  "Replace the table of extremes with code that calculates the standard deviation of OBP for each position, and then the ratio of the largest standard deviation to the smallest. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: mathematical-model-for-many-means-9-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -949,14 +944,14 @@ mlb |>
 
 The largest standard deviation is only 1.12 times the smallest. The constant variance condition is especially important when the sample sizes differ between groups, as they do here, from 64 to 205 players.
 
-### Exercise 7
+### Exercise 10
 
 Check the F distribution against a simulation. Replace the ratio with code that shuffles the positions across the 429 players 1,000 times, calculates the F statistic for each shuffle, and stores the 1,000 values as `mlb_null`. Set a seed of 47 first. Below that, use **infer** to calculate the p-value of `mlb_F` from `mlb_null`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: mathematical-model-for-many-means-7
+#| label: mathematical-model-for-many-means-10
 #| echo: false
 learnr2::question(
   "Check the F distribution against a simulation. Replace the ratio with code that shuffles the positions across the 429 players 1,000 times, calculates the F statistic for each shuffle, and stores the 1,000 values as mlb_null. Set a seed of 47 first. Below that, use infer to calculate the p-value of mlb_F from mlb_null. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -968,7 +963,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-7-answer
+#| label: mathematical-model-for-many-means-10-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -989,14 +984,14 @@ mlb_null |>
 
 Only 5 of our 1,000 shuffles reached the observed 5.08, a p-value of 0.005, close to the 0.0066 from the F distribution. Randomization and the mathematical model reach the same conclusion.
 
-### Exercise 8
+### Exercise 11
 
 Replace the p-value with code that calculates the value that cuts off the top 5% of an F distribution with 2 and 426 degrees of freedom, and the proportion of the 1,000 shuffled F statistics in `mlb_null` above it. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: mathematical-model-for-many-means-8
+#| label: mathematical-model-for-many-means-11
 #| echo: false
 learnr2::question(
   "Replace the p-value with code that calculates the value that cuts off the top 5% of an F distribution with 2 and 426 degrees of freedom, and the proportion of the 1,000 shuffled F statistics in mlb_null above it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -1008,7 +1003,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-8-answer
+#| label: mathematical-model-for-many-means-11-answer
 #| echo: true
 mlb_F <- mlb |>
   specify(OBP ~ position) |>
@@ -1030,14 +1025,14 @@ mlb_null |>
 
 The F distribution puts 5% of its area above 3.02, and 5.2% of our shuffles landed there. When the null hypothesis is true, a test at the 0.05 level rejects it about 5% of the time, whichever method draws the null distribution.
 
-### Exercise 9
+### Exercise 12
 
 Replace the proportion with a histogram of the 1,000 shuffled F statistics in `mlb_null`, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in `mlb_F`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: mathematical-model-for-many-means-9
+#| label: mathematical-model-for-many-means-12
 #| echo: false
 learnr2::question(
   "Replace the proportion with a histogram of the 1,000 shuffled F statistics in mlb_null, drawn on a density scale, with the curve of the F distribution with 2 and 426 degrees of freedom on top and a vertical line at the observed F in mlb_F. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -1051,7 +1046,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-9-answer
+#| label: mathematical-model-for-many-means-12-answer
 #| echo: true
 #| fig-alt: "Histogram of the 1,000 shuffled F statistics, stat, on a density scale, with a blue F distribution curve on top and a red vertical line at the observed F, about 5.1. The curve tracks the bars from the tallest bin near 0 down the long right tail, and almost nothing lies beyond the line."
 mlb_F <- mlb |>
@@ -1076,14 +1071,14 @@ mlb_null |>
 
 The curve traces the bars from the tall first bin down the long right tail, so the formula describes the shuffles well. The observed 5.08 sits where both the curve and the bars have almost nothing left.
 
-### Exercise 10
+### Exercise 13
 
 Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: mathematical-model-for-many-means-10
+#| label: mathematical-model-for-many-means-13
 #| echo: false
 learnr2::question(
   "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -1097,7 +1092,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: mathematical-model-for-many-means-10-answer
+#| label: mathematical-model-for-many-means-13-answer
 #| echo: true
 #| fig-alt: "Histogram in light gray of 1,000 shuffled F statistics for on-base percentage by position, on a density scale, with a thick blue F distribution curve on top and a dashed line at the observed F. Both put the observed F of 5.08 in the far tail: position matters (p = 0.007)."
 mlb_F <- mlb |>

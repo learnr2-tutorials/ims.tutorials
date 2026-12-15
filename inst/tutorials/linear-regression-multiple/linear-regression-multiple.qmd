@@ -162,41 +162,12 @@ The factor has a fourth level, an empty string, that no loan uses. The chapter d
 
 ### Exercise 3
 
-Replace the code in that chunk so that it counts the loans with each value of `public_record_bankrupt`. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: categorical-and-many-predictors-3
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it counts the loans with each value of public_record_bankrupt. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: categorical-and-many-predictors-3-answer
-#| echo: true
-loans_full_schema |>
-  count(public_record_bankrupt)
-```
-
-###
-
-8,785 borrowers have no bankruptcy and only 20 have more than one, so a yes-or-no version loses little. Using an indicator variable in place of a category name allows for these variables to be directly used in regression.
-
-### Exercise 4
-
 Start a new chunk that creates `loans` from `loans_full_schema`, keeping only `interest_rate`, `verified_income`, `debt_to_income`, `term`, `issue_month`, and `inquiries_last_12m`, renamed to `credit_checks`. Print `loans`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-4
+#| label: categorical-and-many-predictors-3
 #| echo: false
 learnr2::question(
   "Start a new chunk that creates loans from loans_full_schema, keeping only interest_rate, verified_income, debt_to_income, term, issue_month, and inquiries_last_12m, renamed to credit_checks. Print loans. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -208,7 +179,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-4-answer
+#| label: categorical-and-many-predictors-3-answer
 #| echo: true
 loans <- loans_full_schema |>
   rename(credit_checks = inquiries_last_12m) |>
@@ -222,14 +193,14 @@ loans
 
 Every loan is either 36 or 60 months long. `issue_month` is the month and year the loan was issued, which for these loans is always during the first quarter of 2018.
 
-### Exercise 5
+### Exercise 4
 
 Add a new variable to `loans`, `credit_util`: the total credit utilized divided by the total credit limit. Keep it, placed after `debt_to_income`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-5
+#| label: categorical-and-many-predictors-4
 #| echo: false
 learnr2::question(
   "Add a new variable to loans, credit_util: the total credit utilized divided by the total credit limit. Keep it, placed after debt_to_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -241,7 +212,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-5-answer
+#| label: categorical-and-many-predictors-4-answer
 #| echo: true
 loans <- loans_full_schema |>
   mutate(credit_util = total_credit_utilized / total_credit_limit) |>
@@ -256,9 +227,45 @@ loans
 
 `credit_util` answers the question: of all the credit available to the borrower, what fraction are they utilizing? A value of 0.548 means the first borrower is using about 55% of her available credit.
 
-### Exercise 6
+### Exercise 5
 
 Add two more changes to `loans`. Create `bankruptcy`, a factor that is 1 if `public_record_bankrupt` is at least 1 and 0 otherwise, placed after `credit_util`. Drop the unused level of `verified_income`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: categorical-and-many-predictors-5
+#| echo: false
+learnr2::question(
+  "Add two more changes to loans. Create bankruptcy, a factor that is 1 if public_record_bankrupt is at least 1 and 0 otherwise, placed after credit_util. Drop the unused level of verified_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: categorical-and-many-predictors-5-answer
+#| echo: true
+loans <- loans_full_schema |>
+  mutate(credit_util = total_credit_utilized / total_credit_limit,
+         bankruptcy = as.factor(if_else(public_record_bankrupt == 0, 0, 1)),
+         verified_income = droplevels(verified_income)) |>
+  rename(credit_checks = inquiries_last_12m) |>
+  select(interest_rate, verified_income, debt_to_income, credit_util,
+         bankruptcy, term, credit_checks, issue_month)
+
+loans
+```
+
+###
+
+This is the chapter's `loans`, the data for every model in this tutorial. If your columns or their types differ from ours, replace your code with ours.
+
+### Exercise 6
+
+Replace the line that prints `loans` with a summary of every variable in `loans`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -266,7 +273,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: categorical-and-many-predictors-6
 #| echo: false
 learnr2::question(
-  "Add two more changes to loans. Create bankruptcy, a factor that is 1 if public_record_bankrupt is at least 1 and 0 otherwise, placed after credit_util. Drop the unused level of verified_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the line that prints loans with a summary of every variable in loans. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -285,16 +292,16 @@ loans <- loans_full_schema |>
   select(interest_rate, verified_income, debt_to_income, credit_util,
          bankruptcy, term, credit_checks, issue_month)
 
-loans
+summary(loans)
 ```
 
 ###
 
-This is the chapter's `loans`, the data for every model in this tutorial. If your columns or their types differ from ours, replace your code with ours.
+`debt_to_income` is missing for 24 loans, all of them joint applications, and `credit_util` for 2 borrowers whose credit limit is zero. A model silently drops every loan with a missing value in one of its variables.
 
 ### Exercise 7
 
-Replace the line that prints `loans` with a summary of every variable in `loans`. Render.
+Start a new chunk that fits a linear model of `interest_rate` with `bankruptcy` as the only predictor, and shows just the term and the estimate for each coefficient, to two decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -302,7 +309,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: categorical-and-many-predictors-7
 #| echo: false
 learnr2::question(
-  "Replace the line that prints loans with a summary of every variable in loans. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk that fits a linear model of interest_rate with bankruptcy as the only predictor, and shows just the term and the estimate for each coefficient, to two decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -313,71 +320,6 @@ learnr2::question(
 ```{r}
 #| label: categorical-and-many-predictors-7-answer
 #| echo: true
-loans <- loans_full_schema |>
-  mutate(credit_util = total_credit_utilized / total_credit_limit,
-         bankruptcy = as.factor(if_else(public_record_bankrupt == 0, 0, 1)),
-         verified_income = droplevels(verified_income)) |>
-  rename(credit_checks = inquiries_last_12m) |>
-  select(interest_rate, verified_income, debt_to_income, credit_util,
-         bankruptcy, term, credit_checks, issue_month)
-
-summary(loans)
-```
-
-###
-
-`debt_to_income` is missing for 24 loans, all of them joint applications, and `credit_util` for 2 borrowers whose credit limit is zero. `issue_month` still has an empty level with no loans, which the chapter leaves alone.
-
-### Exercise 8
-
-Start a new chunk that calculates the mean `interest_rate` and the number of loans for each value of `bankruptcy`. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: categorical-and-many-predictors-8
-#| echo: false
-learnr2::question(
-  "Start a new chunk that calculates the mean interest_rate and the number of loans for each value of bankruptcy. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: categorical-and-many-predictors-8-answer
-#| echo: true
-loans |>
-  summarize(mean_rate = mean(interest_rate), n = n(), .by = bankruptcy)
-```
-
-###
-
-Borrowers with a bankruptcy pay 13.1% on average, against 12.3% for the 8,785 without one. A regression with `bankruptcy` as its only predictor turns that gap into a slope.
-
-### Exercise 9
-
-Replace the code in that chunk so that it fits a linear model of `interest_rate` with `bankruptcy` as the only predictor, and shows just the term and the estimate for each coefficient, to two decimal places. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: categorical-and-many-predictors-9
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it fits a linear model of interest_rate with bankruptcy as the only predictor, and shows just the term and the estimate for each coefficient, to two decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: categorical-and-many-predictors-9-answer
-#| echo: true
 lm(interest_rate ~ bankruptcy, data = loans) |>
   tidy() |>
   select(term, estimate) |>
@@ -386,16 +328,16 @@ lm(interest_rate ~ bankruptcy, data = loans) |>
 
 ###
 
-The intercept, 12.34, is the mean rate without a bankruptcy, and 12.34 + 0.74 is the mean with one. A slope of 0.74 means that the model predicts a 0.74% higher interest rate for those borrowers with a bankruptcy in their record.
+Using an indicator variable in place of a category name allows for these variables to be directly used in regression. A slope of 0.74 means that the model predicts a 0.74% higher interest rate for those borrowers with a bankruptcy in their record.
 
-### Exercise 10
+### Exercise 8
 
 Replace the predictor in that model with `verified_income`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-10
+#| label: categorical-and-many-predictors-8
 #| echo: false
 learnr2::question(
   "Replace the predictor in that model with verified_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -407,7 +349,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-10-answer
+#| label: categorical-and-many-predictors-8-answer
 #| echo: true
 lm(interest_rate ~ verified_income, data = loans) |>
   tidy() |>
@@ -419,14 +361,14 @@ lm(interest_rate ~ verified_income, data = loans) |>
 
 Three levels, but only two coefficients: Not Verified is missing. The missing level is called the *reference level* and it represents the default level that other levels are measured against.
 
-### Exercise 11
+### Exercise 9
 
 Replace the code in that chunk so that it calculates the mean `interest_rate` for each level of `verified_income`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-11
+#| label: categorical-and-many-predictors-9
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it calculates the mean interest_rate for each level of verified_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -438,7 +380,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-11-answer
+#| label: categorical-and-many-predictors-9-answer
 #| echo: true
 loans |>
   summarize(mean_rate = mean(interest_rate), .by = verified_income)
@@ -448,14 +390,14 @@ loans |>
 
 Not Verified averages 11.10%, the intercept, Source Verified 11.10 + 1.42 = 12.52%, and Verified 11.10 + 3.25 = 14.35%. Intuitively, we would think that a loan would look *less* risky if the borrower's income has been verified, but perhaps lenders require borrowers with poor credit to verify their income.
 
-### Exercise 12
+### Exercise 10
 
 Replace the code in that chunk so that it fits a linear model of `interest_rate` using every other variable in `loans` as a predictor, and shows just the term and the estimate for each coefficient, to two decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-12
+#| label: categorical-and-many-predictors-10
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it fits a linear model of interest_rate using every other variable in loans as a predictor, and shows just the term and the estimate for each coefficient, to two decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -467,7 +409,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-12-answer
+#| label: categorical-and-many-predictors-10-answer
 #| echo: true
 lm(interest_rate ~ ., data = loans) |>
   tidy() |>
@@ -479,43 +421,14 @@ lm(interest_rate ~ ., data = loans) |>
 
 Seven predictors produce nine slopes, because a categorical predictor with $p$ different levels will be represented by $p - 1$ terms in a multiple regression model. The `bankruptcy` slope fell from 0.74 to 0.39 because the one-predictor model was constructed in a vacuum and did not consider the full context of everything that is considered when an interest rate is decided.
 
-### Exercise 13
-
-Replace the code in that chunk so that it shows the number of loans the full model actually used. Render.
-
-In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
-
-```{r}
-#| label: categorical-and-many-predictors-13
-#| echo: false
-learnr2::question(
-  "Replace the code in that chunk so that it shows the number of loans the full model actually used. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: categorical-and-many-predictors-13-answer
-#| echo: true
-lm(interest_rate ~ ., data = loans) |>
-  nobs()
-```
-
-###
-
-The chapter says 10,000 residuals are calculated, one for each observation, but the model used 9,974 loans. It silently dropped the 26 loans missing `debt_to_income` or `credit_util`.
-
-### Exercise 14
+### Exercise 11
 
 Replace the code in that chunk with a linear model of `interest_rate` using only `credit_util` and `verified_income` as predictors, showing just the term and the estimate for each coefficient, to two decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-14
+#| label: categorical-and-many-predictors-11
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with a linear model of interest_rate using only credit_util and verified_income as predictors, showing just the term and the estimate for each coefficient, to two decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -527,7 +440,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-14-answer
+#| label: categorical-and-many-predictors-11-answer
 #| echo: true
 lm(interest_rate ~ credit_util + verified_income, data = loans) |>
   tidy() |>
@@ -539,14 +452,14 @@ lm(interest_rate ~ credit_util + verified_income, data = loans) |>
 
 The model gives every level of `verified_income` the same slope for `credit_util`, 4.80, and a different intercept. Each coefficient represents how the model predicts the outcome might change with one unit increase of that predictor *given* the rest of the predictor variables in the model.
 
-### Exercise 15
+### Exercise 12
 
 Replace the code in that chunk with a scatterplot of `interest_rate` against `credit_util`, colored by `verified_income`, with the fitted lines from that two-predictor model drawn on top. Use only the loans the model was fit to. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: categorical-and-many-predictors-15
+#| label: categorical-and-many-predictors-12
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with a scatterplot of interest_rate against credit_util, colored by verified_income, with the fitted lines from that two-predictor model drawn on top. Use only the loans the model was fit to. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -560,7 +473,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-15-answer
+#| label: categorical-and-many-predictors-12-answer
 #| echo: true
 #| fig-alt: "Scatterplot of interest_rate against credit_util, with faint points colored by verified_income (Not Verified, Source Verified, Verified) and the model's three fitted lines drawn on top. The three lines are parallel and rise with credit_util, with Verified highest and Not Verified lowest, and a few points lie to the right of 1."
 lm(interest_rate ~ credit_util + verified_income, data = loans) |>
@@ -574,14 +487,14 @@ lm(interest_rate ~ credit_util + verified_income, data = loans) |>
 
 Three parallel lines: the categorical predictor shifts the line up or down, and `credit_util` sets its slope. A few points sit to the right of 1: 154 borrowers owe more than their credit limit.
 
-### Exercise 16
+### Exercise 13
 
 Improve the scatterplot. Show credit utilization as a percentage, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: categorical-and-many-predictors-16
+#| label: categorical-and-many-predictors-13
 #| echo: false
 learnr2::question(
   "Improve the scatterplot. Show credit utilization as a percentage, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -595,7 +508,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: categorical-and-many-predictors-16-answer
+#| label: categorical-and-many-predictors-13-answer
 #| echo: true
 #| fig-alt: "Scatterplot of interest rate (%) against credit utilization, shown as a percentage, with faint points and three parallel fitted lines colored by income verification: Not Verified, Source Verified, and Verified. At every utilization, verified borrowers are predicted to pay 3.3 points more."
 lm(interest_rate ~ credit_util + verified_income, data = loans) |>
@@ -618,7 +531,7 @@ lm(interest_rate ~ credit_util + verified_income, data = loans) |>
 
 While we remain cautious about making any causal interpretations using multiple regression on observational data, such models are a common first step in gaining insights or providing some evidence of a causal connection. Here, verification may mark borrowers the lender already worried about, rather than cause their higher rates.
 
-### Exercise 17
+### Exercise 14
 
 Commit `analysis.qmd` with the message below, and push.
 
@@ -629,7 +542,7 @@ Fit models with categorical and many predictors
 In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
-#| label: categorical-and-many-predictors-17
+#| label: categorical-and-many-predictors-14
 #| echo: false
 learnr2::question(
   "Commit analysis.qmd with the message below, and push. Fit models with categorical and many predictors In the bash Terminal, run git log --oneline -3. CP/CR.",
@@ -755,12 +668,43 @@ Noise nudged R-squared up, from 0.26036 to 0.26040, while adjusted R-squared fel
 
 ### Exercise 4
 
-Replace the code in that chunk so that, for each of the seven predictors in turn, it fits the full model without that one predictor and records its adjusted R-squared. Show the results in a table sorted from highest to lowest, with adjusted R-squared to four decimal places. Render.
+Replace the code in that chunk so that it fits a model of `interest_rate` with `term` as its only predictor, and shows R-squared and adjusted R-squared to five decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: adjusted-r-squared-and-model-selection-4
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it fits a model of interest_rate with term as its only predictor, and shows R-squared and adjusted R-squared to five decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: adjusted-r-squared-and-model-selection-4-answer
+#| echo: true
+lm(interest_rate ~ term, data = loans) |>
+  glance() |>
+  select(r.squared, adj.r.squared) |>
+  mutate(across(everything(), \(x) num(x, digits = 5)))
+```
+
+###
+
+When there is only $k = 1$ predictor, adjusted $R^2$ is very close to regular $R^2$, so this nuance isn't typically important when the model has only one predictor. Here the two differ by 0.00009, against 0.00067 for the full model.
+
+### Exercise 5
+
+Replace the code in that chunk so that, for each of the seven predictors in turn, it fits the full model without that one predictor and records its adjusted R-squared. Show the results in a table sorted from highest to lowest, with adjusted R-squared to four decimal places. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: adjusted-r-squared-and-model-selection-5
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that, for each of the seven predictors in turn, it fits the full model without that one predictor and records its adjusted R-squared. Show the results in a table sorted from highest to lowest, with adjusted R-squared to four decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -772,7 +716,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-4-answer
+#| label: adjusted-r-squared-and-model-selection-5-answer
 #| echo: true
 tibble(dropped = c("verified_income", "debt_to_income", "credit_util",
                    "bankruptcy", "term", "credit_checks", "issue_month")) |>
@@ -789,14 +733,14 @@ tibble(dropped = c("verified_income", "debt_to_income", "credit_util",
 
 This is the first step of *backward elimination*, which starts with the full model -- the model that includes all potential predictor variables. Dropping `issue_month` raises adjusted R-squared from 0.2597 to 0.2598, so it goes, while dropping `term` costs the most.
 
-### Exercise 5
+### Exercise 6
 
 Replace the code in that chunk so that it repeats the step with `issue_month` already removed: for each of the six remaining predictors, drop it as well and record the adjusted R-squared. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-5
+#| label: adjusted-r-squared-and-model-selection-6
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it repeats the step with issue_month already removed: for each of the six remaining predictors, drop it as well and record the adjusted R-squared. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -808,7 +752,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-5-answer
+#| label: adjusted-r-squared-and-model-selection-6-answer
 #| echo: true
 tibble(dropped = c("verified_income", "debt_to_income", "credit_util",
                    "bankruptcy", "term", "credit_checks")) |>
@@ -825,14 +769,14 @@ tibble(dropped = c("verified_income", "debt_to_income", "credit_util",
 
 No row beats the new baseline of 0.2598, so backward elimination stops. Predictors are eliminated one-at-a-time from the model until we cannot improve the model any further.
 
-### Exercise 6
+### Exercise 7
 
 Replace the code in that chunk with the model that backward elimination chose, every predictor except `issue_month`, showing just the term and the estimate for each coefficient, to two decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-6
+#| label: adjusted-r-squared-and-model-selection-7
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with the model that backward elimination chose, every predictor except issue_month, showing just the term and the estimate for each coefficient, to two decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -844,7 +788,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-6-answer
+#| label: adjusted-r-squared-and-model-selection-7-answer
 #| echo: true
 lm(interest_rate ~ . - issue_month, data = loans) |>
   tidy() |>
@@ -856,14 +800,14 @@ lm(interest_rate ~ . - issue_month, data = loans) |>
 
 The remaining estimates barely moved from the full model's, because `issue_month` explained almost nothing. It's common (and hip, at least in the statistical world) to refer to models that have undergone such predictor pruning as *parsimonious*.
 
-### Exercise 7
+### Exercise 8
 
 Replace the code in that chunk so that it starts from the other end: for each of the seven predictors, fit a model with that predictor alone and record its adjusted R-squared. Show the results sorted from highest to lowest, to five decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-7
+#| label: adjusted-r-squared-and-model-selection-8
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it starts from the other end: for each of the seven predictors, fit a model with that predictor alone and record its adjusted R-squared. Show the results sorted from highest to lowest, to five decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -875,7 +819,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-7-answer
+#| label: adjusted-r-squared-and-model-selection-8-answer
 #| echo: true
 tibble(added = c("verified_income", "debt_to_income", "credit_util",
                  "bankruptcy", "term", "credit_checks", "issue_month")) |>
@@ -892,14 +836,14 @@ tibble(added = c("verified_income", "debt_to_income", "credit_util",
 
 *Forward selection* adds `term` first, and `issue_month` comes out below zero, worse than a baseline model that has no predictors, which always has $R_{adj}^2 = 0$. The chapter's list swaps `issue_month` and `credit_checks`.
 
-### Exercise 8
+### Exercise 9
 
 Replace the code in that chunk so that every model includes `term`, and each of the six other predictors is tried as a second predictor. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-8
+#| label: adjusted-r-squared-and-model-selection-9
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that every model includes term, and each of the six other predictors is tried as a second predictor. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -911,7 +855,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-8-answer
+#| label: adjusted-r-squared-and-model-selection-9-answer
 #| echo: true
 tibble(added = c("verified_income", "debt_to_income", "credit_util",
                  "bankruptcy", "credit_checks", "issue_month")) |>
@@ -926,16 +870,52 @@ tibble(added = c("verified_income", "debt_to_income", "credit_util",
 
 ###
 
-`credit_util` wins, lifting adjusted R-squared from 0.12855 to 0.20085. Continuing the same way adds `verified_income`, `credit_checks`, `debt_to_income`, and `bankruptcy`, then stops before `issue_month`: the same model backward elimination found.
+`credit_util` wins, lifting adjusted R-squared from 0.12855 to 0.20085, which becomes the new baseline. `issue_month` comes last at 0.12840, below the 0.12855 of `term` alone, so adding it would make the model worse.
 
-### Exercise 9
+### Exercise 10
+
+Replace the code in that chunk so that every model includes `term` and `credit_util`, and each of the five other predictors is tried as a third predictor. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: adjusted-r-squared-and-model-selection-10
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that every model includes term and credit_util, and each of the five other predictors is tried as a third predictor. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: adjusted-r-squared-and-model-selection-10-answer
+#| echo: true
+tibble(added = c("verified_income", "debt_to_income", "bankruptcy",
+                 "credit_checks", "issue_month")) |>
+  mutate(adj_r_squared = map_dbl(added, \(x) {
+    lm(interest_rate ~ ., data = select(loans, interest_rate, term, credit_util, all_of(x))) |>
+      glance() |>
+      pull(adj.r.squared)
+  })) |>
+  arrange(desc(adj_r_squared)) |>
+  mutate(adj_r_squared = num(adj_r_squared, digits = 5))
+```
+
+###
+
+The model including `verified_income` has the largest increase in adjusted $R^2$, from 0.20085 to 0.24222, so we add `verified_income` to the model as a predictor as well. Continuing the same way adds `credit_checks`, `debt_to_income`, and `bankruptcy`, then stops before `issue_month`: the same model backward elimination found.
+
+### Exercise 11
 
 Replace the code in that chunk with a table of the forward-selection path. Add the predictors one at a time in the order term, credit_util, verified_income, credit_checks, debt_to_income, bankruptcy, issue_month, and record the adjusted R-squared of the model after each addition, to four decimal places. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-9
+#| label: adjusted-r-squared-and-model-selection-11
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with a table of the forward-selection path. Add the predictors one at a time in the order term, credit_util, verified_income, credit_checks, debt_to_income, bankruptcy, issue_month, and record the adjusted R-squared of the model after each addition, to four decimal places. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -947,7 +927,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-9-answer
+#| label: adjusted-r-squared-and-model-selection-11-answer
 #| echo: true
 predictors <- c("term", "credit_util", "verified_income", "credit_checks",
                 "debt_to_income", "bankruptcy", "issue_month")
@@ -965,14 +945,14 @@ tibble(step = 1:7, added = predictors) |>
 
 The first two predictors lift adjusted R-squared to 0.20, and the next four add only about 0.06 together. Backward elimination and forward selection can arrive at different final models, because the decision for whether to include a given predictor or not depends on the other predictors that are already in the model.
 
-### Exercise 10
+### Exercise 12
 
 Replace the table with a plot of adjusted R-squared at each step of the path, with the predictors on the x-axis in the order they were added. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-10
+#| label: adjusted-r-squared-and-model-selection-12
 #| echo: false
 learnr2::question(
   "Replace the table with a plot of adjusted R-squared at each step of the path, with the predictors on the x-axis in the order they were added. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -986,7 +966,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-10-answer
+#| label: adjusted-r-squared-and-model-selection-12-answer
 #| echo: true
 #| fig-alt: "Line plot with points of adj_r_squared at each step of forward selection, with the added predictor on the x-axis in order: term, credit_util, verified_income, credit_checks, debt_to_income, bankruptcy, and issue_month. The curve climbs steeply from about 0.13 to about 0.24 over the first three predictors and then flattens near 0.26."
 predictors <- c("term", "credit_util", "verified_income", "credit_checks",
@@ -1007,14 +987,14 @@ tibble(step = 1:7, added = predictors) |>
 
 The curve climbs steeply and then flattens. The drop at `issue_month`, from 0.2598 to 0.2597, is too small to see.
 
-### Exercise 11
+### Exercise 13
 
 Improve the plot. Label each point with its adjusted R-squared to four decimal places, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-11
+#| label: adjusted-r-squared-and-model-selection-13
 #| echo: false
 learnr2::question(
   "Improve the plot. Label each point with its adjusted R-squared to four decimal places, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -1028,7 +1008,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: adjusted-r-squared-and-model-selection-11-answer
+#| label: adjusted-r-squared-and-model-selection-13-answer
 #| echo: true
 #| fig-alt: "Line plot with labeled points of adjusted R-squared as each predictor is added in forward selection, rising from 0.1286 for term to 0.2008 for credit_util and 0.2422 for verified_income, then flattening at 0.2547, 0.2592, and 0.2598 and dipping to 0.2597 for issue_month. Term and credit utilization do most of the work; adding issue month lowers adjusted R-squared."
 predictors <- c("term", "credit_util", "verified_income", "credit_checks",

@@ -545,15 +545,76 @@ When data are very strongly skewed, we sometimes transform them, so they are eas
 
 ### Exercise 1
 
-Start a new chunk with a histogram of `pop2017`, using the counties in `county` where it is known. Render.
+Start a new chunk that prints `county`. Render.
 
-Take a screenshot of the plot in your rendered page and paste it below.
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
 #| label: transforming-and-mapping-data-1
 #| echo: false
 learnr2::question(
-  "Start a new chunk with a histogram of pop2017, using the counties in county where it is known. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  "Start a new chunk that prints county. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: transforming-and-mapping-data-1-answer
+#| echo: true
+county
+```
+
+###
+
+Each of the 3,142 rows is one US county, described by 15 variables. The `county` dataset is special in that each county actually represents many individual people.
+
+### Exercise 2
+
+Replace the code in that chunk so that it calculates the minimum, median, mean, and maximum of `pop2017`, for the counties where it is known. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: transforming-and-mapping-data-2
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it calculates the minimum, median, mean, and maximum of pop2017, for the counties where it is known. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: transforming-and-mapping-data-2-answer
+#| echo: true
+county |>
+  drop_na(pop2017) |>
+  summarize(min = min(pop2017),
+            median = median(pop2017),
+            mean = mean(pop2017),
+            max = max(pop2017))
+```
+
+###
+
+The mean population, 103,763, is four times the median, 25,857, and the largest county is more than 100,000 times the size of the smallest. A mean so far above the median signals a long right tail.
+
+### Exercise 3
+
+Replace the code in that chunk with a histogram of `pop2017`, for the counties where it is known. Render.
+
+Take a screenshot of the plot in your rendered page and paste it below.
+
+```{r}
+#| label: transforming-and-mapping-data-3
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk with a histogram of pop2017, for the counties where it is known. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
   allow_image = TRUE,
   allow_text = FALSE,
@@ -564,7 +625,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-1-answer
+#| label: transforming-and-mapping-data-3-answer
 #| echo: true
 #| fig-alt: "Histogram of pop2017 for US counties, with count on the y-axis. The distribution is extremely right skewed: nearly all counties fall in the left-most bin, and the x-axis stretches to 1.0e+07 for a single county."
 county |>
@@ -575,16 +636,16 @@ county |>
 
 ###
 
-Nearly all of the data fall into the left-most bin, and the extreme skew obscures many of the potentially interesting details at the low values. Los Angeles County's 10.2 million residents stretch the axis, while the median county has 25,857.
+Nearly all of the data fall into the left-most bin, and the extreme skew obscures many of the potentially interesting details at the low values. The single county with 10.2 million residents stretches the x-axis all the way to 1.0e+07.
 
-### Exercise 2
+### Exercise 4
 
 Change the histogram so that the x-axis shows `pop2017` on a base-10 logarithmic scale. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: transforming-and-mapping-data-2
+#| label: transforming-and-mapping-data-4
 #| echo: false
 learnr2::question(
   "Change the histogram so that the x-axis shows pop2017 on a base-10 logarithmic scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -598,7 +659,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-2-answer
+#| label: transforming-and-mapping-data-4-answer
 #| echo: true
 #| fig-alt: "Histogram of pop2017 for US counties, with the x-axis on a base-10 log scale from below 1e+03 to 1e+07. On the log scale the distribution is roughly symmetric and bell-shaped, peaking between 1e+04 and 1e+05."
 county |>
@@ -612,14 +673,14 @@ county |>
 
 A *transformation* is a rescaling of the data using a function. On the log scale, the transformed data are symmetric, and any potential outliers appear much less extreme than in the original dataset.
 
-### Exercise 3
+### Exercise 5
 
 Replace the code in that chunk with a scatterplot of `pop_change` against `pop2010`, for the counties where `pop_change` is known. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: transforming-and-mapping-data-3
+#| label: transforming-and-mapping-data-5
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with a scatterplot of pop_change against pop2010, for the counties where pop_change is known. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -633,7 +694,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-3-answer
+#| label: transforming-and-mapping-data-5-answer
 #| echo: true
 #| fig-alt: "Scatterplot of pop_change against pop2010 for US counties. Almost every county is squeezed against the left edge near 0 population, while a few large counties stretch the x-axis to 1.0e+07, so no pattern is visible."
 county |>
@@ -646,14 +707,14 @@ county |>
 
 It's difficult to decipher any interesting patterns because the population variable is so strongly skewed. Almost every county is squeezed against the left edge.
 
-### Exercise 4
+### Exercise 6
 
 Put the x-axis of that scatterplot on a base-10 logarithmic scale. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: transforming-and-mapping-data-4
+#| label: transforming-and-mapping-data-6
 #| echo: false
 learnr2::question(
   "Put the x-axis of that scatterplot on a base-10 logarithmic scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -667,7 +728,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-4-answer
+#| label: transforming-and-mapping-data-6-answer
 #| echo: true
 #| fig-alt: "Scatterplot of pop_change against pop2010 for US counties, with the x-axis on a base-10 log scale. The points spread out into a cloud, and population change tends to rise with county size."
 county |>
@@ -681,14 +742,14 @@ county |>
 
 If we apply a log10 transformation to the population variable, a positive association between the variables is revealed. Bigger counties tended to grow faster.
 
-### Exercise 5
+### Exercise 7
 
 Replace the code in that chunk with a scatterplot of `median_hh_income` against `poverty`, with a smooth curve through the points. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: transforming-and-mapping-data-5
+#| label: transforming-and-mapping-data-7
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with a scatterplot of median_hh_income against poverty, with a smooth curve through the points. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -702,7 +763,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-5-answer
+#| label: transforming-and-mapping-data-7-answer
 #| echo: true
 #| fig-alt: "Scatterplot of median_hh_income against poverty for US counties, with a smooth curve through the points. The relationship is nonlinear: income falls steeply as poverty rises from 0 to about 20, then flattens out at higher poverty rates."
 county |>
@@ -716,14 +777,45 @@ county |>
 
 The relationship is evidently nonlinear. Income falls steeply at low poverty rates, then flattens.
 
-### Exercise 6
+### Exercise 8
+
+Replace the code in that chunk so that it lists the ten counties with the highest `poverty` rates, with their states. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: transforming-and-mapping-data-8
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it lists the ten counties with the highest poverty rates, with their states. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: transforming-and-mapping-data-8-answer
+#| echo: true
+county |>
+  arrange(desc(poverty)) |>
+  select(name, state, poverty) |>
+  slice_head(n = 10)
+```
+
+###
+
+Todd County, South Dakota, has the highest poverty rate, 52%, and five of the ten counties are in South Dakota. The `county` dataset offers many numerical variables that we could plot using dot plots, scatterplots, or box plots, but they can miss the true nature of the data as geographic.
+
+### Exercise 9
 
 Start a new chunk that joins `county` to the county outlines from **maps**, matching on state and county name, stores the result as `county_map`, and prints it. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: transforming-and-mapping-data-6
+#| label: transforming-and-mapping-data-9
 #| echo: false
 learnr2::question(
   "Start a new chunk that joins county to the county outlines from maps, matching on state and county name, stores the result as county_map, and prints it. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -735,7 +827,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-6-answer
+#| label: transforming-and-mapping-data-9-answer
 #| echo: true
 county_map <- map_data("county") |>
   as_tibble() |>
@@ -749,19 +841,49 @@ county_map
 
 ###
 
-Each of the 87,949 rows is one corner of one county's outline, with that county's data repeated on every row. Alaska and Hawaii are absent, and about 50 counties whose names are spelled differently in the two sources, like `DeKalb` and `de kalb`, fail to match.
+Each of the 87,949 rows is one corner of one county's outline, with that county's data repeated on every row. Alaska and Hawaii are absent, since the outlines cover only the lower 48 states and the District of Columbia.
 
-### Exercise 7
+### Exercise 10
 
-Start a new chunk that draws `county_map` as a map of county outlines, each filled by its `poverty` rate. Render.
+Start a new chunk that lists the distinct counties in `county_map`, by state and county name, that have no `poverty` rate. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: transforming-and-mapping-data-10
+#| echo: false
+learnr2::question(
+  "Start a new chunk that lists the distinct counties in county_map, by state and county name, that have no poverty rate. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: transforming-and-mapping-data-10-answer
+#| echo: true
+county_map |>
+  filter(is.na(poverty)) |>
+  distinct(region, subregion)
+```
+
+###
+
+52 of the outlines have no poverty rate, so they will be gray on the map. Most failed to match because the two sources spell the name differently, like `DeKalb County` and `de kalb` or `St. Clair County` and `st clair`.
+
+### Exercise 11
+
+Replace the code in that chunk with a map of the county outlines in `county_map`, each filled by its `poverty` rate. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: transforming-and-mapping-data-7
+#| label: transforming-and-mapping-data-11
 #| echo: false
 learnr2::question(
-  "Start a new chunk that draws county_map as a map of county outlines, each filled by its poverty rate. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  "Replace the code in that chunk with a map of the county outlines in county_map, each filled by its poverty rate. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
   allow_image = TRUE,
   allow_text = FALSE,
@@ -772,7 +894,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-7-answer
+#| label: transforming-and-mapping-data-11-answer
 #| echo: true
 #| fig-alt: "Map of the lower 48 US states with counties filled by poverty rate, from dark blue for low rates to light blue for rates near 50, and a few unmatched counties in gray. The lighter, higher-poverty counties cluster in the Deep South, Kentucky, parts of South Dakota, and Arizona and New Mexico."
 county_map |>
@@ -785,14 +907,14 @@ county_map |>
 
 Notably, the deep south shows higher poverty rates, as does much of Arizona and New Mexico. The intensity maps are not generally very helpful for getting precise values in any given county, but they are very helpful for seeing geographic trends and generating interesting research questions or hypotheses.
 
-### Exercise 8
+### Exercise 12
 
 Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: transforming-and-mapping-data-8
+#| label: transforming-and-mapping-data-12
 #| echo: false
 learnr2::question(
   "Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -806,7 +928,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: transforming-and-mapping-data-8-answer
+#| label: transforming-and-mapping-data-12-answer
 #| echo: true
 #| fig-alt: "Map of the lower 48 US states with counties filled by poverty rate on a scale from dark purple near 10% to yellow above 50%, and a few unmatched counties in gray. Poverty is concentrated in the Deep South, the Mississippi Delta, Appalachia, and the Southwest, with a few bright counties in South Dakota."
 county_map |>
@@ -823,7 +945,7 @@ county_map |>
 
 ###
 
-High poverty rates are evident in the Mississippi flood plains a little north of New Orleans and in a large section of Kentucky. Todd County, South Dakota, home of the Rosebud Reservation, has the highest rate of all, 52%.
+High poverty rates are evident in the Mississippi flood plains a little north of New Orleans and in a large section of Kentucky. The bright counties in South Dakota include Todd County, whose 52% is the highest rate of all.
 
 ###
 

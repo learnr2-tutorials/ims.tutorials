@@ -284,51 +284,16 @@ loans |>
 
 ###
 
-A *bar plot* is a common way to display a single categorical variable. The bars appear in the order rent, mortgage, own because that is the order of the levels you set.
+A *bar plot* is a common way to display a single categorical variable, and converting its counts into proportions shows that 47.9% of the 10,000 borrowers have a mortgage, 38.6% rent, and 13.5% own outright. The bars appear in the order rent, mortgage, own because that is the order of the levels you set.
 
 ### Exercise 7
-
-Change the bar plot so that it shows the proportion of loans at each level of `homeownership` rather than the count. Render.
-
-Take a screenshot of the plot in your rendered page and paste it below.
-
-```{r}
-#| label: contingency-tables-and-bar-plots-7
-#| echo: false
-learnr2::question(
-  "Change the bar plot so that it shows the proportion of loans at each level of homeownership rather than the count. Render. Take a screenshot of the plot in your rendered page and paste it below.",
-  type = "reflection",
-  allow_image = TRUE,
-  allow_text = FALSE,
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: contingency-tables-and-bar-plots-7-answer
-#| echo: true
-#| fig-alt: "Bar chart of the proportion of loans by homeownership: rent, mortgage, and own. Mortgage is the largest at nearly half, rent close to 0.4, and own the smallest at below 0.15."
-loans |>
-  count(homeownership) |>
-  mutate(proportion = n / sum(n)) |>
-  ggplot(aes(x = homeownership, y = proportion)) +
-  geom_col()
-```
-
-###
-
-Nearly half of borrowers, 47.9%, have a mortgage, while 38.6% rent and 13.5% own outright. The shape matches the count plot, and only the axis changed.
-
-### Exercise 8
 
 Replace the code in that chunk with a stacked bar plot: the count of loans at each level of `homeownership`, with each bar filled by `application_type`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-8
+#| label: contingency-tables-and-bar-plots-7
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk with a stacked bar plot: the count of loans at each level of homeownership, with each bar filled by application_type. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -342,7 +307,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-8-answer
+#| label: contingency-tables-and-bar-plots-7-answer
 #| echo: true
 #| fig-alt: "Stacked bar chart of the number of loans by homeownership, with fill showing application type, individual or joint. Mortgage has the most loans and the largest joint segment, and individual applications make up most of every bar."
 loans |>
@@ -354,47 +319,14 @@ loans |>
 
 This plot most clearly displays that loan applicants most commonly live in mortgaged homes. It is difficult to say, based on this plot alone, how different application types vary across the levels of homeownership.
 
-### Exercise 9
-
-Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each `application_type` within each level of `homeownership`. Render.
-
-Take a screenshot of the plot in your rendered page and paste it below.
-
-```{r}
-#| label: contingency-tables-and-bar-plots-9
-#| echo: false
-learnr2::question(
-  "Change the stacked bar plot so that every bar is stretched to the same height, showing the proportion of each application_type within each level of homeownership. Render. Take a screenshot of the plot in your rendered page and paste it below.",
-  type = "reflection",
-  allow_image = TRUE,
-  allow_text = FALSE,
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: contingency-tables-and-bar-plots-9-answer
-#| echo: true
-#| fig-alt: "Filled bar chart of the proportion of loans by homeownership, with fill showing application type, individual or joint, each bar reaching 1. The joint share differs across groups, about 0.2 for mortgage, under 0.15 for own, and under 0.1 for rent."
-loans |>
-  ggplot(aes(x = homeownership, fill = application_type)) +
-  geom_bar(position = "fill")
-```
-
-###
-
-This is a *standardized bar plot*, also known as a *filled bar plot*. Since the proportions of joint and individual loans vary across the groups, we can conclude that the two variables are associated for this sample.
-
-### Exercise 10
+### Exercise 8
 
 Change the plot so that the two application types sit side by side within each level of `homeownership` instead of on top of each other. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-10
+#| label: contingency-tables-and-bar-plots-8
 #| echo: false
 learnr2::question(
   "Change the plot so that the two application types sit side by side within each level of homeownership instead of on top of each other. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -408,7 +340,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-10-answer
+#| label: contingency-tables-and-bar-plots-8-answer
 #| echo: true
 #| fig-alt: "Dodged bar chart of the number of loans by homeownership, with side-by-side bars for individual and joint applications. Individual applications outnumber joint ones in every group, and the own group is much smaller than rent or mortgage."
 loans |>
@@ -420,14 +352,14 @@ loans |>
 
 This *dodged bar plot* most clearly displays that within each level of homeownership, individual applications are more common than joint applications. When two groups are of very different sizes, as we see in the group `own` relative to either of the other two groups, it is difficult to discern if there is an association between the variables.
 
-### Exercise 11
+### Exercise 9
 
 Replace the plot with a table of row proportions: for each `application_type`, the proportion of its loans at each level of `homeownership`, spread into one column per level. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-11
+#| label: contingency-tables-and-bar-plots-9
 #| echo: false
 learnr2::question(
   "Replace the plot with a table of row proportions: for each application_type, the proportion of its loans at each level of homeownership, spread into one column per level. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -439,7 +371,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-11-answer
+#| label: contingency-tables-and-bar-plots-9-answer
 #| echo: true
 loans |>
   count(application_type, homeownership) |>
@@ -452,14 +384,14 @@ loans |>
 
 The value 3496 at the intersection of individual and rent is replaced by 3496 / 8505 = 0.411, the proportion of individual applicants who rent. Each row now sums to 1.
 
-### Exercise 12
+### Exercise 10
 
 Change the table to column proportions: for each level of `homeownership`, the proportion of its loans with each `application_type`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-12
+#| label: contingency-tables-and-bar-plots-10
 #| echo: false
 learnr2::question(
   "Change the table to column proportions: for each level of homeownership, the proportion of its loans with each application_type. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -471,7 +403,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-12-answer
+#| label: contingency-tables-and-bar-plots-10-answer
 #| echo: true
 loans |>
   count(application_type, homeownership) |>
@@ -484,14 +416,14 @@ loans |>
 
 Here the value 0.906 indicates that 90.6% of renters applied as individuals for the loan, against 80.2% of mortgage holders and 86.5% of owners. Row proportions and column proportions answer different questions.
 
-### Exercise 13
+### Exercise 11
 
 Replace the code in that chunk so that it uses `email` to calculate, for each email `format`, the proportion of messages that are `spam`. Label the formats `"text"` and `"HTML"`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-13
+#| label: contingency-tables-and-bar-plots-11
 #| echo: false
 learnr2::question(
   "Replace the code in that chunk so that it uses email to calculate, for each email format, the proportion of messages that are spam. Label the formats \"text\" and \"HTML\". Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -503,7 +435,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-13-answer
+#| label: contingency-tables-and-bar-plots-11-answer
 #| echo: true
 email |>
   mutate(format = if_else(format == 1, "HTML", "text")) |>
@@ -514,17 +446,17 @@ email |>
 
 A higher fraction of plain text emails are spam (209/1195 = 17.5%) than compared to HTML emails (158/2726 = 5.8%). Usually it is most useful to "condition" on the explanatory variable, here the format.
 
-### Exercise 14
+### Exercise 12
 
-Replace the code in that chunk with the standardized bar plot of `application_type` within `homeownership` again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
+Replace the code in that chunk with a stacked bar plot of `homeownership` filled by `application_type`, with every bar stretched to the same height to show the proportion of each `application_type` within each level of `homeownership`. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-14
+#| label: contingency-tables-and-bar-plots-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the standardized bar plot of application_type within homeownership again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  "Replace the code in that chunk with a stacked bar plot of homeownership filled by application_type, with every bar stretched to the same height to show the proportion of each application_type within each level of homeownership. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
   allow_image = TRUE,
   allow_text = FALSE,
@@ -535,7 +467,40 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-14-answer
+#| label: contingency-tables-and-bar-plots-12-answer
+#| echo: true
+#| fig-alt: "Filled bar chart of the proportion of loans by homeownership, with fill showing application type, individual or joint, each bar reaching 1. The joint share differs across groups, about 0.2 for mortgage, under 0.15 for own, and under 0.1 for rent."
+loans |>
+  ggplot(aes(x = homeownership, fill = application_type)) +
+  geom_bar(position = "fill")
+```
+
+###
+
+This is a *standardized bar plot*, also known as a *filled bar plot*. Since the proportions of joint and individual loans vary across the groups, we can conclude that the two variables are associated for this sample.
+
+### Exercise 13
+
+Improve the standardized bar plot: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
+
+Take a screenshot of the plot in your rendered page and paste it below.
+
+```{r}
+#| label: contingency-tables-and-bar-plots-13
+#| echo: false
+learnr2::question(
+  "Improve the standardized bar plot: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: contingency-tables-and-bar-plots-13-answer
 #| echo: true
 #| fig-alt: "Filled bar chart of the share of 10,000 Lending Club loans by homeownership, rent, mortgage, and own, with fill showing application type, individual or joint. Joint applications are twice as common among borrowers with a mortgage, about 20%, as among renters, about 10%."
 loans |>
@@ -555,7 +520,7 @@ loans |>
 
 The major downside of the standardized version is that we lose all sense of how many cases each of the bars represents. The 1,353 owners look as weighty as the 4,789 mortgage holders.
 
-### Exercise 15
+### Exercise 14
 
 Commit `analysis.qmd` with the message below, and push.
 
@@ -566,7 +531,7 @@ Summarize homeownership and application type
 In the bash Terminal, run `git log --oneline -3`. CP/CR.
 
 ```{r}
-#| label: contingency-tables-and-bar-plots-15
+#| label: contingency-tables-and-bar-plots-14
 #| echo: false
 learnr2::question(
   "Commit analysis.qmd with the message below, and push. Summarize homeownership and application type In the bash Terminal, run git log --oneline -3. CP/CR.",
@@ -592,7 +557,7 @@ We will revisit the `county` dataset and compare the median household income for
 
 ### Exercise 1
 
-Start a new chunk that drops the counties with a missing `pop_change` or `median_hh_income`, adds a variable `change` equal to `"gain"` when `pop_change` is positive and `"no gain"` otherwise, stores the result as `county_change`, and counts the counties in each `change` group. Render.
+Start a new chunk that prints `county`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -600,7 +565,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: comparing-numerical-data-across-groups-1
 #| echo: false
 learnr2::question(
-  "Start a new chunk that drops the counties with a missing pop_change or median_hh_income, adds a variable change equal to \"gain\" when pop_change is positive and \"no gain\" otherwise, stores the result as county_change, and counts the counties in each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Start a new chunk that prints county. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -610,6 +575,96 @@ learnr2::question(
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-1-answer
+#| echo: true
+county
+```
+
+###
+
+We have data on 3,142 counties in the United States, one per row. The help page for `county` describes `pop_change` as "Population change from 2010 to 2017."
+
+### Exercise 2
+
+Replace the code in that chunk so that it shows the counties with a missing `pop_change` or a missing `median_hh_income`, keeping only `name`, `state`, `pop2017`, `pop_change`, and `median_hh_income`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-2
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it shows the counties with a missing pop_change or a missing median_hh_income, keeping only name, state, pop2017, pop_change, and median_hh_income. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-2-answer
+#| echo: true
+county |>
+  filter(is.na(pop_change) | is.na(median_hh_income)) |>
+  select(name, state, pop2017, pop_change, median_hh_income)
+```
+
+###
+
+We are missing 2017 population data from 3 of the counties, all in Alaska, so their population change is missing too. Two more, Kusilvak Census Area in Alaska and Oglala Lakota County in South Dakota, have a population change but no median household income.
+
+### Exercise 3
+
+Replace the code in that chunk so that it counts the counties whose `pop_change` is negative, zero, and positive, labeled `"loss"`, `"no change"`, and `"gain"`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-3
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it counts the counties whose pop_change is negative, zero, and positive, labeled \"loss\", \"no change\", and \"gain\". Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-3-answer
+#| echo: true
+county |>
+  mutate(change = case_when(pop_change < 0 ~ "loss",
+                            pop_change == 0 ~ "no change",
+                            pop_change > 0 ~ "gain")) |>
+  count(change)
+```
+
+###
+
+Of the 3,139 counties with 2017 population data, in 1,541 the population increased from 2010 to 2017. The other 1,598 did not gain: 1,594 lost population and 4 did not change at all.
+
+### Exercise 4
+
+Replace the code in that chunk so that it drops the counties with a missing `pop_change` or `median_hh_income`, adds a variable `change` equal to `"gain"` when `pop_change` is positive and `"no gain"` otherwise, stores the result as `county_change`, and counts the counties in each `change` group. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-4
+#| echo: false
+learnr2::question(
+  "Replace the code in that chunk so that it drops the counties with a missing pop_change or median_hh_income, adds a variable change equal to \"gain\" when pop_change is positive and \"no gain\" otherwise, stores the result as county_change, and counts the counties in each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-4-answer
 #| echo: true
 county_change <- county |>
   drop_na(pop_change, median_hh_income) |>
@@ -621,16 +676,16 @@ county_change |>
 
 ###
 
-Of the 3,139 counties with 2017 population data, in 1,541 the population increased from 2010 to 2017 and in the remaining 1,598 the population decreased. Two of the 1,541, in Alaska and South Dakota, have no income figure, so 1,539 remain here.
+The `no gain` group holds all 1,598 counties that lost population or did not change. The `gain` group has 1,539 counties, not 1,541, because the two counties with no income figure both grew.
 
-### Exercise 2
+### Exercise 5
 
 Replace the count with a calculation of the median `median_hh_income` for each `change` group. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
 ```{r}
-#| label: comparing-numerical-data-across-groups-2
+#| label: comparing-numerical-data-across-groups-5
 #| echo: false
 learnr2::question(
   "Replace the count with a calculation of the median median_hh_income for each change group. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
@@ -642,7 +697,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: comparing-numerical-data-across-groups-2-answer
+#| label: comparing-numerical-data-across-groups-5-answer
 #| echo: true
 county_change <- county |>
   drop_na(pop_change, median_hh_income) |>
@@ -655,122 +710,11 @@ county_change |>
 
 ###
 
-Growing counties have a median household income of $52,080, against $44,842 for the rest. While we might like to make a causal connection between income and population growth, remember that these are observational data.
-
-### Exercise 3
-
-Replace the summary with a histogram of `median_hh_income` from `county_change`, filled by `change`, with the two groups overlapping and semi-transparent. Render.
-
-Take a screenshot of the plot in your rendered page and paste it below.
-
-```{r}
-#| label: comparing-numerical-data-across-groups-3
-#| echo: false
-learnr2::question(
-  "Replace the summary with a histogram of median_hh_income from county_change, filled by change, with the two groups overlapping and semi-transparent. Render. Take a screenshot of the plot in your rendered page and paste it below.",
-  type = "reflection",
-  allow_image = TRUE,
-  allow_text = FALSE,
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: comparing-numerical-data-across-groups-3-answer
-#| echo: true
-#| fig-alt: "Overlapping histograms of county median household income, with fill showing whether the county gained population, gain or no gain. Both are right skewed, and the gain group sits further right with a longer tail past 100,000."
-county_change <- county |>
-  drop_na(pop_change, median_hh_income) |>
-  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
-
-county_change |>
-  ggplot(aes(x = median_hh_income, fill = change)) +
-  geom_histogram(binwidth = 5000, alpha = 0.5, position = "identity")
-```
-
-###
-
-Color can be used to split histograms for numerical variables by levels of a categorical variable. Both groups are right skewed, and the gain group sits a little further right.
-
-### Exercise 4
-
-Replace the histogram with side-by-side box plots of `median_hh_income`, one for each `change` group. Render.
-
-Take a screenshot of the plot in your rendered page and paste it below.
-
-```{r}
-#| label: comparing-numerical-data-across-groups-4
-#| echo: false
-learnr2::question(
-  "Replace the histogram with side-by-side box plots of median_hh_income, one for each change group. Render. Take a screenshot of the plot in your rendered page and paste it below.",
-  type = "reflection",
-  allow_image = TRUE,
-  allow_text = FALSE,
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: comparing-numerical-data-across-groups-4-answer
-#| echo: true
-#| fig-alt: "Side-by-side box plots of county median household income for counties with no gain and with a gain in population. The gain group has a higher median and a wider box, and both groups have many high outliers on the right."
-county_change <- county |>
-  drop_na(pop_change, median_hh_income) |>
-  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
-
-county_change |>
-  ggplot(aes(x = median_hh_income, y = change)) +
-  geom_boxplot()
-```
-
-###
-
-The side-by-side box plots are especially useful for comparing centers and spreads, while the hollow histograms are more useful for seeing distribution shape, skew, modes, and potential anomalies. The gain group's box is wider: its IQR is $16,241 against $13,031.
-
-### Exercise 5
-
-Replace the box plots with a ridge plot: a density curve of `median_hh_income` for each `change` group, stacked on the same scale. Render.
-
-Take a screenshot of the plot in your rendered page and paste it below.
-
-```{r}
-#| label: comparing-numerical-data-across-groups-5
-#| echo: false
-learnr2::question(
-  "Replace the box plots with a ridge plot: a density curve of median_hh_income for each change group, stacked on the same scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
-  type = "reflection",
-  allow_image = TRUE,
-  allow_text = FALSE,
-  show_text = FALSE
-)
-```
-
-###
-
-```{r}
-#| label: comparing-numerical-data-across-groups-5-answer
-#| echo: true
-#| fig-alt: "Ridge plot of the density of county median household income, one ridge for counties with no gain and one for counties with a gain in population. Each has a single peak near 50,000, and the gain ridge is shifted right with a longer right tail."
-county_change <- county |>
-  drop_na(pop_change, median_hh_income) |>
-  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
-
-county_change |>
-  ggplot(aes(x = median_hh_income, y = change, fill = change)) +
-  geom_density_ridges(alpha = 0.5)
-```
-
-###
-
-The ridge plot gives us a better sense of the shape, and especially modality, of the data. Both groups have a single peak.
+Growing counties have a median household income of \$52,080, against \$44,842 for the rest. While we might like to make a causal connection between income and population growth, remember that these are observational data.
 
 ### Exercise 6
 
-Replace the ridge plot with a count of counties in each combination of `change` and `metro`, dropping counties with unknown `metro`. Render.
+Replace the summary with the ten counties in `county_change` with the highest `median_hh_income`, showing `name`, `state`, `median_hh_income`, `change`, and `metro`. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -778,7 +722,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: comparing-numerical-data-across-groups-6
 #| echo: false
 learnr2::question(
-  "Replace the ridge plot with a count of counties in each combination of change and metro, dropping counties with unknown metro. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the summary with the ten counties in county_change with the highest median_hh_income, showing name, state, median_hh_income, change, and metro. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -794,17 +738,17 @@ county_change <- county |>
   mutate(change = if_else(pop_change > 0, "gain", "no gain"))
 
 county_change |>
-  drop_na(metro) |>
-  count(change, metro)
+  slice_max(median_hh_income, n = 10) |>
+  select(name, state, median_hh_income, change, metro)
 ```
 
 ###
 
-Most metro counties grew, 829 of 1,165, while most non-metro counties did not, 1,261 of 1,971. Growth and metro status are associated, so the income gap might belong to either one.
+Loudoun County, Virginia, tops the list at \$129,588, and nine of the ten counties gained population. Nine of the ten also have `metro` set to `yes`, which the help page defines as "Whether the county contains a metropolitan area."
 
 ### Exercise 7
 
-Replace the count with histograms of `median_hh_income`, one panel for each combination of `change` and `metro`, laid out with `change` in rows and `metro` in columns. Render.
+Replace the table with a histogram of `median_hh_income` from `county_change`, filled by `change`, with the two groups overlapping and semi-transparent. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
@@ -812,7 +756,7 @@ Take a screenshot of the plot in your rendered page and paste it below.
 #| label: comparing-numerical-data-across-groups-7
 #| echo: false
 learnr2::question(
-  "Replace the count with histograms of median_hh_income, one panel for each combination of change and metro, laid out with change in rows and metro in columns. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  "Replace the table with a histogram of median_hh_income from county_change, filled by change, with the two groups overlapping and semi-transparent. Render. Take a screenshot of the plot in your rendered page and paste it below.",
   type = "reflection",
   allow_image = TRUE,
   allow_text = FALSE,
@@ -824,6 +768,186 @@ learnr2::question(
 
 ```{r}
 #| label: comparing-numerical-data-across-groups-7-answer
+#| echo: true
+#| fig-alt: "Overlapping histograms of county median household income, with fill showing whether the county gained population, gain or no gain. Both are right skewed, and the gain group sits further right with a longer tail past 100,000."
+county_change <- county |>
+  drop_na(pop_change, median_hh_income) |>
+  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
+
+county_change |>
+  ggplot(aes(x = median_hh_income, fill = change)) +
+  geom_histogram(binwidth = 5000, alpha = 0.5, position = "identity")
+```
+
+###
+
+Color can be used to split histograms for numerical variables by levels of a categorical variable. Both groups are right skewed, and the gain group sits a little further right.
+
+### Exercise 8
+
+Replace the histogram with side-by-side box plots of `median_hh_income`, one for each `change` group. Render.
+
+Take a screenshot of the plot in your rendered page and paste it below.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-8
+#| echo: false
+learnr2::question(
+  "Replace the histogram with side-by-side box plots of median_hh_income, one for each change group. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-8-answer
+#| echo: true
+#| fig-alt: "Side-by-side box plots of county median household income for counties with no gain and with a gain in population. The gain group has a higher median and a wider box, and both groups have many high outliers on the right."
+county_change <- county |>
+  drop_na(pop_change, median_hh_income) |>
+  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
+
+county_change |>
+  ggplot(aes(x = median_hh_income, y = change)) +
+  geom_boxplot()
+```
+
+###
+
+The side-by-side box plots are especially useful for comparing centers and spreads, while the hollow histograms are more useful for seeing distribution shape, skew, modes, and potential anomalies. The gain group's box is wider: its IQR is \$16,241 against \$13,031.
+
+### Exercise 9
+
+Replace the box plots with a ridge plot: a density curve of `median_hh_income` for each `change` group, stacked on the same scale. Render.
+
+Take a screenshot of the plot in your rendered page and paste it below.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-9
+#| echo: false
+learnr2::question(
+  "Replace the box plots with a ridge plot: a density curve of median_hh_income for each change group, stacked on the same scale. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-9-answer
+#| echo: true
+#| fig-alt: "Ridge plot of the density of county median household income, one ridge for counties with no gain and one for counties with a gain in population. Each has a single peak near 50,000, and the gain ridge is shifted right with a longer right tail."
+county_change <- county |>
+  drop_na(pop_change, median_hh_income) |>
+  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
+
+county_change |>
+  ggplot(aes(x = median_hh_income, y = change, fill = change)) +
+  geom_density_ridges(alpha = 0.5)
+```
+
+###
+
+The ridge plot gives us a better sense of the shape, and especially modality, of the data. Both groups have a single peak.
+
+### Exercise 10
+
+Replace the ridge plot with a count of counties in each combination of `change` and `metro`, dropping counties with unknown `metro`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-10
+#| echo: false
+learnr2::question(
+  "Replace the ridge plot with a count of counties in each combination of change and metro, dropping counties with unknown metro. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-10-answer
+#| echo: true
+county_change <- county |>
+  drop_na(pop_change, median_hh_income) |>
+  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
+
+county_change |>
+  drop_na(metro) |>
+  count(change, metro)
+```
+
+###
+
+Most metro counties grew, 829 of 1,165, while most non-metro counties did not, 1,261 of 1,971. Growth and metro status are associated, so the income gap might belong to either one.
+
+### Exercise 11
+
+Replace the count with the median `median_hh_income` for each combination of `change` and `metro`, again dropping counties with unknown `metro`. Render.
+
+In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-11
+#| echo: false
+learnr2::question(
+  "Replace the count with the median median_hh_income for each combination of change and metro, again dropping counties with unknown metro. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  type = "reflection",
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-11-answer
+#| echo: true
+county_change <- county |>
+  drop_na(pop_change, median_hh_income) |>
+  mutate(change = if_else(pop_change > 0, "gain", "no gain"))
+
+county_change |>
+  drop_na(metro) |>
+  summarize(median_income = median(median_hh_income),
+            .by = c(change, metro))
+```
+
+###
+
+The medians run from \$43,674 for non-metro counties that did not grow to \$57,302 for metro counties that did. Within each `metro` group the growing counties earn more, and within each `change` group the metro counties earn more.
+
+### Exercise 12
+
+Replace the table of medians with histograms of `median_hh_income`, one panel for each combination of `change` and `metro`, laid out with `change` in rows and `metro` in columns. Render.
+
+Take a screenshot of the plot in your rendered page and paste it below.
+
+```{r}
+#| label: comparing-numerical-data-across-groups-12
+#| echo: false
+learnr2::question(
+  "Replace the table of medians with histograms of median_hh_income, one panel for each combination of change and metro, laid out with change in rows and metro in columns. Render. Take a screenshot of the plot in your rendered page and paste it below.",
+  type = "reflection",
+  allow_image = TRUE,
+  allow_text = FALSE,
+  show_text = FALSE
+)
+```
+
+###
+
+```{r}
+#| label: comparing-numerical-data-across-groups-12-answer
 #| echo: true
 #| fig-alt: "Histograms of county median household income in four panels, with columns for metro no and yes and rows for population change, gain and no gain. Each panel is right skewed, the metro panels sit further right, and non-metro counties with no gain are the most numerous."
 county_change <- county |>
@@ -841,14 +965,14 @@ county_change |>
 
 In *faceting*, we split (facet) the graphical display of the data across plotting windows based on groups. An advantage of this approach is that it extends to splitting the data across levels of two categorical variables, which allows for displaying relationships between three variables.
 
-### Exercise 8
+### Exercise 13
 
 Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
 
 Take a screenshot of the plot in your rendered page and paste it below.
 
 ```{r}
-#| label: comparing-numerical-data-across-groups-8
+#| label: comparing-numerical-data-across-groups-13
 #| echo: false
 learnr2::question(
   "Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. Take a screenshot of the plot in your rendered page and paste it below.",
@@ -862,7 +986,7 @@ learnr2::question(
 ###
 
 ```{r}
-#| label: comparing-numerical-data-across-groups-8-answer
+#| label: comparing-numerical-data-across-groups-13-answer
 #| echo: true
 #| fig-alt: "Histograms of median household income for 3,136 US counties in four panels, with columns for metro status and rows for population gain or no gain. Metro counties earn more whether or not they grew, and growing counties earn more either way."
 county_change <- county |>
@@ -885,7 +1009,7 @@ county_change |>
 
 ###
 
-The medians run from $43,674 for non-metro counties that did not grow to $57,302 for metro counties that did. Adding `median_edu`, the book finds that regardless of the location or change in population, there is an increase in median household income from individuals with only a HS diploma, to individuals with some college, to individuals with a Bachelor's degree.
+The non-metro counties with no gain fill the most crowded panel, 1,261 of the 3,136 counties. Adding a fourth variable, `median_edu`, the median education level in the county, the book finds that regardless of the location or change in population, there is an increase in median household income from individuals with only a HS diploma, to individuals with some college, to individuals with a Bachelor's degree.
 
 ###
 
