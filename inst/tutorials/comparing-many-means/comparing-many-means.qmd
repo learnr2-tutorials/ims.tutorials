@@ -989,7 +989,7 @@ mlb |>
 
 ###
 
-All three histograms are roughly bell-shaped. Since each of the groups we are considering have relatively large sample sizes, what we are looking for are major outliers.
+All three histograms are roughly symmetric. Since each of the groups we are considering have relatively large sample sizes, what we are looking for are major outliers.
 
 ### Exercise 6
 

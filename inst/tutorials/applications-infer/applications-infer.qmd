@@ -1131,7 +1131,7 @@ learnr2::question(
 ```{r}
 #| label: testing-paired-and-independent-means-13-test
 #| echo: true
-#| fig-alt: "Side-by-side bar chart of mean redundant adjective use by number of items in the display, with fill showing language: 37.3% English and 2.7% Spanish with 4 items, 80.5% English and 61.4% Spanish with 16. English speakers were more redundant with 4 items (p = 0.002), but the gap was not clear with 16 (p = 0.11)."
+#| fig-alt: "Side-by-side bar chart of mean redundant adjective use by number of items in the display, with fill showing language: 37.3% English and 2.7% Spanish with 4 items, 80.5% English and 61.4% Spanish with 16. English speakers were more redundant with 4 items (p = 0.002), but the gap was not clear with 16 (p = 0.114)."
 redundant |>
   summarize(mean_redundant_perc = mean(redundant_perc),
             .by = c(language, items)) |>
@@ -1143,7 +1143,7 @@ redundant |>
                      limits = c(0, 100)) +
   theme_minimal() +
   labs(title = "Redundant Color Adjectives in English and Spanish",
-       subtitle = "English speakers were more redundant with 4 items (p = 0.002), but the gap was not\nclear with 16 (p = 0.11)",
+       subtitle = "English speakers were more redundant with 4 items (p = 0.002), but the gap was not\nclear with 16 (p = 0.114)",
        x = "Number of Items in the Display",
        y = "Mean Redundant Adjective Use",
        fill = "Language",

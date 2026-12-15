@@ -58,7 +58,7 @@ chunks there, so do not copy their structure.
 - **Evidence for plots** is `show_file("analysis.qmd")`, like everything else done in
   the QMD. No screenshots.
 - **Data** comes from the book's R packages: **openintro**, **usdata**,
-  **cherryblossom**, and **palmerpenguins**. Never use data the book simulates.
+  **cherryblossom**, and **palmerpenguins**.
 - **Simulation before formulas.** The book teaches inference by randomization and the
   bootstrap (Part 4) before the normal model, and the tutorials do the same: students
   simulate first, then check the result against the formula. Our answer chunks

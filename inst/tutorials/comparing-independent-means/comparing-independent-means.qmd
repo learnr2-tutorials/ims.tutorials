@@ -1002,7 +1002,7 @@ stem_cell |>
 
 ###
 
-The formula's SE, 1.95, is close to the bootstrap's 1.98, and the interval, 3.33 to 12.34, is the chapter's up to rounding. We are 95% confident that the heart pumping function in sheep that received embryonic stem cells is between 3.32% and 12.34% higher than for sheep that did not receive the stem cell treatment.
+The formula's SE, 1.95, is close to the bootstrap's 1.98, and the interval, 3.33 to 12.34, is the chapter's up to rounding. We are 95% confident that the heart pumping function in sheep that received embryonic stem cells is between 3.33% and 12.34% higher than for sheep that did not receive the stem cell treatment.
 
 ### Exercise 12
 
