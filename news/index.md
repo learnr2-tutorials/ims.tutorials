@@ -2,6 +2,14 @@
 
 ## ims.tutorials (development version)
 
+- Five tutorials whose topics were badly unbalanced now have two topics
+  of 12 to 14 exercises each: Hello Data (was 9 and 17), Exploring
+  Categorical Data (15 and 8), Exploring Numerical Data (13 and 8),
+  Linear Regression with Multiple Predictors (17 and 11), and Inference
+  for Comparing Many Means (17 and 10). Short topics gained exploration
+  exercises; long ones lost exercises that repeated earlier output, with
+  their key points moved into neighbouring drops.
+
 - Applications: Data’s Simpson’s paradox topic grows from 7 to 12
   exercises: a summary of the times, the slowest and fastest races,
   races per Games, and mean time by decade, which sets up the paradox.
