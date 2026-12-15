@@ -590,7 +590,7 @@ The bootstrap distribution is lopsided: it stops at 0 on the left but stretches 
 
 ### Exercise 13
 
-Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -598,7 +598,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: medical-consultant-case-study-13
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines and the national complication rate of 10% with a solid line, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states whether the interval includes 10%, and a caption giving the number of clients, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1013,7 +1013,7 @@ Each interval comes from a different sample of 62 clients, so each sits in a dif
 
 ### Exercise 11
 
-Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1021,7 +1021,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: tappers-listeners-and-confidence-intervals-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Color each interval by whether it captured the true rate, and show the x-axis as percentages. Add a title, axis labels, a subtitle that states how many intervals captured 10%, and a caption describing the samples and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

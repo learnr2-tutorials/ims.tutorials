@@ -716,7 +716,7 @@ Unlike a difference in means, the shuffled F statistics can never be negative: t
 
 ### Exercise 16
 
-Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -724,7 +724,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: batting-and-randomization-16
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Color the bars at or beyond the observed F differently from the rest, make the vertical line dashed, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of students, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1152,7 +1152,7 @@ The curve traces the bars from the tall first bin down the long right tail, so t
 
 ### Exercise 10
 
-Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1160,7 +1160,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-many-means-10
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the bars light gray, the curve thicker, and the vertical line dashed, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

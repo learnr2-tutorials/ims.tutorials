@@ -509,7 +509,7 @@ Only 13 of the 30 teams are above the population mean, because a few expensive r
 
 ### Exercise 12
 
-Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -517,7 +517,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: sampling-principles-and-strategies-12
 #| echo: false
 learnr2::question(
-  "Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the bar chart. Show salaries in millions of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of players and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -710,7 +710,7 @@ The treatment bar is taller at both times, and more than 200 patients stand behi
 
 ### Exercise 5
 
-Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -718,7 +718,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: experiments-and-observational-studies-5
 #| echo: false
 learnr2::question(
-  "Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the bar chart. Label each bar with its percentage, show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of patients and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -880,7 +880,7 @@ The metro counties crowd the lower right. Because a confounding variable is asso
 
 ### Exercise 10
 
-Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -888,7 +888,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: experiments-and-observational-studies-10
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

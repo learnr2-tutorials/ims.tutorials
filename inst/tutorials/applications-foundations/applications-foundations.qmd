@@ -399,7 +399,7 @@ This plot shows the *data distribution*, which describes the shape, center, and 
 
 ### Exercise 9
 
-Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -407,7 +407,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: variability-within-data-9
 #| echo: false
 learnr2::question(
-  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Show the y-axis as percentages, move the legend below the plot, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers in each group and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -799,7 +799,7 @@ The bars sit at six of the seven possible differences. The seventh, -0.786, whic
 
 ### Exercise 11
 
-Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -807,7 +807,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simulating-the-study-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the bars wider, use grey for the ordinary bars and a strong color for the extreme one, drop the legend, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of volunteers, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

@@ -544,7 +544,7 @@ The curve is flat near 0 and 1 and steep in the middle, so one step on the logit
 
 ### Exercise 13
 
-Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -552,7 +552,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: modelling-the-probability-of-an-event-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add dashed lines at probabilities 0 and 1, label each point with its group and callback rate, show the y-axis as percentages, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -988,7 +988,7 @@ The gap between the lines widens in percentage points as experience grows, but t
 
 ### Exercise 12
 
-Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -996,7 +996,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: logistic-model-with-many-variables-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Start the y-axis at zero and show it as percentages, move the legend below the plot, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of resumes and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

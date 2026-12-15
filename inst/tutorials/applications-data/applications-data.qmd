@@ -462,7 +462,7 @@ In the Rio de Janeiro 2016 Games, the T13 gold medal athlete ran faster (3:48.29
 
 ### Exercise 12
 
-Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render.
+Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -470,7 +470,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: case-study-olympic-1500m-12
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the scatterplot from before, improved: a dashed vertical line at 2016, a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -664,7 +664,7 @@ Often the paradox happens because the third variable (here, race type) is imbala
 
 ### Exercise 5
 
-Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render.
+Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -672,7 +672,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simpsons-paradox-5
 #| echo: false
 learnr2::question(
-  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the summary with the two-line scatterplot again, improved: a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of races. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

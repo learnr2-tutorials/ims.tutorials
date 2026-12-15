@@ -527,7 +527,7 @@ The residual plot shows that the relationship between `area` and `price` of a ho
 
 ### Exercise 13
 
-Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -535,7 +535,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: modeling-price-with-area-13
 #| echo: false
 learnr2::question(
-  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -903,7 +903,7 @@ There is one extreme outlier, a house whose actual sale price is a lot lower tha
 
 ### Exercise 10
 
-Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -911,7 +911,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: modeling-price-with-multiple-variables-10
 #| echo: false
 learnr2::question(
-  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the residual plot. Show both axes in thousands of dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of houses and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

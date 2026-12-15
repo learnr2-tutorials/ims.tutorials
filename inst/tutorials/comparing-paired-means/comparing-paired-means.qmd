@@ -654,7 +654,7 @@ As expected (because the differences were generated under the null hypothesis), 
 
 ### Exercise 16
 
-Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -662,7 +662,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-and-bootstrap-for-paired-differences-16
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the two lines red, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of shuffles and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1071,7 +1071,7 @@ The t curve follows the bootstrap histogram closely, though the histogram leans 
 
 ### Exercise 12
 
-Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1079,7 +1079,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-the-mean-paired-difference-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Give the bars a light fill with white outlines, make the curve thicker and colored, add a solid vertical line at zero, show the x-axis in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of resamples and books and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

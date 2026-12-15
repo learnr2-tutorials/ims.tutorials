@@ -619,7 +619,7 @@ If the model does a good job describing the data, the plotted points should fall
 
 ### Exercise 15
 
-Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -627,7 +627,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: model-output-and-diagnostics-15
 #| echo: false
 learnr2::question(
-  "Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Make the size of each point show the number of emails in its bucket, make both axes percentages over the same range, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of emails and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1161,7 +1161,7 @@ The two colors cross: the smaller model sits high on `spamTP` and low on `notspa
 
 ### Exercise 14
 
-Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1169,7 +1169,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: cross-validation-for-prediction-error-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put the smaller model first, give the measures readable names, show the y-axis as percentages from 0 to 100%, connect each fold's points across the two models with a faint line, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of emails, the folds, the cutoff, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

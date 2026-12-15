@@ -590,7 +590,7 @@ A higher fraction of plain text emails are spam (209/1195 = 17.5%) than compared
 
 ### Exercise 14
 
-Replace the code in that chunk with the standardized bar plot of `application_type` within `homeownership` again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Add alt text that describes the plot. Give it a minimal theme. Render.
+Replace the code in that chunk with the standardized bar plot of `application_type` within `homeownership` again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -598,7 +598,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: contingency-tables-and-bar-plots-14
 #| echo: false
 learnr2::question(
-  "Replace the code in that chunk with the standardized bar plot of application_type within homeownership again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Replace the code in that chunk with the standardized bar plot of application_type within homeownership again, improved: show the y-axis as percentages, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -907,7 +907,7 @@ In *faceting*, we split (facet) the graphical display of the data across plottin
 
 ### Exercise 8
 
-Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -915,7 +915,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: comparing-numerical-data-across-groups-8
 #| echo: false
 learnr2::question(
-  "Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the faceted histograms. Show income in dollars, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of counties. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

@@ -631,7 +631,7 @@ The bootstrapped slopes form a hill centered near the observed 0.036, and the le
 
 ### Exercise 14
 
-Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -639,7 +639,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-and-bootstrapping-for-the-slope-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add a solid red vertical line at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of births, the number of resamples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1099,7 +1099,7 @@ The technical conditions are often remembered using the **LINE** mnemonic: **lin
 
 ### Exercise 13
 
-Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1107,7 +1107,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: the-mathematical-model-and-its-conditions-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add a title, axis labels in thousands of dollars, a subtitle that states what the plot says about the conditions, and a caption giving the number of students and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

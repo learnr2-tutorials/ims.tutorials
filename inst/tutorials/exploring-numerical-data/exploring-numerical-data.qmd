@@ -538,7 +538,7 @@ The mean sits to the right of the median, pulled by the long right tail. If we a
 
 ### Exercise 12
 
-Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -546,7 +546,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: center-spread-and-shape-12
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Show rates as percentages, label the two lines, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -845,7 +845,7 @@ Notably, the deep south shows higher poverty rates, as does much of Arizona and 
 
 ### Exercise 8
 
-Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render.
+Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -853,7 +853,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: transforming-and-mapping-data-8
 #| echo: false
 learnr2::question(
-  "Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Add alt text that describes the plot. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the map. Use a color scale that runs from dark to bright, label the legend in percentages, remove the axes and grid, and add a title, a subtitle that states the main finding, and a caption giving the source. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

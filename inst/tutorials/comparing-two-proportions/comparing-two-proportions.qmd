@@ -510,7 +510,7 @@ Shuffling assumes the null hypothesis, so the shuffled differences center on 0, 
 
 ### Exercise 12
 
-Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -518,7 +518,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: randomization-and-bootstrapping-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put the shuffled panel on top, add a dotted line at zero, make the observed line dashed, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of patients, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -993,7 +993,7 @@ The normal curve traces the shuffled differences closely, and the observed diffe
 
 ### Exercise 13
 
-Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1001,7 +1001,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Shade the bars at least as far from zero as the observed difference, in either direction, in a different color, show the x-axis as percentage points, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of participants, the number of shuffles, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

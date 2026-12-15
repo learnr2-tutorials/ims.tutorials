@@ -612,7 +612,7 @@ The bootstrapped means pile up around 98.8 in a symmetric bell, from 91.7 to 105
 
 ### Exercise 15
 
-Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in `run17` with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in `run17` with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -620,7 +620,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: bootstrap-confidence-interval-for-a-mean-15
 #| echo: false
 learnr2::question(
-  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in run17 with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the histogram. Mark the two ends of the 95% percentile interval with dashed lines, and the mean finishing time of all 10 Mile runners in run17 with a solid red line. Add a title, axis labels, a subtitle that states whether the interval captures the true mean, and a caption giving the sample size, the number of bootstrap samples, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1094,7 +1094,7 @@ The $t$ curve's slightly thicker tails are why its p-value, 0.0013, is larger th
 
 ### Exercise 13
 
-Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1102,7 +1102,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: mathematical-model-for-a-mean-13
 #| echo: false
 learnr2::question(
-  "Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Add a second dashed line as far below 93.29 as the observed mean is above it, since the test is two-sided, and make the curve thicker. Add a title, axis labels, a subtitle that states the main finding, and a caption giving the sample size, the number of simulations, and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

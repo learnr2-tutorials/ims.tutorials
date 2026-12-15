@@ -629,7 +629,7 @@ Three parallel lines: the categorical predictor shifts the line up or down, and 
 
 ### Exercise 16
 
-Improve the scatterplot. Show credit utilization as a percentage, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the scatterplot. Show credit utilization as a percentage, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -637,7 +637,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: categorical-and-many-predictors-16
 #| echo: false
 learnr2::question(
-  "Improve the scatterplot. Show credit utilization as a percentage, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the scatterplot. Show credit utilization as a percentage, and add a title, axis labels, a legend title, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1058,7 +1058,7 @@ The curve climbs steeply and then flattens. The drop at `issue_month`, from 0.25
 
 ### Exercise 11
 
-Improve the plot. Label each point with its adjusted R-squared to four decimal places, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Label each point with its adjusted R-squared to four decimal places, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1066,7 +1066,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: adjusted-r-squared-and-model-selection-11
 #| echo: false
 learnr2::question(
-  "Improve the plot. Label each point with its adjusted R-squared to four decimal places, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Label each point with its adjusted R-squared to four decimal places, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of loans and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )

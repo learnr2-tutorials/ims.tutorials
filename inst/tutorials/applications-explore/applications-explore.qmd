@@ -580,7 +580,7 @@ For many graphs, an important aspect is the inclusion of information which is no
 
 ### Exercise 12
 
-Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -588,7 +588,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: simplicity-color-and-story-12
 #| echo: false
 learnr2::question(
-  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Label the months by name, start the y-axis at zero, and add a title, axis labels, a subtitle that states the main finding, and a caption giving the number of months and the source. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
@@ -1067,7 +1067,7 @@ Default or rainbow colors are not always the choice which will best distinguish 
 
 ### Exercise 14
 
-Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Add alt text that describes the plot. Give it a minimal theme. Render.
+Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render.
 
 In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 
@@ -1075,7 +1075,7 @@ In the R Terminal, run `show_file("analysis.qmd")`. CP/CR.
 #| label: order-labels-purpose-and-color-14
 #| echo: false
 learnr2::question(
-  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Add alt text that describes the plot. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
+  "Improve the plot. Put Very well at the left end of each bar, show the x-axis as percentages, and put the legend on top. Use the survey question as the title, and add a subtitle that states the main finding and a caption giving the number of respondents and the source. Remove the axis titles. Give it a minimal theme. Render. In the R Terminal, run show_file(\"analysis.qmd\"). CP/CR.",
   type = "reflection",
   show_text = FALSE
 )
