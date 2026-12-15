@@ -1076,34 +1076,6 @@ mario_cv |>
 
 The four-predictor errors stay within about \$14 of zero, while the one-predictor errors reach \$22. Using a single valued criterion (CV SSE) allows us to make a decision to choose the model with four predictors.
 
-### Exercise 15
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Simulate and cross-validate Mario Kart models
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: computational-approach-and-cross-validation-15
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Simulate and cross-validate Mario Kart models In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-b71f3d2 (HEAD -> main, origin/main) Simulate and cross-validate Mario Kart models
-4e8a1c7 Model Mario Kart prices
-9be04d2 Initial commit
-```
-
 ###
 
 Each time 1/3 of the data is removed, the resulting model will produce slightly different model coefficients. Cross-validation judges a model by the auctions it never saw, not by how well it fits the ones it did.

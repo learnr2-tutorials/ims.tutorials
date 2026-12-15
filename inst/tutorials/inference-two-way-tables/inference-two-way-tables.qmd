@@ -1028,34 +1028,6 @@ diabetes2 |>
 
 Typically we will use a computer to do the computational work of finding the chi-squared statistic. However, it is always good to have a sense for what the computer is doing, and in particular, calculating the values which would be expected if the null hypothesis is true can help to understand the null hypothesis claim.
 
-### Exercise 13
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Test the diabetes treatments with the chi-squared distribution
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: mathematical-model-for-test-of-independence-13
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Test the diabetes treatments with the chi-squared distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-a71c0d2 (HEAD -> main, origin/main) Test the diabetes treatments with the chi-squared distribution
-3e8a1f4 Shuffle the iPod responses
-9be04d2 Initial commit
-```
-
 ###
 
 When analyzing 2-by-2 contingency tables (that is, when both variables only have two possible options), one guideline is to use the two-proportion methods introduced in the Inference for Comparing Two Proportions tutorial. A difference in proportions says which group did better, while a chi-squared statistic only says that the groups differ.

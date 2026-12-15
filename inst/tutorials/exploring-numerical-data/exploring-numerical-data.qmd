@@ -825,34 +825,6 @@ county_map |>
 
 High poverty rates are evident in the Mississippi flood plains a little north of New Orleans and in a large section of Kentucky. Todd County, South Dakota, home of the Rosebud Reservation, has the highest rate of all, 52%.
 
-### Exercise 9
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Transform and map county data
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: transforming-and-mapping-data-9
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Transform and map county data In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-b3e1d57 (HEAD -> main, origin/main) Transform and map county data
-2f8e7a9 Describe loan interest rates
-9be04d2 Initial commit
-```
-
 ###
 
 Common goals in transforming data are to see the data structure differently, reduce skew, assist in modeling, or straighten a nonlinear relationship in a scatterplot. Other common transformations are the square root and the inverse.

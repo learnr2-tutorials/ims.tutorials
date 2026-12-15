@@ -1,5 +1,9 @@
 # ims.tutorials (development version)
 
+* The second topic no longer ends with a commit exercise, since the Summary's
+  commit follows it at once. A commit still closes the first topic. The removed
+  exercise's knowledge drop stays, as the topic's closing paragraph.
+
 * Each Introduction loads its libraries in one exercise, as the guide says,
   not one exercise per library. Its knowledge drop keeps the most useful of the
   old per-library drops, usually the one about the chapter's data. Most

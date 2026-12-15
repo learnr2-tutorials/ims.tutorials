@@ -1095,34 +1095,6 @@ null_means |>
 
 Because the p-value is smaller than 0.05, we reject the null hypothesis. That is, the data provide convincing evidence that the average run time for the Cherry Blossom Run in 2017 is different than the 2006 average.
 
-### Exercise 14
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Test the 2017 runners with the t-distribution
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: mathematical-model-for-a-mean-14
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Test the 2017 runners with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-8d4e6b0 (HEAD -> main, origin/main) Test the 2017 runners with the t-distribution
-3f8a2c1 Bootstrap the Cherry Blossom sample
-a07f93b Initial commit
-```
-
 ###
 
 The $t$-distribution allows us greater flexibility than the normal distribution when analyzing numerical data. With its conditions met, the $t$-distribution gave nearly the same interval and the same conclusion as the bootstrap, which needed no formula at all.

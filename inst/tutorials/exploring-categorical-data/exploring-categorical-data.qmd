@@ -887,34 +887,6 @@ county_change |>
 
 The medians run from $43,674 for non-metro counties that did not grow to $57,302 for metro counties that did. Adding `median_edu`, the book finds that regardless of the location or change in population, there is an increase in median household income from individuals with only a HS diploma, to individuals with some college, to individuals with a Bachelor's degree.
 
-### Exercise 9
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Compare county incomes across groups
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: comparing-numerical-data-across-groups-9
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Compare county incomes across groups In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-d08f41b (HEAD -> main, origin/main) Compare county incomes across groups
-7a3c5e2 Summarize homeownership and application type
-9be04d2 Initial commit
-```
-
 ###
 
 Mastery of this content will be crucial for understanding the methods and techniques introduced in the rest of the book. Two-way tables of counts return later in the book as the basis of a hypothesis test.

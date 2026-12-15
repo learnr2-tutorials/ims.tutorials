@@ -1007,34 +1007,6 @@ About 1-in-20 properly constructed 95% confidence intervals will fail to capture
 
 ![](images/fig-95PercentCI.png){fig-alt="A series of 25 horizontal lines are drawn, representing each of 25 different samples. Each vertical line starts at the value of the lower bound of the confidence interval and ends at the value of the upper bound of the confidence interval which was created from that particular sample. In the center of the line is a solid dot at the observed proportion of successes for that particular sample. A dashed vertical line runs through the horizontal lines at p = 0.3 (which is the true value of the population proportion). 24 of the 25 horizontal lines cross the vertical line at 0.3, but one of the horizontal lines is completely lower than 0.3. The line that does not cross 0.3 is colored red because the confidence interval from that particular sample would not have captured the true population proportion."}
 
-### Exercise 15
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Use the normal model for a test and an interval
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: the-normal-model-for-tests-and-intervals-15
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Use the normal model for a test and an interval In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-5f62b1c (HEAD -> main, origin/main) Use the normal model for a test and an interval
-8d41f2a Compare a null distribution to the normal model
-3c07b9e Initial commit
-```
-
 ###
 
 Statistical techniques are like a carpenter's tools. When used responsibly, they can produce amazing and precise results.

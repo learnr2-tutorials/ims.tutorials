@@ -1069,34 +1069,6 @@ boot_dist |>
 
 The confidence intervals seem to indicate that the UCLA bookstore price is, on average, higher than the Amazon price, as the majority of the confidence interval is positive. A difference of a few dollars on books that cost \$65 on average is real but small.
 
-### Exercise 13
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Model the mean paired difference with the t-distribution
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: mathematical-model-for-the-mean-paired-difference-13
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Model the mean paired difference with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-9a3c5e2 (HEAD -> main, origin/main) Model the mean paired difference with the t-distribution
-4b7e1d9 Test the mean paired difference by simulation
-3c07b9e Initial commit
-```
-
 ###
 
 To analyze a paired dataset, we simply analyze the differences. The randomization test, the bootstrap, and the t-model all found a difference once each book's two prices became one difference, while the unpaired test missed it.

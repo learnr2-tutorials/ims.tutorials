@@ -1066,34 +1066,6 @@ lm(gift_aid ~ family_income, data = elmhurst) |>
 
 The trend appears to be linear, the data fall around the line with no obvious outliers, and the variance is roughly constant. Least squares regression can be applied to these data.
 
-### Exercise 14
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Test and estimate slopes with the t-distribution
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: the-mathematical-model-and-its-conditions-14
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Test and estimate slopes with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-a71d0e5 (HEAD -> main, origin/main) Test and estimate slopes with the t-distribution
-3f8a1c2 Simulate slopes for births
-9be04d2 Initial commit
-```
-
 ###
 
 We usually rely on statistical software to identify point estimates, standard errors, test statistics, and p-values in practice. However, be aware that software will not generally check whether the method is appropriate, meaning we must still verify conditions are met.

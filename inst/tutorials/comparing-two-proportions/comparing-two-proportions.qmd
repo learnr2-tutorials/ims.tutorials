@@ -991,34 +991,6 @@ mammo_null |>
 
 We do not observe benefits or harm from mammograms relative to a regular breast exam. If mammograms are helpful or harmful, the data suggest the effect isn't very large.
 
-### Exercise 14
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Model the mammogram study
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: mathematical-model-14
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Model the mammogram study In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-8c3f1b7 (HEAD -> main, origin/main) Model the mammogram study
-5e2a9c1 Shuffle and bootstrap the CPR study
-9be04d2 Initial commit
-```
-
 ###
 
 The study's authors also found that mammograms led to over-diagnosis of breast cancer, which means some breast cancers were found (or thought to be found) but that these cancers would not cause symptoms during patients' lifetimes. These considerations highlight the complexity around medical care and treatment recommendations.

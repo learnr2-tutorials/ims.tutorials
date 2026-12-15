@@ -990,34 +990,6 @@ tibble(patients = 90 * 1:8) |>
 
 A good power analysis is a vital preliminary step to any study as it will inform whether the data you collect are sufficient for being able to conclude your research broadly. To detect a 13-point gain most of the time, this study needed around 450 patients, not 90.
 
-### Exercise 12
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Simulate Type I error rate and power
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: type-i-error-rate-and-power-12
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Simulate Type I error rate and power In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-a71c4e9 (HEAD -> main, origin/main) Simulate Type I error rate and power
-3f8a2d1 Test blood thinners with a two-sided test
-9be04d2 Initial commit
-```
-
 ###
 
 The discernibility level selected for a test should reflect the real-world consequences associated with making a Type I or Type II error. A low level guards against Type I errors, but only a large study also keeps Type II errors rare.

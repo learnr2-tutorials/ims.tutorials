@@ -1136,34 +1136,6 @@ redundant |>
 
 This is the chapter's bar chart, with the test results in the subtitle. The results suggest that language patterns around redundant adjective usage might be more similar for denser displays than sparser displays across English and Spanish speakers.
 
-### Exercise 14
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Test paired and independent means
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: testing-paired-and-independent-means-14
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Test paired and independent means In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-a8d4f17 (HEAD -> main, origin/main) Test paired and independent means
-5c21e0a Bootstrap a confidence interval
-9be04d2 Initial commit
-```
-
 ###
 
 In approaching research questions with a randomization test, be sure to ask yourself what the null hypothesis represents and how it is that permuting the data is creating different possible null data representations. The paired test shuffled within each speaker and the language tests shuffled across speakers, because the null hypotheses were different.

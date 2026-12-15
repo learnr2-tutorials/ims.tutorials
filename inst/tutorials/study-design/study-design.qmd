@@ -876,34 +876,6 @@ county |>
 
 One method to justify making causal conclusions from observational studies is to exhaust the search for confounding variables, but there is no guarantee that all confounding variables can be examined or measured. Density is one candidate, and there could be others.
 
-### Exercise 11
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Compare an experiment with an observational study
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: experiments-and-observational-studies-11
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Compare an experiment with an observational study In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-c7d10e4 (HEAD -> main, origin/main) Compare an experiment with an observational study
-5b2e9c1 Sample baseball salaries
-9be04d2 Initial commit
-```
-
 ###
 
 A *prospective study* identifies individuals and collects information as events unfold, like the Nurses' Health Study. *Retrospective studies* collect data after events have taken place, as the county data does.

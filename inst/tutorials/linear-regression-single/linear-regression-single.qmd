@@ -1040,34 +1040,6 @@ mariokart |>
 
 The slope of this line is the \$10.90 difference between conditions, and its intercept is the used average. The intercept and slope interpretations do not change when modeling categorical variables with two levels.
 
-### Exercise 15
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Fit least squares lines and check outliers
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: least-squares-regression-and-outliers-15
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Fit least squares lines and check outliers In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-7c41e9d (HEAD -> main, origin/main) Fit least squares lines and check outliers
-3f8a1c2 Fit a line to possum lengths
-9be04d2 Initial commit
-```
-
 ###
 
 Points that fall horizontally away from the center of the cloud tend to pull harder on the line, so we call them points with *high leverage* or *leverage points*, like the point on the right of plot E. The two bundles sit at 0 or 1 like every other auction, so they are not leverage points, but they still moved the line.

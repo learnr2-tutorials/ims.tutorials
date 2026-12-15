@@ -986,34 +986,6 @@ glm(received_callback ~ job_city + years_experience + honors +
 
 What we have quantified in this section is alarming and disturbing. It is only possible to say that discrimination is happening, even if we cannot say which particular callbacks --- or non-callbacks --- represent discrimination.
 
-### Exercise 13
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Model callbacks with many variables
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: logistic-model-with-many-variables-13
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Model callbacks with many variables In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-c7d10e4 (HEAD -> main, origin/main) Model callbacks with many variables
-5b2e9c1 Model callbacks with honors
-9be04d2 Initial commit
-```
-
 ###
 
 AIC is analogous to how we used adjusted $R^2$ in multiple regression. AIC is a popular model selection method used in many disciplines, and is praised for its emphasis on model uncertainty and parsimony.

@@ -752,34 +752,6 @@ paralympic_1500 |>
 
 T11 is again later and slower, by about a minute, yet the pooled Women's trend still points down, so there is no paradox here. In other situations, it might be better to aggregate the data and report the overall trend.
 
-### Exercise 8
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Show Simpson's paradox in 1500m times
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: simpsons-paradox-8
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Show Simpson's paradox in 1500m times In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-e92b6d0 (HEAD -> main, origin/main) Show Simpson's paradox in 1500m times
-a41f0b3 Explore 1500m gold medal races
-9be04d2 Initial commit
-```
-
 ###
 
 Witmer's 2021 article in the *Journal of Statistics and Data Science Education* gives many more examples of Simpson's paradox. The most famous is the 1973 Berkeley admissions data, also in **openintro** as `ucb_admit`.

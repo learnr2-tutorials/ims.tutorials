@@ -900,34 +900,6 @@ price_final |>
 
 The five-predictor model fits better than area alone, but the residuals are still quite large for expensive homes.
 
-### Exercise 11
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Model price with multiple variables
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: modeling-price-with-multiple-variables-11
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Model price with multiple variables In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-d81f3b6 (HEAD -> main, origin/main) Model price with multiple variables
-4a7c2e1 Model price with area
-9be04d2 Initial commit
-```
-
 ###
 
 Backward elimination is one of two stepwise strategies in [Chapter 8](https://openintrostat.github.io/ims/model-mlr.html#sec-model-selection). The other, forward selection, adds predictors one at a time instead.

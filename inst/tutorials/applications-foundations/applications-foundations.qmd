@@ -788,34 +788,6 @@ null_dist |>
 
 When we conduct formal studies, usually we reject the notion that we just happened to observe a rare event. So we conclude the data provide strong evidence that the vaccine provides some protection against malaria in this clinical setting.
 
-### Exercise 12
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Simulate the malaria study
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: simulating-the-study-12
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Simulate the malaria study In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-7d42e90 (HEAD -> main, origin/main) Simulate the malaria study
-3f8a1c2 Explore the malaria vaccine data
-9be04d2 Initial commit
-```
-
 ###
 
 Errors do occur, just like rare events, and we might choose the wrong model. While we do not always choose correctly, statistical inference gives us tools to control and evaluate how often decision errors occur.

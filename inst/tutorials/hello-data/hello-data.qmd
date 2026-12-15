@@ -927,34 +927,6 @@ county_clean |>
 
 If we suspect income drives growth, income is the *explanatory variable*, on the x-axis, and population change is the *response variable*. But the act of labeling the variables in this way does nothing to guarantee that a causal relationship exists.
 
-### Exercise 18
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Explore loans and counties
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: data-basics-18
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Explore loans and counties In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-8d41e0b (HEAD -> main, origin/main) Explore loans and counties
-3f2c1a7 Analyze the stent experiment
-9be04d2 Initial commit
-```
-
 ###
 
 The county data is an *observational study*: researchers merely observe the data that arise, so it can show associations but cannot by itself show a causal connection. The stent study could show that stents cause harm only because it was a randomized experiment.

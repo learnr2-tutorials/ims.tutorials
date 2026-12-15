@@ -1033,34 +1033,6 @@ null_dist |>
 
 The data are consistent with exams A and B being equally difficult, but the data are also consistent with exam A being 3.1 points "easier" than exam B. The data are not able to adjudicate on whether the exams are equally hard or whether one of them is slightly easier.
 
-### Exercise 14
-
-Commit `analysis.qmd` with the message below, and push.
-
-```default
-Compare two means with the t-distribution
-```
-
-In the bash Terminal, run `git log --oneline -3`. CP/CR.
-
-```{r}
-#| label: the-t-distribution-for-two-means-14
-#| echo: false
-learnr2::question(
-  "Commit analysis.qmd with the message below, and push. Compare two means with the t-distribution In the bash Terminal, run git log --oneline -3. CP/CR.",
-  type = "reflection",
-  show_text = FALSE
-)
-```
-
-###
-
-```{.output}
-9e5b7f3 (HEAD -> main, origin/main) Compare two means with the t-distribution
-4c81d2e Shuffle exams and bootstrap sheep
-a37f09b Initial commit
-```
-
 ###
 
 Health differences between babies born to mothers who smoke and those who do not are not limited to weight differences. Unlike the sheep, though, the mothers chose whether to smoke, so `births14` shows an association, not proof that smoking caused the lower weights.
