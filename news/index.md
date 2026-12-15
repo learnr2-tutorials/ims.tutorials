@@ -2,6 +2,11 @@
 
 ## ims.tutorials (development version)
 
+- Each Introduction loads its libraries in one exercise, as the guide
+  says, not one exercise per library. Its knowledge drop keeps the most
+  useful of the old per-library drops, usually the one about the
+  chapter’s data. Most Introductions are now two exercises.
+
 - Answer chunks are now labeled `-answer`, as the guide says, not
   `-test`. Only a question’s label keys a student’s saved answer, so no
   saved answer is lost.

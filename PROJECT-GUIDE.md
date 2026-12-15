@@ -96,11 +96,6 @@ Each entry names the rule, says what this package does instead, and why.
 An entry marked *not yet resolved* has no recorded reason: either fix
 the tutorials or record a reason here.
 
-- **One exercise per library.** The guide (§4, *Introduction exercises*,
-  step 2) loads every library in one exercise. Here each library gets
-  its own exercise, per *Tutorials for Books*, adding to the setup chunk
-  in turn. Each is a chance for a knowledge drop about that package’s
-  place in the book.
 - **`inst/extdata/` is not yet deleted** (*not yet done*). Student
   downloads now come from each tutorial’s `data/`, as the guide (§6,
   *Data handling*) says. The old copies in `inst/extdata/` stay only
