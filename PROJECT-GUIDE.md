@@ -46,14 +46,9 @@ credits to someone else (the possum in Chapter 7). A book figure keeps
 the book’s own alt text. The Applications chapters have no review
 summary, so their tutorials have none.
 
-| Part | Chapter |
-|----|----|
-| 1\. Introduction to data | 1 [Hello data](https://openintrostat.github.io/ims/data-hello.html) · 2 [Study design](https://openintrostat.github.io/ims/data-design.html) · 3 [Applications: Data](https://openintrostat.github.io/ims/data-applications.html) |
-| 2\. Exploratory data analysis | 4 [Exploring categorical data](https://openintrostat.github.io/ims/explore-categorical.html) · 5 [Exploring numerical data](https://openintrostat.github.io/ims/explore-numerical.html) · 6 [Applications: Explore](https://openintrostat.github.io/ims/explore-applications.html) |
-| 3\. Regression modeling | 7 [Linear regression with a single predictor](https://openintrostat.github.io/ims/model-slr.html) · 8 [Linear regression with multiple predictors](https://openintrostat.github.io/ims/model-mlr.html) · 9 [Logistic regression](https://openintrostat.github.io/ims/model-logistic.html) · 10 [Applications: Model](https://openintrostat.github.io/ims/model-applications.html) |
-| 4\. Foundations of inference | 11 [Hypothesis testing with randomization](https://openintrostat.github.io/ims/foundations-randomization.html) · 12 [Confidence intervals with bootstrapping](https://openintrostat.github.io/ims/foundations-bootstrapping.html) · 13 [Inference with mathematical models](https://openintrostat.github.io/ims/foundations-mathematical.html) · 14 [Decision errors](https://openintrostat.github.io/ims/foundations-errors.html) · 15 [Applications: Foundations](https://openintrostat.github.io/ims/foundations-applications.html) |
-| 5\. Statistical inference | 16 [Inference for a single proportion](https://openintrostat.github.io/ims/inference-one-prop.html) · 17 [Comparing two proportions](https://openintrostat.github.io/ims/inference-two-props.html) · 18 [Two-way tables](https://openintrostat.github.io/ims/inference-tables.html) · 19 [A single mean](https://openintrostat.github.io/ims/inference-one-mean.html) · 20 [Two independent means](https://openintrostat.github.io/ims/inference-two-means.html) · 21 [Paired means](https://openintrostat.github.io/ims/inference-paired-means.html) · 22 [Many means](https://openintrostat.github.io/ims/inference-many-means.html) · 23 [Applications: Infer](https://openintrostat.github.io/ims/inference-applications.html) |
-| 6\. Inferential modeling | 24 [Inference for regression, single predictor](https://openintrostat.github.io/ims/inf-model-slr.html) · 25 [Multiple predictors](https://openintrostat.github.io/ims/inf-model-mlr.html) · 26 [Logistic regression](https://openintrostat.github.io/ims/inf-model-logistic.html) · 27 [Applications: Model and infer](https://openintrostat.github.io/ims/inf-model-applications.html) |
+Each chapter and its tutorial are listed, with links, in
+making-tutorials’
+[projects.md](https://github.com/learnr2-tutorials/making-tutorials/blob/main/projects.md#imstutorials).
 
 OpenIntro also publishes learnr tutorials and R labs for the book
 ([openintro.org/book/ims](https://www.openintro.org/book/ims/)). They
@@ -68,12 +63,12 @@ type code into exercise chunks there, so do not copy their structure.
   exercises.
 - **Students arrive** having done `vscode.tutorials` through its Quarto
   tutorial.
-- **Evidence for plots** is a screenshot: “Take a screenshot of the plot
-  in your rendered page and paste it below.” with
-  `allow_image = TRUE, allow_text = FALSE`. Everything else done in the
-  QMD is submitted with `show_file()`.
 - **Data** comes from the book’s R packages: **openintro**, **usdata**,
-  **cherryblossom**, and **palmerpenguins**.
+  **cherryblossom**, and **palmerpenguins**. Four chapters give some
+  data only as counts or in their code, so their tutorials build small
+  CSVs that students download (`applications-explore`,
+  `applications-infer`, `confidence-intervals-bootstrap`,
+  `inference-for-a-single-proportion`).
 - **Simulation before formulas.** The book teaches inference by
   randomization and the bootstrap (Part 4) before the normal model, and
   the tutorials do the same: students simulate first, then check the
@@ -82,9 +77,6 @@ type code into exercise chunks there, so do not copy their structure.
   hypothesize, generate, calculate) match the book’s vocabulary.
   Students’ AI may simulate any way it likes, since what they compare is
   the result.
-- **No caching.** The book’s data come from R packages and its
-  simulations run in seconds, so no tutorial has a slow chunk and none
-  caches (guide §2, *Caching*).
 - **Help-page exercises:** each of the first three tutorials (Chapters 1
   to 3) has exactly one, on the dataset whose help page teaches
   something, such as `?stent365`, which misstates when the outcomes were
