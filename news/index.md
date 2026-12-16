@@ -2,6 +2,10 @@
 
 ## openintro.modern (development version)
 
+- The README has a new section, Suggested paths, for instructors. It
+  restates the four one-semester paths that the book’s preface suggests,
+  as tutorials.
+
 - learnr2 now comes from CRAN: the `Remotes:` entry for its development
   version is gone from DESCRIPTION, and the README says so.
 
