@@ -34,6 +34,34 @@ use, including the book’s data packages, **openintro** and **usdata**.
 Rendering a tutorial requires the [Quarto
 CLI](https://quarto.org/docs/get-started/).
 
+## Suggested paths
+
+The [preface of *Introduction to Modern
+Statistics*](https://openintrostat.github.io/ims/preface.html#textbook-overview)
+suggests four paths through the book for a one-semester course, since
+its inference chapters teach both a computational and a mathematical
+approach to every topic, and covering both everywhere is too much for
+one semester. There is one tutorial per chapter, so each path is also a
+path through the tutorials. The numbers are chapters.
+
+- **Computational and mathematical methods in parallel:** 1–2, 4–5, 7,
+  11–14, and some of 16–22, perhaps 16, 17, 19, and 20.
+- **Computational methods:** 1–2, 4–5, 7, 11, 12, 14, and the
+  computational methods of some of 16–22.
+- **Mathematical methods:** 1–2, 4–5, 7, 11–14, and the mathematical
+  methods of some of 16–22.
+- **Modeling:** 1–2, 4–5, 7–9, 11–14, 19, and 24–26.
+
+The preface expects most courses with a classical syllabus not to reach
+Chapters 24 to 26. The tutorials for Chapters 16 to 22 cover both
+approaches, as the chapters do. No path includes the case studies that
+end each part, Chapters 3, 6, 10, 15, 23, and 27, but their
+*Applications* tutorials fit into any path after the chapters they draw
+on.
+
+No tutorial relies on setup done in another, so a course can start
+anywhere on its path.
+
 ## Tutorials
 
 The recommended way to launch tutorials is with the [R Tutorials
