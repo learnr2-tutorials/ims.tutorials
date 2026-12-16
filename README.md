@@ -29,9 +29,9 @@ Install the development version from [GitHub](https://github.com/) with:
 remotes::install_github("learnr2-tutorials/openintro.modern", dependencies = TRUE)
 ```
 
-This also installs the development version of **learnr2** and every
-package the tutorials use, including the book’s data packages,
-**openintro** and **usdata**. Rendering a tutorial requires the [Quarto
+This also installs **learnr2** from CRAN and every package the tutorials
+use, including the book’s data packages, **openintro** and **usdata**.
+Rendering a tutorial requires the [Quarto
 CLI](https://quarto.org/docs/get-started/).
 
 ## Tutorials

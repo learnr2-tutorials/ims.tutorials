@@ -1,5 +1,8 @@
 # openintro.modern (development version)
 
+* learnr2 now comes from CRAN: the `Remotes:` entry for its development
+  version is gone from DESCRIPTION, and the README says so.
+
 * The package is renamed from `ims.tutorials` to `openintro.modern`, under the
   making-tutorials guide's naming rules: the book's series and a word from its
   title, with no `tutorials`. The repository moves to
